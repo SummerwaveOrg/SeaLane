@@ -1,5 +1,5 @@
-sha256: "da867f5092eb0cb746d353694f0098031fd9817a4ce7d5743121209ae0f406ca"
-file: "zstd@1.5.7.arm64.tar.bz2"
+sha256: "87ab0727255a49b5143b0d1ec03b5e3116b70594a7e3f0f530a735b7ac0c1af8"
+file: "zstd@1.5.7.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/zstd-1.5.7-hf451053_7.conda"
 deps: "zlib@1.2.13"
 relocated: "loader_path"
