@@ -1,3 +1,3 @@
-sha256: "96e6ea2e47a71db42cb7ad5a36e9209c8cb3708f8ae00f6945573d0d93315cb0"
-file: "zoxide-0.9.9-aarch64-unknown-linux-musl.tar.gz"
+sha256: "c2a5443873cb809c712c449151983e3aa9e685065e185ef3772457c48b480341"
+file: "zoxide@0.9.9.linux-arm64.tar.bz2"
 url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.9.9/zoxide-0.9.9-aarch64-unknown-linux-musl.tar.gz"
