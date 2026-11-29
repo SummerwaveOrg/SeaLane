@@ -1,0 +1,4 @@
+sha256: "3490cee017aaaf6beb805184b4bcf7b6d0738d8644e6b3af25f33667782f12e3"
+file: "gstat@9.12.macos-arm64.tar.bz2"
+url: "https://ghcr.io/v2/homebrew/core/coreutils/blobs/sha256:38e01cd05410c44aa21fac5ae1700164771cd2028a9e1506f07a743b53a7b73d"
+min_os: "11.0"
