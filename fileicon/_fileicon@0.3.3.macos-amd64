@@ -1,3 +1,3 @@
-sha256: "497f6d3fb798c6095c4b99c5c43d39b810ecb407ecaa77c22f3ca8ea516abe4c"
-file: "fileicon"
+sha256: "e03bc44686307d4ea799effd2b01099ec456dbaa4e0dd36c8a56769470950b16"
+file: "fileicon@0.3.3.macos-amd64.tar.bz2"
 url: "https://raw.githubusercontent.com/mklement0/fileicon/v0.3.3/bin/fileicon"

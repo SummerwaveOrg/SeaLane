@@ -1,4 +1,4 @@
-sha256: "d6b4d5bf1bf56e4556a55004885d812b92e90020dfb6f2e44eda25cd43550477"
-file: "eza-0.23.3-h3c2ae71_0.conda"
+sha256: "b42cc9c0f95d1bfdc4a6bf15ce440f8818d8c6cf8b5c3dda7fd884430f03a547"
+file: "eza@0.23.3.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/eza-0.23.3-h3c2ae71_0.conda"
 min_os: "10.13"

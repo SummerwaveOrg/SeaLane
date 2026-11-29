@@ -1,5 +1,5 @@
-sha256: "f5f957fa8f84a3219e08b793261296fa92de91f53b3dfefd42733b81cc5d407c"
-file: "btop-1.4.7-hebe015c_1.conda"
+sha256: "2097718a82d07bca094b3af18f7f90a826d4d62aba50498348e36a5e9a0672a3"
+file: "btop@1.4.7.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/btop-1.4.7-hebe015c_1.conda"
 deps: "libcxx@23.1.2"
 min_os: "11.0"

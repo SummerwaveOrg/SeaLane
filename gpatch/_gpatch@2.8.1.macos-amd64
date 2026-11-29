@@ -1,4 +1,4 @@
-sha256: "c31c6d4ea27fd326002bfc4643f48c17e148cdab526ea2aabadec9f3d464aaeb"
-file: "gpatch-x86_64"
+sha256: "01955a78148d24b8842702db768841390111c5d2a0adc75d5fd68b84afcff2dc"
+file: "gpatch@2.8.1.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gpatch/gpatch-x86_64"
 min_os: "11.0"

@@ -1,4 +1,4 @@
-sha256: "883f85bb4d4cda5f451a433532624914f4c10cd5e70a54e9c16f867075872f01"
-file: "aria2c-x86_64"
+sha256: "564dc19a4bbf88ce87152fd4a8829c5834037e0587f0244edfa7b6aea3b55441"
+file: "aria2c@1.37.0.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/aria2c/aria2c-x86_64"
 min_os: "15.0"

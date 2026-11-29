@@ -1,4 +1,4 @@
-sha256: "378e973289176ca0c6054054ee7f631a065874a352bf43f0fa60ef079b6ba715"
-file: "ripgrep-15.1.0-aarch64-apple-darwin.tar.gz"
+sha256: "ba2ac78f20e9a165d94aa14413c04258df7358d3a3ddc629fde148a8f9dfc487"
+file: "rg@15.1.0.macos-arm64.tar.bz2"
 url: "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

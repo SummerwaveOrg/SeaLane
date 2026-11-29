@@ -1,5 +1,5 @@
-sha256: "c68b08e7f47ccc2861356e65ddce8d3390443d25bb524a2b464c801a7c0081fd"
-file: "btop@1.4.5.arm64.tar.bz2"
+sha256: "bfa6c45b0fd4229640edfa06c3921d3cf65a72b35f4a1a629d76c4069c1c651c"
+file: "btop@1.4.5.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/btop-1.4.5-h49c215f_0.conda"
 deps: "libcxx@23.1.2"
 min_os: "11.0"

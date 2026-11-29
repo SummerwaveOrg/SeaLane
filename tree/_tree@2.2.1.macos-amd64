@@ -1,4 +1,4 @@
-sha256: "e86de83fa2dfe64641370b11ea3dd7202ca422330c9b4a03d82eb9cc2fc0432d"
-file: "tree-2.2.1-h6e16a3a_0.conda"
+sha256: "28368106b25bbf4e22c88b4728f310c01ea8f8f94beffa60c1af9dcd7b7ab846"
+file: "tree@2.2.1.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/tree-2.2.1-h6e16a3a_0.conda"
 min_os: "10.13"

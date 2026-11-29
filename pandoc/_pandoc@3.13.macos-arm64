@@ -1,4 +1,4 @@
-sha256: "f436d18bebbfb3ddd326597686dacab9fac5dc23bd060495020f35a28a43a7c3"
-file: "pandoc-3.13-arm64-macOS.zip"
+sha256: "881fc677b19e6900ccd72610ebc6806a80c7f8399507ee76759d7785d466b726"
+file: "pandoc@3.13.macos-arm64.tar.bz2"
 url: "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-arm64-macOS.zip"
 min_os: "15.0"

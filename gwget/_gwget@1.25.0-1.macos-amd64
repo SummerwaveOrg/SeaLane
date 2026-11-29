@@ -1,5 +1,5 @@
-sha256: "aac243e371d8ff9a6f643b4145b8aa0fd7f11a2c0c43a5c95e2bc7f1b69b5e53"
-file: "gwget-1.25.0-1-amd64.tar.bz2"
+sha256: "e49a47cce1733c3a2c4b879bce6e5ea2bfa9d24af8dd7b712d4450d724baf7ab"
+file: "gwget@1.25.0-1.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gwget/gwget-1.25.0-1-amd64.tar.bz2"
 deps: "gettext@0.21.0"
       "libiconv@1.16"

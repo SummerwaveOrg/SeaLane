@@ -1,3 +1,3 @@
-sha256: "d865487d6669243c948ee5542087bd95f4ad4ecb5a1311b85cf19f557694fe03"
-file: "chezmoi_2.73.3_darwin_amd64.tar.gz"
+sha256: "ab9ba1e37ac17a48b8a83c658329acaf1e0d046bdc8d88899683dfa2e1c8b90f"
+file: "chezmoi@2.73.3.macos-amd64.tar.bz2"
 url: "https://github.com/twpayne/chezmoi/releases/download/v2.73.3/chezmoi_2.73.3_darwin_amd64.tar.gz"

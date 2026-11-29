@@ -1,4 +1,4 @@
-sha256: "20d07996c53a7021868e7791b72fa5a2255796c3075fccae41be87ef02b3a574"
-file: "gpatch-arm64"
+sha256: "287d98b9ea0cb36ce80258c27f94612d3be58d8350e5dca09ebbd155c8f8a979"
+file: "gpatch@2.8.1.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gpatch/gpatch-arm64"
 min_os: "11.0"

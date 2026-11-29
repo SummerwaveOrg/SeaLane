@@ -1,4 +1,4 @@
-sha256: "b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd"
-file: "7z2606-mac.tar.xz"
+sha256: "b570d3b4a67c28b656f59988d3775e32985de5edb0923c78e16090fca4fc0e3e"
+file: "7zz@26.06.macos-arm64.tar.bz2"
 url: "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz"
 min_os: "11.0"

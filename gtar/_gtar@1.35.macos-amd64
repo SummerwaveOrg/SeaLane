@@ -1,4 +1,4 @@
-sha256: "8d34b94a7111175c4760a28ac450347315e4880587bd79a8c1786008ad652f6e"
-file: "gtar-x86_64"
+sha256: "239a1af72e13b088d9e58b23427a5e85121c5688134e9da6e5c6174adbba96c2"
+file: "gtar@1.35.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gtar/gtar-x86_64"
 min_os: "11.0"

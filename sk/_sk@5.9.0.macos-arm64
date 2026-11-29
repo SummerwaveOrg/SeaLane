@@ -1,4 +1,4 @@
-sha256: "9fe50c046ca23def3fb6b6d01cf60cc2c4aa24752936f5745899c61c324b6b26"
-file: "skim-aarch64-apple-darwin.tar.xz"
+sha256: "4449ebf4d981685623f8fca9ab91de0fa4d21c8b8145f07331b07687b0977661"
+file: "sk@5.9.0.macos-arm64.tar.bz2"
 url: "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-aarch64-apple-darwin.tar.xz"
 min_os: "11.0"

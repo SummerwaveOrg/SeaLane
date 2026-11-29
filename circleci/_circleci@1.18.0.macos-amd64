@@ -1,4 +1,4 @@
-sha256: "1e62edc79c7e331ea6f85ac1c7a2171e35be976ab9520377844dacf03695071c"
-file: "circleci-cli_1.18.0_darwin_amd64.tar.gz"
+sha256: "5a3eebca65091cbc4478b950ad5e025a951dd7938faf2756909008252cb99817"
+file: "circleci@1.18.0.macos-amd64.tar.bz2"
 url: "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.18.0/circleci-cli_1.18.0_darwin_amd64.tar.gz"
 min_os: "13.0"

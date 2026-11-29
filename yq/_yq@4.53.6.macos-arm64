@@ -1,4 +1,4 @@
-sha256: "cceb0b8d71ea5294334121f8429f33f92b920e7217d904a2f9f35443968ac424"
-file: "yq_darwin_arm64"
+sha256: "7f6dbb5c2d9c2b9c039ec27f4c648a5b8346bb25bcb97d513e57eb00c651f6e8"
+file: "yq@4.53.6.macos-arm64.tar.bz2"
 url: "https://github.com/mikefarah/yq/releases/download/v4.53.6/yq_darwin_arm64"
 min_os: "13.0"

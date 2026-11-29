@@ -1,4 +1,4 @@
-sha256: "ce44b0fc4ef3bc854ea43b2d2d3f96502d52231c0e0849ec212815121955f5ef"
-file: "mint.zip"
+sha256: "3bcd9933c21d2be0c2fa9225d1c1ac41449c55528412f225b96b0793babd1ee1"
+file: "mint@0.18.0.macos-amd64.tar.bz2"
 url: "https://github.com/yonaskolb/Mint/releases/download/0.18.0/mint.zip"
 min_os: "11.0"

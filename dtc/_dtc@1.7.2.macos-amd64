@@ -1,5 +1,5 @@
-sha256: "612087bd213df2b3573925f88eb1937dfe11c957ef7a6c01f1f3aafc51c317ba"
-file: "dtc-1.7.2-x86_64.tar.xz"
+sha256: "ce64082fa373d94033333321e94010f0e37156a30ae43866191a097bea1baba2"
+file: "dtc@1.7.2.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/dtc/dtc-1.7.2-x86_64.tar.xz"
 install: "tree"
 min_os: "11.0"

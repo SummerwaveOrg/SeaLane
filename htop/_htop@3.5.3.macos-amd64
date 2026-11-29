@@ -1,5 +1,5 @@
-sha256: "75a55b4a47188c08ff82d59f89bca0c69769e7d2092a0a7d4e8c4788619ed44a"
-file: "htop-3.5.3-h964d5e7_0.conda"
+sha256: "fb68f297a4e08fa95b3cb206bb361a57a7dfda5f5b579e9fc4df81a4ff8210b5"
+file: "htop@3.5.3.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/htop-3.5.3-h964d5e7_0.conda"
 deps: "ncurses@6.6"
 min_os: "11.0"

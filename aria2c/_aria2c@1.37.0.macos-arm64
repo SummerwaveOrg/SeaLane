@@ -1,4 +1,4 @@
-sha256: "7f268fb97212624788f1da2a3a7efe7522264834e747b0da323a370628376e9f"
-file: "aria2c-arm64"
+sha256: "ebbe1175e115f3806b01cc45d9faa9bc4be67f2911163d6d9083d8dd576c7436"
+file: "aria2c@1.37.0.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/aria2c/aria2c-arm64"
 min_os: "15.0"

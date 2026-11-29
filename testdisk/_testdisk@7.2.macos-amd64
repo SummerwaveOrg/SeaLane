@@ -1,5 +1,5 @@
-sha256: "54a64c2a737a8fe2678368269e2e8a5f666c9eb02aad4a6122819a7bf74e568a"
-file: "testdisk-7.2-x86_64.tar.xz"
+sha256: "a59c9d544fa80c6a5d1b3245625b398cb1cf5d158159cf1f7b240041775833e0"
+file: "testdisk@7.2.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/testdisk/testdisk-7.2-x86_64.tar.xz"
 install: "tree"
 min_os: "11.0"

@@ -1,5 +1,5 @@
-sha256: "f73a8df1fcf50ee089a4734478098504dfd86d93170cd61ab702f9756059ea5a"
-file: "git-2.56.1-arm64.tar.xz"
+sha256: "f9fd53fd61bafe83b5ec0c4db3b06354dedf3cbdb1d02c1a7bd4981847dde008"
+file: "git@2.56.1.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/git/git-2.56.1-arm64.tar.xz"
 install: "tree"
 min_os: "12.0"

@@ -1,4 +1,4 @@
-sha256: "9910e5098cddbc79de7bd763c26eefcaee2e2cc76008764677f322ac8348bef9"
-file: "linuxwave-0.2.0-x86_64-macos.tar.gz"
+sha256: "893e4576a662716115624a8176aba328405196aa7dcfbaddce66e6640286858c"
+file: "linuxwave@0.2.0.macos-amd64.tar.bz2"
 url: "https://github.com/orhun/linuxwave/releases/download/v0.2.0/linuxwave-0.2.0-x86_64-macos.tar.gz"
 min_os: "13.0"

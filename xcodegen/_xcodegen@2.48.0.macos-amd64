@@ -1,5 +1,5 @@
-sha256: "e94730e815a9813cc24682beefd8c8b86d90a10ba36411a2492ac6b6c2a035b2"
-file: "xcodegen-2.48.0-x86_64.tar.xz"
+sha256: "b78722049ec75224a6c2e444e153b72ad63728bcab6a8d06e082dd05348e63d0"
+file: "xcodegen@2.48.0.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/xcodegen/xcodegen-2.48.0-x86_64.tar.xz"
 install: "tree"
 min_os: "14.0"

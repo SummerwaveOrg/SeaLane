@@ -1,4 +1,4 @@
-sha256: "7c6b4125b191cbf773832dc51f424cf2b6bb7da43007d1e066f95909e47cacd4"
-file: "ffmpeg.zip"
+sha256: "bcaa03b60ca20d2ef671a7164d3cde27cd93cf22bd7aa1c1a300eb3773e28460"
+file: "ffmpeg@9.0.2.macos-amd64.tar.bz2"
 url: "https://ffmpeg.martin-riedl.de/download/macos/amd64/1789931006_9.0.2/ffmpeg.zip"
 min_os: "12.0"

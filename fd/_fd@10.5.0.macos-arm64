@@ -1,4 +1,4 @@
-sha256: "b67e1836c468e42e411984b56e52fa7abec08c2bd22c867398e7cc134aac5e12"
-file: "fd-v10.5.0-aarch64-apple-darwin.tar.gz"
+sha256: "582e4681d1c39960a8ddaf70eed11063d3964031b2fb94fb4145b3f09ab730aa"
+file: "fd@10.5.0.macos-arm64.tar.bz2"
 url: "https://github.com/sharkdp/fd/releases/download/v10.5.0/fd-v10.5.0-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

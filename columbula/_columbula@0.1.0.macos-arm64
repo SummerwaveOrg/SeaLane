@@ -1,4 +1,4 @@
-sha256: "955707899b17dea24888bdca59db67e8f710e6e5c4adc96a986527ec1e3a276e"
-file: "Columbula-macOS-arm64"
+sha256: "0f387011f464929660350092f33c5df49ff1a9cc6f570ea08ee894f87492899d"
+file: "columbula@0.1.0.macos-arm64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/Columbula/releases/download/v0.1.0/Columbula-macOS-arm64"
 min_os: "12.0"

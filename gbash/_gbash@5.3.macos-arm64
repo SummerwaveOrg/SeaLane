@@ -1,4 +1,4 @@
-sha256: "d5da4eaa66f1408cf44c8f7543014e406db58f6befe66250dc99286ea53dd7ff"
-file: "gbash-arm64"
+sha256: "f9e411f2358891de543678e3bec62bbe147014a2baf93d7d3e185c6587ceda07"
+file: "gbash@5.3.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gbash/gbash-arm64"
 min_os: "11.0"

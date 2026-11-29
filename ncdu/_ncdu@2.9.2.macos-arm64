@@ -1,5 +1,5 @@
-sha256: "5232785ae2f5139f6147873b5917ee5902815ce5e376f9809fc33274262d0d54"
-file: "ncdu-2.9.2-hbd46eae_0.conda"
+sha256: "4154a1a3824203bb6a4fbcf2497506e8749dff68e2fbd032c7cf0c4beb40b832"
+file: "ncdu@2.9.2.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/ncdu-2.9.2-hbd46eae_0.conda"
 deps: "ncurses@6.6"
       "zstd@1.5.7"

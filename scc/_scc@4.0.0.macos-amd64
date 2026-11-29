@@ -1,4 +1,4 @@
-sha256: "8ee6d4ed42a89d9e5f71fe3e06a48d575050d264d48cbf33babbcac0a32d7ac5"
-file: "scc_Darwin_x86_64.tar.gz"
+sha256: "a769cd84509e8633fb217c3b941915240625cbd1cbcab6e7b0b1dabe54ac63cb"
+file: "scc@4.0.0.macos-amd64.tar.bz2"
 url: "https://github.com/boyter/scc/releases/download/v4.0.0/scc_Darwin_x86_64.tar.gz"
 min_os: "13.0"

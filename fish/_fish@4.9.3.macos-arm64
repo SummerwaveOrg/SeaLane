@@ -1,5 +1,5 @@
-sha256: "f0d9451c94bf3afcd2f49bf177c949ddb87bf72f394245cd3b2c0d9f2a553d45"
-file: "fish-4.9.3-arm64.tar.xz"
+sha256: "981d07f0765e7cada74dfdcdfaa5b4f79ea245792859e4435334120c6856293f"
+file: "fish@4.9.3.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/fish/fish-4.9.3-arm64.tar.xz"
 install: "tree"
 min_os: "11.0"

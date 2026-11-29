@@ -1,5 +1,5 @@
-sha256: "8fb2c230c6fc7cad29060f4d207c5e129eee51a06e57af01080a0311df3070d1"
-file: "tmux-3.6-hda69116_0.tar.bz2"
+sha256: "a6fc309e104e6a54aa04968e97e34a3a1da941417a08e365ac39a61cb674c2d8"
+file: "tmux@3.6.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/tmux-3.6-hda69116_0.tar.bz2"
 deps: "libevent@2.1.13"
       "libutf8proc@2.11.3"
