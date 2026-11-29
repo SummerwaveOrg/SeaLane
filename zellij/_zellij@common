@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A terminal workspace with batteries included"
 hom: "https://zellij.dev"
 lic: "MIT"

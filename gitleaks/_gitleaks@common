@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Find secrets with Gitleaks"
 hom: "https://gitleaks.io"
 lic: "MIT"

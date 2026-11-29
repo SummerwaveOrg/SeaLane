@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A simple zero-config tool to make locally trusted development certificates"
 hom: "https://mkcert.dev"
 lic: "BSD-3-Clause"

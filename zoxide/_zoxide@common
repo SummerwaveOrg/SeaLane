@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "zoxide - a smarter cd command"
 hom: "https://github.com/ajeetdsouza/zoxide"
 lic: "MIT"

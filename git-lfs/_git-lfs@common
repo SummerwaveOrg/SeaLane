@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Git extension for versioning large files"
 hom: "https://git-lfs.com"
 lic: "MIT"

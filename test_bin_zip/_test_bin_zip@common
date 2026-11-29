@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "test_bin_zip"
 des: "MacWave format test package for .zip"
 hom: "https://github.com/MacWaveOrg/pkgtest"

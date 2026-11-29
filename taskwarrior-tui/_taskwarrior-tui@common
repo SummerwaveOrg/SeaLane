@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "taskwarrior-tui - a terminal user interface for taskwarrior"
 hom: "https://kdheepak.com/taskwarrior-tui"
 lic: "MIT"

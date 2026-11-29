@@ -1,3 +1,4 @@
+kind: "deps"
 des: "XZ Utils - LZMA compression library (liblzma)"
 hom: "https://tukaani.org/xz/"
 lic: "LGPL-2.1"

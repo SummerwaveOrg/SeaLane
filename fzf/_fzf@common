@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "fzf - a command-line fuzzy finder"
 hom: "https://github.com/junegunn/fzf"
 lic: "MIT"

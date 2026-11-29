@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Colorize kubectl output"
 hom: "https://kubecolor.github.io"
 lic: "MIT"

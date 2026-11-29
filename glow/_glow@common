@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Render markdown on the CLI"
 hom: "https://github.com/charmbracelet/glow"
 lic: "MIT"

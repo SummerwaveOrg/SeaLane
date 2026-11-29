@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Load and unload environment variables depending on the current directory"
 hom: "https://direnv.net"
 lic: "MIT"

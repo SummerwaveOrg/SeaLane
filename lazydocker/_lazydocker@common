@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Terminal UI for docker and docker-compose"
 hom: "https://github.com/jesseduffield/lazydocker"
 lic: "MIT"

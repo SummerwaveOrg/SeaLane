@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "tree - a recursive directory listing command that produces a depth indented listing of files"
 hom: "https://oldmanprogrammer.net/source.php?dir=projects/tree"
 lic: "GPL-2.0"

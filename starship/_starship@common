@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
 hom: "https://starship.rs"
 lic: "ISC"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A command-line DNS client for humans"
 hom: "https://doggo.mrkaran.dev"
 lic: "GPL-3.0"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A handy way to save and run project-specific commands"
 hom: "https://just.systems"
 lic: "CC0-1.0"

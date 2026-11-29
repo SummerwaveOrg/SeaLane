@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Dev tools, environment variables, and task runner"
 hom: "https://mise.jdx.dev"
 lic: "MIT"

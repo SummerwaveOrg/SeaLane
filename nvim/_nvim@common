@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Vim-fork focused on extensibility and usability"
 hom: "https://neovim.io"
 lic: "Apache-2.0"

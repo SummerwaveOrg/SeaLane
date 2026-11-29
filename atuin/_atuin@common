@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "✨ Making your shell magical"
 hom: "https://atuin.sh"
 lic: "MIT"

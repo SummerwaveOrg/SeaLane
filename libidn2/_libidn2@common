@@ -1,3 +1,4 @@
+kind: "deps"
 des: "GNU libidn2 - internationalized domain names library"
 hom: "https://www.gnu.org/software/libidn/"
 lic: "GPL-2.0"

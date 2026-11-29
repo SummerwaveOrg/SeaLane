@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Ping, but with a graph"
 hom: "https://github.com/orf/gping"
 lic: "MIT"

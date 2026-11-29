@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Container signing, verification and supply chain security"
 hom: "https://docs.sigstore.dev"
 lic: "Apache-2.0"

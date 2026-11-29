@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Generate Xcode projects from a YAML spec and your project's folder structure"
 hom: "https://github.com/yonaskolb/XcodeGen"
 lic: "MIT"

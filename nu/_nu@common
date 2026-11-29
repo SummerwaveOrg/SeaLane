@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A new type of shell: structured data pipelines instead of text"
 hom: "https://www.nushell.sh"
 lic: "MIT"

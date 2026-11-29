@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A structural diff that understands syntax"
 hom: "https://difftastic.wilfred.me.uk/"
 lic: "MIT"

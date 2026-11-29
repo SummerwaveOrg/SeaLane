@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "ollama - run large language models locally"
 hom: "https://ollama.com"
 lic: "MIT"

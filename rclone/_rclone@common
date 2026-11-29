@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "rsync for cloud storage"
 hom: "https://rclone.org"
 lic: "MIT"

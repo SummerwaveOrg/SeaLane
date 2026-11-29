@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Your CLI home video recorder"
 hom: "https://github.com/charmbracelet/vhs"
 lic: "MIT"

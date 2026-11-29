@@ -1,3 +1,4 @@
+kind: "deps"
 des: "zlib - compression library"
 hom: "https://www.zlib.net/"
 lic: "Zlib"
