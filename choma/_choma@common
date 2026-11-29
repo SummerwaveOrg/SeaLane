@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "choma"
 des: "Code signature and Mach-O manipulation tool by opa334"
 hom: "https://github.com/opa334/ChOma"

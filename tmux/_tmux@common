@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "tmux - a terminal multiplexer"
 hom: "https://github.com/tmux/tmux"
 lic: "ISC"

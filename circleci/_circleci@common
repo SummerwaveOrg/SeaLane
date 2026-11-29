@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Command-line interface for CircleCI"
 hom: "https://circleci.com/docs/local-cli/"
 lic: "MIT"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Fuzzy Finder in rust!"
 hom: "https://github.com/skim-rs/skim"
 lic: "MIT"

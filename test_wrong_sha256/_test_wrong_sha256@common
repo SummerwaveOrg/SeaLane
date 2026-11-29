@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "test_wrong_sha256"
 des: "MacWave test package."
 hom: "https://github.com/MacWaveOrg/MacWave"

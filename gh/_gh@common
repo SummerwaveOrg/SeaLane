@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "GitHub's official command line tool"
 hom: "https://cli.github.com"
 lic: "MIT"

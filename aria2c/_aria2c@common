@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "aria2c"
 des: "aria2 - The ultra fast download utility"
 hom: "https://aria2.github.io/"

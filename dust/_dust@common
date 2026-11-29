@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "dust - a more intuitive version of du in Rust"
 hom: "https://github.com/bootandy/dust"
 lic: "Apache-2.0"

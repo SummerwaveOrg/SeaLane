@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Device Tree Compiler and the fdt tooling around it"
 hom: "https://git.kernel.org/pub/scm/utils/dtc/dtc.git"
 lic: "GPL-2.0-or-later"

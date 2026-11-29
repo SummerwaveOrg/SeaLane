@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Define and run multi-container applications with Docker"
 hom: "https://docs.docker.com/compose/"
 lic: "Apache-2.0"

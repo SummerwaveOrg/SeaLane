@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "ipsw - iOS/macOS research Swiss Army knife"
 hom: "https://github.com/blacktop/ipsw"
 lic: "MIT"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "htop - an interactive process viewer"
 hom: "https://htop.dev"
 lic: "GPL-2.0"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Terminal JSON viewer & processor"
 hom: "https://fx.wtf"
 lic: "MIT"

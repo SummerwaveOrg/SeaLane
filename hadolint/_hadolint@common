@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Dockerfile linter with shellcheck built in"
 hom: "https://hadolint.github.io/hadolint/"
 lic: "GPL-3.0-or-later"

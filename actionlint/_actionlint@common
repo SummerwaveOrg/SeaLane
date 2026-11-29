@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Static checker for GitHub Actions workflow files"
 hom: "https://github.com/rhysd/actionlint"
 lic: "MIT"

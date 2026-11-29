@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "test_bin_tarxz"
 des: "MacWave format test package for .tar.xz"
 hom: "https://github.com/MacWaveOrg/pkgtest"

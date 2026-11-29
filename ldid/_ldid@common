@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Link Identity Editor. Put real or fake signatures in a Mach-O."
 hom: "https://github.com/ProcursusTeam/ldid"
 lic: "MIT"

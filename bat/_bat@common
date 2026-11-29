@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "bat - a cat clone with syntax highlighting and Git integration"
 hom: "https://github.com/sharkdp/bat"
 lic: "Apache-2.0 OR MIT"

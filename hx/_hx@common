@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Post-modern modal text editor (Helix)"
 hom: "https://helix-editor.com"
 lic: "MPL-2.0"

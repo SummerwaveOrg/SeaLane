@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Continuous file synchronization between devices"
 hom: "https://syncthing.net"
 lic: "MPL-2.0"

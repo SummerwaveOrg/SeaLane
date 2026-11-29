@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "ncdu - NCurses Disk Usage"
 hom: "https://dev.yorhel.nl/ncdu"
 lic: "MIT"

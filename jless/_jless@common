@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A command-line JSON viewer"
 hom: "https://jless.io"
 lic: "MIT"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Simple and flexible tool for managing secrets (encrypted YAML/JSON/ENV)"
 hom: "https://getsops.io"
 lic: "MPL-2.0"

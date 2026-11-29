@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Customize Kubernetes YAML without templates"
 hom: "https://kustomize.io"
 lic: "Apache-2.0"

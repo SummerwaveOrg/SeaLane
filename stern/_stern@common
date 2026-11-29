@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "Multi pod and container log tailing for Kubernetes"
 hom: "https://github.com/stern/stern"
 lic: "Apache-2.0"

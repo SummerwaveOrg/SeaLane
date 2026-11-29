@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "FFmpeg - record, convert and stream audio and video"
 hom: "https://ffmpeg.org/"
 lic: "GPL-3.0"

@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "An embeddable SQL OLAP database management system"
 hom: "https://duckdb.org"
 lic: "MIT"

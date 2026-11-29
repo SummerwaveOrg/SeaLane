@@ -1,3 +1,4 @@
+kind: "pkg"
 bin_name: "checkra1n"
 des: "iOS jailbreak for checkm8 devices, with a full command line mode (-c / -t / -p / -w)"
 hom: "https://checkra.in"

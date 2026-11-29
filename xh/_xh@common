@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "A friendly and fast tool for sending HTTP requests"
 hom: "https://github.com/ducaale/xh"
 lic: "MIT"

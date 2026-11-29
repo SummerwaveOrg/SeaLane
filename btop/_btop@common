@@ -1,3 +1,4 @@
+kind: "pkg"
 des: "btop - a resource monitor, nicely displayed"
 hom: "https://github.com/aristocratos/btop"
 lic: "Apache-2.0"
