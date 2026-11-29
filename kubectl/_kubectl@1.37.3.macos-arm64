@@ -1,0 +1,4 @@
+sha256: "990411edd9a5bd9af4d40a2fa41841b33329b53f6fa187affd719ba8e4c5ad39"
+file: "kubectl@1.37.3.macos-arm64.tar.bz2"
+url: "https://dl.k8s.io/release/v1.37.3/bin/darwin/arm64/kubectl"
+min_os: "11.0"

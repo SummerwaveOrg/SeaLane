@@ -1,0 +1,6 @@
+bin_name: "watch"
+des: "Execute a program periodically, showing output fullscreen"
+hom: "https://gitlab.com/procps-ng/procps"
+lic: "GPL-2.0-or-later"
+aut: "procps-ng"
+kind: "pkg"
