@@ -1,4 +1,4 @@
-sha256: "9df322f1a8906e3fed1ad862e4cc7324fbee4bd74929152b520cef938ce6b0cd"
+sha256: "c3aa10881296f2765a913bd83b7f4db3135d2ef520b8984bc3c1bf4e554f829c"
 file: "gtar@1.35.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/gtar/gtar-arm64"
 min_os: "11.0"

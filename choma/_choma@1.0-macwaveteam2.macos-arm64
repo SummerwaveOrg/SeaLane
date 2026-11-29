@@ -1,4 +1,4 @@
-sha256: "f1db190422e8eb1215e70c5dc2922b58a29d2a46df55d02951da5836792e6c29"
+sha256: "8c04cfe2936d2ac0482590b3e0af06708ad48fa4377576600f26071e1690c633"
 file: "choma@1.0-macwaveteam2.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/choma/ChOma_arm64"
 min_os: "11.0"
