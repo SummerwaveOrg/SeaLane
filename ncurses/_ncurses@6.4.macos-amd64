@@ -1,4 +1,4 @@
-sha256: "89766624cdd4de2e901400445ebcdccfbbd936e8dba040ea40e33c662a23a029"
-file: "ncurses@6.4.amd64.tar.bz2"
+sha256: "8b6c83043c2bee7a02566b67ef834b3202cadd2078c736e7a27c791624f9bee5"
+file: "ncurses@6.4.macos-amd64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-64/ncurses-6.4-hcec6c5f_0.tar.bz2"
 relocated: "loader_path"

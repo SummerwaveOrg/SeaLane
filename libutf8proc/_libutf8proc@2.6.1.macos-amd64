@@ -1,4 +1,4 @@
-sha256: "2510ad245a09994dce9813d57e4eedfe9b5c856ac89940f9a3399907643a4923"
-file: "libutf8proc@2.6.1.amd64.tar.bz2"
+sha256: "74c9196e509b368c960fc5198a3ba306ce0acf92fdc864d50e9f57047a9014f9"
+file: "libutf8proc@2.6.1.macos-amd64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-64/libutf8proc-2.6.1-h6c40b1e_1.tar.bz2"
 relocated: "loader_path"

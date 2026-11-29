@@ -1,5 +1,5 @@
-sha256: "bb76e1a1f1b62a0c7052432db3d62691a38c1d06e84cf1b270398888fd6b4fcd"
-file: "libidn2@2.3.4.amd64.tar.bz2"
+sha256: "6ab524aea969fff2e86edf943e7cd7175a32b2f146c68f2d88f9c7a93a495116"
+file: "libidn2@2.3.4.macos-amd64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-64/libidn2-2.3.4-h6c40b1e_0.tar.bz2"
 deps: "libunistring@0.9.10"
 relocated: "loader_path"

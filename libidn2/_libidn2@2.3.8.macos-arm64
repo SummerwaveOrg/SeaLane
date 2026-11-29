@@ -1,5 +1,5 @@
-sha256: "45b8f73f24015dcb6882ed7890f6d77f9fa01491a0d024e2e568389b662c1cf3"
-file: "libidn2@2.3.8.arm64.tar.bz2"
+sha256: "10ec342b164548f797906f7d80297a0499462451d8ee2d6b110e898dba599850"
+file: "libidn2@2.3.8.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/libidn2-2.3.8-h9681e36_0.tar.bz2"
 deps: "libiconv@1.16"
       "libunistring@1.3"

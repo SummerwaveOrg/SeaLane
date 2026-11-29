@@ -1,4 +1,4 @@
-sha256: "09ffed353754c619ec1b2edf5281d08db40f5c14906f48ec7c8cffba2dd21f52"
-file: "libunistring@1.3.arm64.tar.bz2"
+sha256: "8e5ac04ff149c2b7fbfb7065782fc970ca2ef3cb17175d7f5b29115f1d83a008"
+file: "libunistring@1.3.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/libunistring-1.3-h1799b2a_0.tar.bz2"
 relocated: "loader_path"

@@ -1,5 +1,5 @@
-sha256: "dcc692b4ed0018b2701b9ceb28709de499513b1c5d432abd73e7f5f822da6c2d"
-file: "libevent@2.1.13.arm64.tar.bz2"
+sha256: "efc6b854aa127e261df60053e10c8e1df02ff0aaff570d5c68206ea555f899a7"
+file: "libevent@2.1.13.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/libevent-2.1.13-h6d421f9_1.tar.bz2"
 deps: "openssl@3.0.15"
 relocated: "loader_path"

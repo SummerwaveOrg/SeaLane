@@ -1,4 +1,4 @@
-sha256: "07e4efaea695d807135f4d2d217bfec586bf1be0c81b69be8088d5e2cf8a606f"
-file: "libcxx-19.1.7-ha82da77_2.conda"
+sha256: "c293c5321486aab05aedcffc6ee52567a3f43eef88148782d0aff44a40448055"
+file: "libcxx@19.1.7.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-19.1.7-ha82da77_2.conda"
 relocated: "loader_path"

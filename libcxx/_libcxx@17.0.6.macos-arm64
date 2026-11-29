@@ -1,4 +1,4 @@
-sha256: "6142537cfd65e87b25a6e320e021a7c11e0cbbf06305b870e9c602044976c003"
-file: "libcxx-17.0.6-he5c5206_4.tar.bz2"
+sha256: "1ffcaed6d90146bec61d08844430fd5c302d46b660ec7ae6bfddb2892864636d"
+file: "libcxx@17.0.6.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/libcxx-17.0.6-he5c5206_4.tar.bz2"
 relocated: "loader_path"

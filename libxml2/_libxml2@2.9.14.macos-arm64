@@ -1,5 +1,5 @@
-sha256: "7d967a5ae06ea0a2c6bfa9b9cde8b82c2f9d0f84161a2cdd7c994dd1b3b52b16"
-file: "libxml2@2.9.14.arm64.tar.bz2"
+sha256: "d09ef91cb5f62e4680bc7b7f2ef017ad779ce50eed22c9a372a629ab66e9abdc"
+file: "libxml2@2.9.14.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/libxml2-2.9.14-h8c5e841_0.tar.bz2"
 deps: "icu@68.1"
       "libiconv@1.16"

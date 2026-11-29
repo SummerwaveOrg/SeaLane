@@ -1,4 +1,4 @@
-sha256: "22d4156ce4abd5ec6de68d343fc7d15136414c0ab7f693aca5a8a10bd6c6745a"
-file: "llvm-openmp-17.0.6-h2f17746_0.tar.bz2"
+sha256: "8e8702fa2926bfcef2d70a9bb00d56712b221cde8cb0b82b5cc096f3fa172df5"
+file: "llvm-openmp@17.0.6.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/llvm-openmp-17.0.6-h2f17746_0.tar.bz2"
 relocated: "loader_path"

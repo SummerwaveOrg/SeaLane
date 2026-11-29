@@ -1,4 +1,4 @@
-sha256: "0ad8c788c3681674f100820cf5e76fcc8ec88502e7aa64f4776581985009a7be"
-file: "libcxx@23.1.2.amd64.tar.bz2"
+sha256: "98cf46596c09ddbfa946fc10284cfcdcac002d5a6e115565b79f7bc3624a6c12"
+file: "libcxx@23.1.2.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/libcxx-23.1.2-h19cb2f5_0.conda"
 relocated: "loader_path"
