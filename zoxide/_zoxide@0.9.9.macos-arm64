@@ -1,4 +1,4 @@
-sha256: "57e733d0436309dae2ed97e46bba43937209395298e1d88812d4e893900cb40a"
-file: "zoxide-0.9.9-aarch64-apple-darwin.tar.gz"
+sha256: "233f75a10a8942ed8c932b4b290c3fea4f04b6a5eb327212574a8666364f9f0a"
+file: "zoxide@0.9.9.macos-arm64.tar.bz2"
 url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.9.9/zoxide-0.9.9-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"
