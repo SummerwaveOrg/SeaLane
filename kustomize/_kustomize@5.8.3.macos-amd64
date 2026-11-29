@@ -1,4 +1,4 @@
-sha256: "d08fb85846c3d977f0e2a66e7ff45f1b5264c294685e5e726e1a8bdfe0da8dee"
-file: "kustomize_v5.8.3_darwin_amd64.tar.gz"
+sha256: "14adc374c9e5c6d6143db334fef750b26900f0d2d7f3b51c551a3718b0059cf3"
+file: "kustomize@5.8.3.macos-amd64.tar.bz2"
 url: "https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_darwin_amd64.tar.gz"
 min_os: "13.0"

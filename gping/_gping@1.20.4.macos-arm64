@@ -1,4 +1,4 @@
-sha256: "124e5c44dd05abd8f2019bb23e31cc32d700e7f2f15f74692afde53b8c30a24f"
-file: "gping-macOS-arm64.tar.gz"
+sha256: "aacbd43ac21288170c14fc2fffd304a3b024e134ab4d2d51c1e576aba3d89439"
+file: "gping@1.20.4.macos-arm64.tar.bz2"
 url: "https://github.com/orf/gping/releases/download/gping-v1.20.4/gping-macOS-arm64.tar.gz"
 min_os: "11.0"

@@ -1,4 +1,4 @@
-sha256: "eec91ee450ba50b6d4fce2800593b2ac5fdd88a73056367d2c3b870ee44de3f7"
-file: "vhs_0.11.0_Darwin_arm64.tar.gz"
+sha256: "8a90e3ae7ab878178daa90d6e1c861c55542a14aba10d97cd4874ad4c0e61335"
+file: "vhs@0.11.0.macos-arm64.tar.bz2"
 url: "https://github.com/charmbracelet/vhs/releases/download/v0.11.0/vhs_0.11.0_Darwin_arm64.tar.gz"
 min_os: "12.0"

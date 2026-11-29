@@ -1,4 +1,4 @@
-sha256: "8228d44b918af7e904a75df10f85dabf29cdedac17156d870c80968e6836b04f"
-file: "jless-v0.9.0-x86_64-apple-darwin.zip"
+sha256: "780c082d5c7b825b7cc5951487d1c6f5948451082ef5c7570bf8ac6e936df2c0"
+file: "jless@0.9.0.macos-amd64.tar.bz2"
 url: "https://github.com/PaulJuliusMartinez/jless/releases/download/v0.9.0/jless-v0.9.0-x86_64-apple-darwin.zip"
 min_os: "12.0"

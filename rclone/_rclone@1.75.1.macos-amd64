@@ -1,4 +1,4 @@
-sha256: "29253d0288b8fbbac46baad6e5f6add6cb01d462c79f10805bbd4631c4cdf82c"
-file: "rclone-v1.75.1-osx-amd64.zip"
+sha256: "810a550783587c3fb2cd9f3e724a32bfa62235ec0f24832c79c6b6501b891d27"
+file: "rclone@1.75.1.macos-amd64.tar.bz2"
 url: "https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-osx-amd64.zip"
 min_os: "26.0"

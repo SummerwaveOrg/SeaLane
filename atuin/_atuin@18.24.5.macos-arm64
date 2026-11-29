@@ -1,3 +1,3 @@
-sha256: "644e92d5667e2ebbc00758c71d5974bc907d238eaa6cdc32b24eb73dce7f9a5a"
-file: "atuin-aarch64-apple-darwin.tar.gz"
+sha256: "4375373cd17a7f1ed63756ff58b083999c1d062a2020d7cbdef8ac18dd392776"
+file: "atuin@18.24.5.macos-arm64.tar.bz2"
 url: "https://github.com/atuinsh/atuin/releases/download/v18.24.5/atuin-aarch64-apple-darwin.tar.gz"

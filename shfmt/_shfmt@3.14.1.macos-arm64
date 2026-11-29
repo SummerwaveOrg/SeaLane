@@ -1,4 +1,4 @@
-sha256: "b7c872db63553ccffc7253aba3ed7d4885a27d83f1ba567b1138c6315a5847e5"
-file: "shfmt_v3.14.1_darwin_arm64"
+sha256: "26156862c2967239af555a64cafd3af6239dcf62167b3b0843ac27fec8118176"
+file: "shfmt@3.14.1.macos-arm64.tar.bz2"
 url: "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_arm64"
 min_os: "13.0"

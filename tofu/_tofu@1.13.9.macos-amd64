@@ -1,4 +1,4 @@
-sha256: "347e2e5a2cfe2f368829572d308b2e7c1e0486b20a1779090ff06360f7551e4f"
-file: "tofu_1.13.9_darwin_amd64.tar.gz"
+sha256: "42451d7637c74a58d5eea6308616de275eb7d71db074ce7453e2e3b0c176d4f3"
+file: "tofu@1.13.9.macos-amd64.tar.bz2"
 url: "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_darwin_amd64.tar.gz"
 min_os: "13.0"

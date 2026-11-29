@@ -1,4 +1,4 @@
-sha256: "7abd71725e2fe27bed036becbf6ce79fa17964eb68491d34190011c94b8c7ca8"
-file: "yazi-aarch64-apple-darwin.zip"
+sha256: "7f6c223c1c687ce67f94d4dacea523545702d57d4c05771077a1884842bd76a6"
+file: "yazi@26.5.6.macos-arm64.tar.bz2"
 url: "https://github.com/sxyazi/yazi/releases/download/v26.5.6/yazi-aarch64-apple-darwin.zip"
 min_os: "11.0"

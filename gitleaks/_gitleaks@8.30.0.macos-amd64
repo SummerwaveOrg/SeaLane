@@ -1,4 +1,4 @@
-sha256: "ca221d012d247080c2f6f61f4b7a83bffa2453806b0c195c795bbe9a8c775ed5"
-file: "gitleaks_8.30.0_darwin_x64.tar.gz"
+sha256: "517a8618bcb208c2f2b63deee658f6291103f736928f19886a951c5e303e6b76"
+file: "gitleaks@8.30.0.macos-amd64.tar.bz2"
 url: "https://github.com/gitleaks/gitleaks/releases/download/v8.30.0/gitleaks_8.30.0_darwin_x64.tar.gz"
 min_os: "12.0"

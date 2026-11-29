@@ -1,3 +1,3 @@
-sha256: "b04a3c038a80a0e875588906dae4fd76add429d99dce31aa3615b928937b87fb"
-file: "xcbeautify-3.1.5-arm64-apple-macosx.zip"
+sha256: "920f374836e5469f4530ede1d47aebca96040fc50599fce1cdb8f6766ef87c61"
+file: "xcbeautify@3.1.5.macos-arm64.tar.bz2"
 url: "https://github.com/cpisciotta/xcbeautify/releases/download/3.1.5/xcbeautify-3.1.5-arm64-apple-macosx.zip"

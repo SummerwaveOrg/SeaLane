@@ -1,4 +1,4 @@
-sha256: "5eef77d18dfd2d1d56d1b3c415bc2d41b5b793bc63b5c7f706005d058a48a363"
-file: "dust-v1.2.7-x86_64-apple-darwin.tar.gz"
+sha256: "9fbd0a65636da1122cbf36c496a50d6d05eeb3e53d8464a05cbccf8b7eaba20f"
+file: "dust@1.2.7.macos-amd64.tar.bz2"
 url: "https://github.com/bootandy/dust/releases/download/v1.2.7/dust-v1.2.7-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

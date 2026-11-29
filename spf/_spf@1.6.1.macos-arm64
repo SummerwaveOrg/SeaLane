@@ -1,4 +1,4 @@
-sha256: "4d2e4c028b5cc870d0b3afcef88dd501fcf0d4d982ea3301f687ffd446821cb9"
-file: "superfile-darwin-v1.6.1-arm64.tar.gz"
+sha256: "5be2374771f21632ede69605c1ea744889fb261972de0eeb8ca0e2a19677a997"
+file: "spf@1.6.1.macos-arm64.tar.bz2"
 url: "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-darwin-v1.6.1-arm64.tar.gz"
 min_os: "12.0"

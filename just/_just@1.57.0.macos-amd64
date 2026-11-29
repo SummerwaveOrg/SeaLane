@@ -1,4 +1,4 @@
-sha256: "5e6ade3698095576274b2b32cc9e5d467185e8e40b04949004c04cc3d7e962dc"
-file: "just-1.57.0-x86_64-apple-darwin.tar.gz"
+sha256: "326b2953aae52a0d0339d29690dea527cca9b1f82d6eaceb25796bbd9e02f119"
+file: "just@1.57.0.macos-amd64.tar.bz2"
 url: "https://github.com/casey/just/releases/download/1.57.0/just-1.57.0-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

@@ -1,5 +1,5 @@
-sha256: "72f9ff121bdbed555892468e909dc5c4f19f23dfb66d6b58702a1c6299fbab01"
-file: "ast-grep-0.51.3-arm64.tar.xz"
+sha256: "adfb44debb2b2dc1ef9c7605824e8fc01f59f4816430f48a66288fb4eb7ba5f4"
+file: "ast-grep@0.51.3.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/ast-grep/ast-grep-0.51.3-arm64.tar.xz"
 install: "tree"
 min_os: "11.0"

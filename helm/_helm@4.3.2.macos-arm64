@@ -1,4 +1,4 @@
-sha256: "6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90"
-file: "helm-v4.3.2-darwin-arm64.tar.gz"
+sha256: "9d3bd93affc32860685c3e67654dc0dd236b45df667983b1d7172d4585832b76"
+file: "helm@4.3.2.macos-arm64.tar.bz2"
 url: "https://get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz"
 min_os: "13.0"

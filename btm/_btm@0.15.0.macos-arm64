@@ -1,4 +1,4 @@
-sha256: "6d83c9eba811dd139392fa5b04baa75225c6aa120dad36a070e636660db023fd"
-file: "bottom_aarch64-apple-darwin.tar.gz"
+sha256: "609266331c90ca861479bfba5ceb83f93b20f16d9de9681eef36484d95fe1fe2"
+file: "btm@0.15.0.macos-arm64.tar.bz2"
 url: "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

@@ -1,4 +1,4 @@
-sha256: "4a54d7b4abdf255b2bce9806641eac5568d5b7fbc820c1b5d3f9e34ea1367d60"
-file: "lazydocker_0.25.2_Darwin_arm64.tar.gz"
+sha256: "608d9588c901dcf939c9ef7e0eac70f50db674bc6aaf7336436513612c2e4249"
+file: "lazydocker@0.25.2.macos-arm64.tar.bz2"
 url: "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Darwin_arm64.tar.gz"
 min_os: "11.0"

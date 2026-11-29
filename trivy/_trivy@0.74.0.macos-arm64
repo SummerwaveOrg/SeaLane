@@ -1,3 +1,3 @@
-sha256: "1caada5e0e2091909357c7525d3aa76f4b660b13821bc143b190c7483e31cc11"
-file: "trivy_0.74.0_macOS-ARM64.tar.gz"
+sha256: "b84f7d339f766256bcb128af1111e8ff97130a7d1030827a6e5fd4572aa37b4c"
+file: "trivy@0.74.0.macos-arm64.tar.bz2"
 url: "https://github.com/aquasecurity/trivy/releases/download/v0.74.0/trivy_0.74.0_macOS-ARM64.tar.gz"

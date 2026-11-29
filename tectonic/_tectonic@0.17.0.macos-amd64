@@ -1,4 +1,4 @@
-sha256: "7c90ef5b6ddb1eb1937e4337add5237b79338e4b9676459fa91187d24d6cdf80"
-file: "tectonic-0.17.0-x86_64-apple-darwin.tar.gz"
+sha256: "cbbe1a2b06ce85bc491ef7f4a4e2f79775d369f41509f809752cbfd4fda7fb73"
+file: "tectonic@0.17.0.macos-amd64.tar.bz2"
 url: "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

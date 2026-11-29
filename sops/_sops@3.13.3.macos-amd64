@@ -1,4 +1,4 @@
-sha256: "42162d5cef10b74fcf80a045a70e658d7ce6e63d6ea1be6f347e44015714468d"
-file: "sops-v3.13.3.darwin.amd64"
+sha256: "94d3370d79519a3b3fd37adc88d1f24bd4848bee534ab4dc841d3bfc2e6a65b7"
+file: "sops@3.13.3.macos-amd64.tar.bz2"
 url: "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.darwin.amd64"
 min_os: "12.0"

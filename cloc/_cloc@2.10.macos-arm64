@@ -1,3 +1,3 @@
-sha256: "bf59272455172108072a0a106379f7509fd4349bdcfd85203bac038ccd286d83"
-file: "cloc-2.10.pl"
+sha256: "390b21547deb66c11bde41d77ad315acab9a6e060c756957c0bab9223e6d7128"
+file: "cloc@2.10.macos-arm64.tar.bz2"
 url: "https://github.com/AlDanial/cloc/releases/download/v2.10/cloc-2.10.pl"

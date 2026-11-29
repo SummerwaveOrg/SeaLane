@@ -1,4 +1,4 @@
-sha256: "952ed5e7dd3620a11ba14590e3fe1b01b496a63884688b4fdb44ed4ba74ea80f"
-file: "lsd-v1.1.3-aarch64-apple-darwin.tar.gz"
+sha256: "9bf29034cccad0015e839d33744310d4a01bc0806f946a51997d4767330d80fe"
+file: "lsd@1.1.3.macos-arm64.tar.bz2"
 url: "https://github.com/lsd-rs/lsd/releases/download/v1.1.3/lsd-v1.1.3-aarch64-apple-darwin.tar.gz"
 min_os: "14.0"

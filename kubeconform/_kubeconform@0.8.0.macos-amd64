@@ -1,3 +1,3 @@
-sha256: "71dbc87ac9f24099a62b93570e65aa06312ba6ac8aea63b7f86e9d999edf5a92"
-file: "kubeconform-darwin-amd64.tar.gz"
+sha256: "82e718e1db48c660a0472c31bb18bb656ed63cc0e68ac8bd380ee0f7aa0e7dd4"
+file: "kubeconform@0.8.0.macos-amd64.tar.bz2"
 url: "https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform-darwin-amd64.tar.gz"

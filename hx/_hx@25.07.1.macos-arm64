@@ -1,5 +1,5 @@
-sha256: "fe4425d5e29a9e8431137f9f8fb5cbe35271edfea49daf3945a81dd503aee938"
-file: "hx-25.07.1-arm64.tar.xz"
+sha256: "9ed5ce09c0417974ab46bc8aa0f4d0061d631ea2c5c49bbe9a65c3f2eaa704ef"
+file: "hx@25.07.1.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/hx/hx-25.07.1-arm64.tar.xz"
 install: "tree"
 min_os: "14.5"

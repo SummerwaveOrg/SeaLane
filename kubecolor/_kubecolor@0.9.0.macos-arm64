@@ -1,4 +1,4 @@
-sha256: "8eeb8297a54eeca266bc29fbe0d10ffcef8a7185e4c4400295696405db75ae6a"
-file: "kubecolor_0.9.0_darwin_arm64.tar.gz"
+sha256: "601f9a3e1afe05638182832593e3a40e431cbfed0e5aeb3b82d3a0eff23efcf9"
+file: "kubecolor@0.9.0.macos-arm64.tar.bz2"
 url: "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_darwin_arm64.tar.gz"
 min_os: "13.0"

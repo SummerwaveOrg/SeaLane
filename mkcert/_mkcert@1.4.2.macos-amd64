@@ -1,4 +1,4 @@
-sha256: "091b67d000d12943ab5d03644bd77869114d0e66f1a4eb91f5fab5751b8ca44f"
-file: "mkcert-v1.4.2-darwin-amd64"
+sha256: "1f54a0bc4a032eaf6e20d07635165ce53c9d89af426f8ed160e42bd2668fb6a7"
+file: "mkcert@1.4.2.macos-amd64.tar.bz2"
 url: "https://github.com/FiloSottile/mkcert/releases/download/v1.4.2/mkcert-v1.4.2-darwin-amd64"
 min_os: "10.9"

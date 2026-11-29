@@ -1,4 +1,4 @@
-sha256: "0b66666577b551e2adba9cdcf35a265ae595c5b8d4b500acb85817c4678d2f85"
-file: "bat-v0.26.0-aarch64-apple-darwin.tar.gz"
+sha256: "2f2a198984836f70a07212c50ac6c509bf12cb0f609a5562d264c1e4459c7b51"
+file: "bat@0.26.0.macos-arm64.tar.bz2"
 url: "https://github.com/sharkdp/bat/releases/download/v0.26.0/bat-v0.26.0-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

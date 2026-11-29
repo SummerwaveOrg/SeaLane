@@ -1,4 +1,4 @@
-sha256: "6a0b9d99a73a70326fc30079d1b70f03c9593f1b1d441c64a93907e79baec815"
-file: "stern_1.35.0_darwin_amd64.tar.gz"
+sha256: "e5fa619b46695df604688fb4b4ccc4ff20793d57d9ed71e83c8cac26447452b7"
+file: "stern@1.35.0.macos-amd64.tar.bz2"
 url: "https://github.com/stern/stern/releases/download/v1.35.0/stern_1.35.0_darwin_amd64.tar.gz"
 min_os: "13.0"

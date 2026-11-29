@@ -1,4 +1,4 @@
-sha256: "bbd2f14826328eee7679da7221f2bc3afb011f6a928b848c80c321f6046ddf81"
-file: "shellcheck-v0.10.0.darwin.aarch64.tar.xz"
+sha256: "30ca136278381813f38ed1b05678ad4d1bcf5c3f006609e61a82ad55ef9abc46"
+file: "shellcheck@0.10.0.macos-arm64.tar.bz2"
 url: "https://github.com/koalaman/shellcheck/releases/download/v0.10.0/shellcheck-v0.10.0.darwin.aarch64.tar.xz"
 min_os: "11.0"

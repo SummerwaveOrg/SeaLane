@@ -1,4 +1,4 @@
-sha256: "ce7ac70c3b7cf90f2273b4fa62d24576727c5fd55c60dc3820221c05320c7589"
-file: "jj-v0.47.1-x86_64-apple-darwin.tar.gz"
+sha256: "4f1da204ab92750421deb8ac3cd585ef4c6ab10db5c28c8d5da316cbb0ef66f4"
+file: "jj@0.47.1.macos-amd64.tar.bz2"
 url: "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

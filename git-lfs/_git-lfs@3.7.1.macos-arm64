@@ -1,3 +1,3 @@
-sha256: "76260fb34f4ee622ff0a66b857e5954aa49c7e343a92e57a1ec4a760618c94b2"
-file: "git-lfs-darwin-arm64-v3.7.1.zip"
+sha256: "80881e08556d93fb0735e1d395fdf1428a8a840711d3bfdac2078e4ca0bcd817"
+file: "git-lfs@3.7.1.macos-arm64.tar.bz2"
 url: "https://github.com/git-lfs/git-lfs/releases/download/v3.7.1/git-lfs-darwin-arm64-v3.7.1.zip"

@@ -1,4 +1,4 @@
-sha256: "450efaa1925c063c244c06129663eafbe68caca8ad59fd214fc45db12803ed62"
-file: "XCLogParser-macOS-arm64-v0.2.50.zip"
+sha256: "2439414b47aaf419f4af99f114dc0ea4261171f1b8f8d179000293969a61f365"
+file: "xclogparser@0.2.50.macos-arm64.tar.bz2"
 url: "https://github.com/MobileNativeFoundation/XCLogParser/releases/download/v0.2.50/XCLogParser-macOS-arm64-v0.2.50.zip"
 min_os: "11.0"

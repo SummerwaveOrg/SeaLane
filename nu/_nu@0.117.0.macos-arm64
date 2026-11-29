@@ -1,5 +1,5 @@
-sha256: "f8f26fb36324d12520c6d456e0dbbb97cb6aecaa4dcda3f8bb1f35c735fef9b8"
-file: "nu-0.117.0-arm64.tar.xz"
+sha256: "49b69995e9865084adc5a41e392fc60199eead0b985180d49d6ee3335f7815dd"
+file: "nu@0.117.0.macos-arm64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/nu/nu-0.117.0-arm64.tar.xz"
 install: "tree"
 min_os: "11.0"

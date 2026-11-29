@@ -1,4 +1,4 @@
-sha256: "50ae3e996c974a0bf32ea7d10f495070df33f1b43e0616b2769e3d4821ed8f48"
-file: "just-1.58.0-aarch64-apple-darwin.tar.gz"
+sha256: "2662982427d9f0e7e3d22d58d020d84227dc29734b96ac08b02fa2cc0484fb78"
+file: "just@1.58.0.macos-arm64.tar.bz2"
 url: "https://github.com/casey/just/releases/download/1.58.0/just-1.58.0-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

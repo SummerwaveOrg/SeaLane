@@ -1,3 +1,3 @@
-sha256: "eabb02412b2e97c535ca4422a9cb7e41980861f7bdb8532d3c64bcda91ab9bff"
-file: "test_bin_no_ext"
+sha256: "2907bedae4f8b1c1286dab7e4e6edcca15d69c7046ad10c87ab7c63b211db00e"
+file: "test_bin_no_ext@1.0.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/pkgtest/releases/download/1.0/test_bin_no_ext"

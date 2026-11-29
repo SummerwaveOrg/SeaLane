@@ -1,4 +1,4 @@
-sha256: "b1c07e42238485bdcbed0982766f58b4daa631f0a33870100054ef5fbb4a3c4b"
-file: "xh-v0.26.3-x86_64-apple-darwin.tar.gz"
+sha256: "56e61087414fee979df259b1dba79f06f16e93fdb8ab589930e2eefe7dab34ed"
+file: "xh@0.26.3.macos-amd64.tar.bz2"
 url: "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

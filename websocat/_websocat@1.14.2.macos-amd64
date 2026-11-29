@@ -1,4 +1,4 @@
-sha256: "220b2706d32b1b87d4aa5dc2f50741032874754658aaaac914738c4aad10be9c"
-file: "websocat.x86_64-apple-darwin"
+sha256: "910e864b6ae78698dd788ebc1c28dd9f3c16231e02d77bf1d47bd1ca0c478bb2"
+file: "websocat@1.14.2.macos-amd64.tar.bz2"
 url: "https://github.com/vi/websocat/releases/download/v1.14.2/websocat.x86_64-apple-darwin"
 min_os: "13.0"

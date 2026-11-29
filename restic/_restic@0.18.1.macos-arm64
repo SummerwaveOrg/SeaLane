@@ -1,4 +1,4 @@
-sha256: "193fccc8bb4567b498923bc70261e104ff22be88016f0f108b035dad372ab711"
-file: "restic_0.18.1_darwin_arm64.bz2"
+sha256: "0f3296723b445f30184ad2da91a7c15309d5f030036f9869dba8f76746b976be"
+file: "restic@0.18.1.macos-arm64.tar.bz2"
 url: "https://github.com/restic/restic/releases/download/v0.18.1/restic_0.18.1_darwin_arm64.bz2"
 min_os: "12.0"

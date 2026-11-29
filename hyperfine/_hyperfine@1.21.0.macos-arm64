@@ -1,4 +1,4 @@
-sha256: "4a6e8d9fad128557b31c471d81c60dd1576729c5ab2841998c457a3467ce4469"
-file: "hyperfine-v1.21.0-aarch64-apple-darwin.tar.gz"
+sha256: "41d6f5700493b1d0320138eaa6f166259535063c5857c425ece493842e96695b"
+file: "hyperfine@1.21.0.macos-arm64.tar.bz2"
 url: "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

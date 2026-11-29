@@ -1,4 +1,4 @@
-sha256: "30210c7c539c7954db94c063cd98b43fd0a0cad285d656dbbce2a40aee2e79be"
-file: "typst-x86_64-apple-darwin.tar.xz"
+sha256: "8b4040706d1f496497c72180bc0bc57f4add2d6a4d6d8660670c161f2ae46d6a"
+file: "typst@0.15.0.macos-amd64.tar.bz2"
 url: "https://github.com/typst/typst/releases/download/v0.15.0/typst-x86_64-apple-darwin.tar.xz"
 min_os: "10.12"

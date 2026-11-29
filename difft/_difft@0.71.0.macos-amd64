@@ -1,4 +1,4 @@
-sha256: "390b5299b0bc5059b5617f448eb1f3cb42c689933258fc57770c24d257a5d8a8"
-file: "difft-0.71.0-x86_64-apple-darwin.tar.gz"
+sha256: "7e0f7c03c64f61e25b93c427435b1dcbbd50e167704cdc6bf891bb8045a8aa11"
+file: "difft@0.71.0.macos-amd64.tar.bz2"
 url: "https://github.com/Wilfred/difftastic/releases/download/0.71.0/difft-0.71.0-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

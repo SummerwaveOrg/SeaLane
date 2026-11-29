@@ -1,4 +1,4 @@
-sha256: "ffe9bb18b23d5ed1eae50237aecdbb523d016e96da0bd4e7aa432040acfc3fde"
-file: "hadolint-macos-x86_64"
+sha256: "db0864118970c357501e29f2f4c3339d534a6d01d1c22fde0f928f36b8b44b8d"
+file: "hadolint@2.15.1.macos-amd64.tar.bz2"
 url: "https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-x86_64"
 min_os: "15.0"

@@ -1,3 +1,3 @@
-sha256: "0f192b7ec147ab6288885d6351d9ab67367640029b4377576ef46dd79cf7b202"
-file: "yt-dlp_macos"
+sha256: "0d83504e43b170f611dc9df2af8de4a3711c6cac02ad3850372720de577c3e19"
+file: "yt-dlp@2026.08.19.macos-amd64.tar.bz2"
 url: "https://github.com/yt-dlp/yt-dlp/releases/download/2026.08.19/yt-dlp_macos"

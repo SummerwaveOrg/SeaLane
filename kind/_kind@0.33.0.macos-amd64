@@ -1,4 +1,4 @@
-sha256: "5a99f26f57246dc9319dd294803313197a0f34d33c525b3ea8b655db5916ece0"
-file: "kind-darwin-amd64"
+sha256: "f31f5df9dc872d254b7562f51d743e80001f6ef2166c8cd1dba58df5bf55991a"
+file: "kind@0.33.0.macos-amd64.tar.bz2"
 url: "https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-darwin-amd64"
 min_os: "12.0"

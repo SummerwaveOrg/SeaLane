@@ -1,4 +1,4 @@
-sha256: "6bcbdcc888cdcce62fc14c52c308ded4b8d928f597bb79ed5b9cf3f55c22fda1"
-file: "gping-macOS-x86_64.tar.gz"
+sha256: "cdc18b986325b3d554d631a2e10d994474903fc66a91a493039a70fc4304af7f"
+file: "gping@1.19.0.macos-amd64.tar.bz2"
 url: "https://github.com/orf/gping/releases/download/gping-v1.19.0/gping-macOS-x86_64.tar.gz"
 min_os: "10.12"

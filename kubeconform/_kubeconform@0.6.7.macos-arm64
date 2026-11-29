@@ -1,4 +1,4 @@
-sha256: "cbb47d938a8d18eb5f79cb33663b2cecdee0c8ac0bf562ebcfca903df5f0802f"
-file: "kubeconform-darwin-arm64.tar.gz"
+sha256: "518c7aea347cc998fa1363ca6cb2438cd7c105dd3dc3c3bfac918f8c71df6733"
+file: "kubeconform@0.6.7.macos-arm64.tar.bz2"
 url: "https://github.com/yannh/kubeconform/releases/download/v0.6.7/kubeconform-darwin-arm64.tar.gz"
 min_os: "11.0"

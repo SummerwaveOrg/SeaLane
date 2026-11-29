@@ -1,4 +1,4 @@
-sha256: "b8c9b5150ca6d902474a115cf7e535831081b9ae10cbe561ea36c82bb3823d02"
-file: "kubectx_v0.11.0_darwin_arm64.tar.gz"
+sha256: "afa101206de8c8caf0c77c136d090f60c133d7739944866d28317e0a2b131619"
+file: "kubectx@0.11.0.macos-arm64.tar.bz2"
 url: "https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubectx_v0.11.0_darwin_arm64.tar.gz"
 min_os: "12.0"

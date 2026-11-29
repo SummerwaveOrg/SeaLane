@@ -1,4 +1,4 @@
-sha256: "b8be90176d0f24daebae7b5aaddac52ebfae395df6d99f5e0e54656db00868cb"
-file: "syncthing-macos-amd64-v2.1.7.zip"
+sha256: "2dc6e4d3f03e7a0c4b846cfa153eead22b0ec4f62f992033518bd53b1d6c5551"
+file: "syncthing@2.1.7.macos-amd64.tar.bz2"
 url: "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-amd64-v2.1.7.zip"
 min_os: "26.0"

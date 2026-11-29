@@ -1,3 +1,3 @@
-sha256: "829b1223d968ec84b7e0f2374971f77a9b7443d99a7dfbbaa68bc374a0fe8a93"
-file: "dust-v1.2.8-aarch64-apple-darwin.tar.gz"
+sha256: "347b382055b3c748d3717f35aed7fafa368d0af0567723eabecc0067eae99331"
+file: "dust@1.2.8.macos-arm64.tar.bz2"
 url: "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-aarch64-apple-darwin.tar.gz"

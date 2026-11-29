@@ -1,4 +1,4 @@
-sha256: "9dfb6451c83cac377af9c155822c4ef6c61a1409cb0266580def052291846f58"
-file: "xh-v0.24.1-aarch64-apple-darwin.tar.gz"
+sha256: "977528f0e1716c4842fb59154fd5cec0d15a727406cf6803c61485b75f4fc5d9"
+file: "xh@0.24.1.macos-arm64.tar.bz2"
 url: "https://github.com/ducaale/xh/releases/download/v0.24.1/xh-v0.24.1-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

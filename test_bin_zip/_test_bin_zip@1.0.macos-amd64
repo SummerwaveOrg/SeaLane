@@ -1,3 +1,3 @@
-sha256: "e755b742ef67426aca994abf8adcf50054f5b21520c80f42b35de55a2be3eb5f"
-file: "test_bin.zip"
+sha256: "596cf43eabdd509b463a25ced6debe8525585c64c4d543c30e7457b9c4a4b689"
+file: "test_bin_zip@1.0.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/pkgtest/releases/download/1.0/test_bin.zip"

@@ -1,4 +1,4 @@
-sha256: "014649c0c75e188fd70d40f787ee7cb83e7c2926264cd4e72c300d0198922371"
-file: "nvim-macos-x86_64.tar.gz"
+sha256: "3dbb92663aee67a76b159a483cf69e4b571fe83d76400a9daed6f65799286551"
+file: "nvim@0.11.7.macos-amd64.tar.bz2"
 url: "https://github.com/neovim/neovim/releases/download/v0.11.7/nvim-macos-x86_64.tar.gz"
 install: "tree"

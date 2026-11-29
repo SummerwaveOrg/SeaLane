@@ -1,3 +1,3 @@
-sha256: "cf850a81b908f8eef0331e6b18776da2767bcac639ca84472311dad20008495c"
-file: "helm-v3.22.1-darwin-amd64.tar.gz"
+sha256: "d2ca31330fe594021b43279e84a077c373510cbba6f4444ebdb64e499406fe67"
+file: "helm@3.22.1.macos-amd64.tar.bz2"
 url: "https://get.helm.sh/helm-v3.22.1-darwin-amd64.tar.gz"

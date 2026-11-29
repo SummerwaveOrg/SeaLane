@@ -1,4 +1,4 @@
-sha256: "7498df3d3a9562c81edf45df83fa33aa02e3684b06a9e992647444b2ba94280d"
-file: "taskwarrior-tui-aarch64-apple-darwin.tar.gz"
+sha256: "de4f7c0eeac5a659db0fea33b188fe08f20506f7f5b7f3219e224bff6502206e"
+file: "taskwarrior-tui@0.27.0.macos-arm64.tar.bz2"
 url: "https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui-aarch64-apple-darwin.tar.gz"
 min_os: "11.0"

@@ -1,5 +1,5 @@
-sha256: "f95498e03715e0557ad65f4aad8846691d9ae4513d874a02092fb5f3bba9708e"
-file: "checkra1n-0.12.4.tar.xz"
+sha256: "9cce54b22a6187ab6193515f6b263d640955e1276b011177951ce3dbf586af84"
+file: "checkra1n@0.12.4.macos-amd64.tar.bz2"
 url: "https://github.com/MacWaveOrg/Ports/releases/download/checkra1n/checkra1n-0.12.4.tar.xz"
 install: "tree"
 min_os: "10.9"

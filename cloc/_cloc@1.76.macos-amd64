@@ -1,3 +1,3 @@
-sha256: "f1d0a0a6c30cfe02349630828a6cdca7e047ac2e2557810bebf51e25a0d10d20"
-file: "cloc-1.76.pl"
+sha256: "37c9d80b8ea7c1b87b1e0bdd8275daa615f274563488c5dd9492645b416915a3"
+file: "cloc@1.76.macos-amd64.tar.bz2"
 url: "https://github.com/AlDanial/cloc/releases/download/1.76/cloc-1.76.pl"

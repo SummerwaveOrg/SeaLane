@@ -1,3 +1,3 @@
-sha256: "ac78b8953c5087852437bfa0abfcc7908db1f7a7b7ab0e39e114a9454bb335a4"
-file: "delta-0.21.2-aarch64-apple-darwin.tar.gz"
+sha256: "a213340de6b4febed0724d0f1e5c0ddfc0a6086e36c95ae07ffa0dbe98a729de"
+file: "delta@0.21.2.macos-arm64.tar.bz2"
 url: "https://github.com/dandavison/delta/releases/download/0.21.2/delta-0.21.2-aarch64-apple-darwin.tar.gz"

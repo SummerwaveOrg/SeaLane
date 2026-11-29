@@ -1,4 +1,4 @@
-sha256: "fbc7013ba09d117396dabf16783281c2add47fc01cdac4855464a03526dc96ee"
-file: "duckdb-cli-osx-amd64.tar.gz"
+sha256: "7270b0d4aa301dcd2d5cb116df1282522710334dcef8ba1f424940438dc17806"
+file: "duckdb@2.0.0.macos-amd64.tar.bz2"
 url: "https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-osx-amd64.tar.gz"
 min_os: "11.0"

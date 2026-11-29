@@ -1,4 +1,4 @@
-sha256: "3137dbf28948ee844e0fb3e584d9b5de6879d73d9f0cb7eff3ad64930601d307"
-file: "ollama-darwin.tgz"
+sha256: "670ab7906efac239fe40e6408e2879c353095b05aebf5890d2dab01d7a62361d"
+file: "ollama@0.35.1.macos-amd64.tar.bz2"
 url: "https://github.com/ollama/ollama/releases/download/v0.35.1/ollama-darwin.tgz"
 min_os: "26.2"

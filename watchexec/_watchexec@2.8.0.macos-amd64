@@ -1,4 +1,4 @@
-sha256: "b7f694ad19c1cf168388f3295a5e825425f7dac5cd27cffd2d89a51ed4ab0f22"
-file: "watchexec-2.8.0-x86_64-apple-darwin.tar.xz"
+sha256: "7042ae3a769a3d84cefa2403a12b8158ab3567a2abec72b9ff4e98f10c35c6be"
+file: "watchexec@2.8.0.macos-amd64.tar.bz2"
 url: "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-apple-darwin.tar.xz"
 min_os: "10.12"
