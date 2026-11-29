@@ -1,4 +1,4 @@
-sha256: "5548f406a4b6f5695903bdea83f77ce47ec12c8c0e62dabd33122d8f133e4207"
-file: "starship-x86_64-apple-darwin.tar.gz"
+sha256: "e064781051820a7fac58c3465301defd7e0b1137d10f55751f909783eae94247"
+file: "starship@1.26.0.macos-amd64.tar.bz2"
 url: "https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-apple-darwin.tar.gz"
 min_os: "10.12"

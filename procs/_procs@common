@@ -1,0 +1,6 @@
+bin_name: "procs"
+des: "A modern replacement for ps"
+hom: "https://github.com/dalance/procs"
+lic: "MIT"
+aut: "dalance"
+kind: "pkg"

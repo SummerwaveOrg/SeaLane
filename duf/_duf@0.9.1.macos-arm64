@@ -1,0 +1,4 @@
+sha256: "4cab8f7be0228751b518d6ec0776410f9c31311523c19b78a1e45cdfa55035b5"
+file: "duf@0.9.1.macos-arm64.tar.bz2"
+url: "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_darwin_arm64.tar.gz"
+min_os: "11.0"

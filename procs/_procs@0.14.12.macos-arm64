@@ -1,0 +1,4 @@
+sha256: "420eb5e10b721261ecccc60fc36ddfb9ad5976349ebc8cbf0f1becb08ddf0f36"
+file: "procs@0.14.12.macos-arm64.tar.bz2"
+url: "https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-aarch64-mac.zip"
+min_os: "11.0"

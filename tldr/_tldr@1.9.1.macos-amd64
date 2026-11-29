@@ -1,4 +1,4 @@
-sha256: "06189e82d407d2f3193b9a22d2b6a289a271677142b993af2cee0c2120e12111"
-file: "tealdeer-macos-x86_64"
+sha256: "bb57dd3b4754696470e293e35a363e07efbd3fe14962e3e3ff9da05451231b6a"
+file: "tldr@1.9.1.macos-amd64.tar.bz2"
 url: "https://github.com/tealdeer-rs/tealdeer/releases/download/v1.9.1/tealdeer-macos-x86_64"
 min_os: "10.12"
