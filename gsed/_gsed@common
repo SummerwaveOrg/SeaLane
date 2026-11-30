@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "GNU sed (g-prefixed so the system sed keeps its name)"
+hom: "https://www.gnu.org/software/sed/"
+lic: "GPL-3.0-or-later"
+aut: "Free Software Foundation"
+bin_name: "gsed"

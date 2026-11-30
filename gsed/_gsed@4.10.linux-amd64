@@ -1,0 +1,5 @@
+sha256: "0a6c746661c03a4a13e95034103b13281c49fd357813e925ced43868e85b4d1a"
+file: "gsed@4.10.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/sed-4.10-h529d415_1.conda"
+relocated: "loader_path"
+install: "tree"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "GNU make 4.4.1 (g-prefixed so the system make 3.81 keeps its name)"
+hom: "https://www.gnu.org/software/make/"
+lic: "GPL-3.0-or-later"
+aut: "Free Software Foundation"
+bin_name: "gmake"

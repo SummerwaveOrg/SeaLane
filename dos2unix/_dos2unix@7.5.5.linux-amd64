@@ -1,0 +1,5 @@
+sha256: "101d97d8bb24fc56b45d99304fcbde7fd811916b18fe6e121d2e2a07a9fdca44"
+file: "dos2unix@7.5.5.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/dos2unix-7.5.5-ha4b6fd6_1.conda"
+relocated: "loader_path"
+install: "tree"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Convert text files between DOS/Mac/Unix line endings"
+hom: "https://waterlan.home.xs4all.nl/dos2unix.html"
+lic: "BSD-2-Clause"
+aut: "Erwin Waterlander"
+bin_name: "dos2unix"

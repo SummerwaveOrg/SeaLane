@@ -1,0 +1,6 @@
+sha256: "69ae4854c7457ae287b83153649aeee1e3ad4869d2c700e7d909c84e92297fe2"
+file: "gmake@4.4.1.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/make-4.4.1-hd77389f_4.conda"
+min_os: "10.13"
+relocated: "loader_path"
+install: "tree"
