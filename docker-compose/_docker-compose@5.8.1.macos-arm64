@@ -1,0 +1,3 @@
+sha256: "775ddf9cfad37b21a29dd83707481d3806c2a83ed2139bc5f19543857d341d81"
+file: "docker-compose-darwin-aarch64"
+url: "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-aarch64"
