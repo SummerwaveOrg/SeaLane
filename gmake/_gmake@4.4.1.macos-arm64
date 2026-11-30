@@ -1,4 +1,4 @@
-sha256: "2b19e303079f4f461dcc0c830c3955ddf24ede5716739116932b38b346e20667"
+sha256: "17a4d9e667a9ab7be7121fff64a963a963768598eb6258a4453b235a3c8b4b03"
 file: "gmake@4.4.1.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/make-4.4.1-h63fc045_4.conda"
 min_os: "11.0"
