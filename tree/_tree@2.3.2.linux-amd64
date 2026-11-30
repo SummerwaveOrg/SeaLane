@@ -1,5 +1,4 @@
 sha256: "2ed90698ed049c1ec6fbcbb0d2a6f2e42b95401c7569258d587b781a19c0508b"
 file: "tree@2.3.2.linux-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/linux-64/tree-2.3.2-hb03c661_0.conda"
-install: "tree"
 relocated: "loader_path"
