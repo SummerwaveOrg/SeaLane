@@ -8,7 +8,10 @@ import sys
 from collections import defaultdict
 
 
-PATH_RE = re.compile(r"^pkg/pkginfo_(?:arm64|amd64)/([^/]+)/_[^@]+@(.+)$")
+# 1.0 布局：<包>/_<包>@<版本>.<os>-<arch>
+PATH_RE = re.compile(
+    r"^(?P<package>[^/]+)/_[^@]+@(?P<version>.+)\.(?:macos|linux)-(?:arm64|amd64)$"
+)
 METADATA_SUFFIX = "@common"
 
 
@@ -26,7 +29,7 @@ def release_notes(paths: list[str]) -> str:
             continue
         match = PATH_RE.fullmatch(stripped)
         if match:
-            package, version = match.groups()
+            package, version = match.group("package"), match.group("version")
             packages[package].add(version)
     if not packages:
         raise ValueError("the merged pull request contains no package version records")

@@ -9,8 +9,10 @@ from build_index_release import release_notes
 from check_package_updates import (
     classify_arch,
     discover_updates,
+    installable_asset_name,
     matching_asset,
     MACOS_RE,
+    LINUX_RE,
     parse_github_release_url,
     version_from_tag,
     version_tuple,
@@ -29,6 +31,20 @@ class PackageUpdateTests(unittest.TestCase):
         self.assertEqual(classify_arch("tool-linux-aarch64.tar.gz"), "arm64")
         self.assertIsNotNone(MACOS_RE.search("tool-mac-arm64.zip"))
         self.assertIsNotNone(MACOS_RE.search("tool-macos-arm64.zip"))
+        # linux 资产的命名比 macOS 乱：gnu / musl / unknown-linux 都算同一个平台
+        self.assertIsNotNone(LINUX_RE.search("ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz"))
+        self.assertIsNotNone(LINUX_RE.search("tool-x86_64-unknown-linux-musl.tar.gz"))
+        self.assertIsNone(LINUX_RE.search("tool-darwin-arm64.tar.gz"))
+
+    def test_non_archive_assets_are_not_candidates(self):
+        # 上游 release 里混着 .deb/.rpm/.sha256，它们也可能命中「架构 + 平台 + 名字形状」，
+        # 但装上去是个包格式（bat 的 musl .deb 真被选中过一次）—— 先按扩展名筛掉。
+        self.assertTrue(installable_asset_name("bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz"))
+        self.assertTrue(installable_asset_name("jq-linux-amd64"))
+        self.assertFalse(installable_asset_name("bat-musl_0.27.0_musl-linux-amd64.deb"))
+        self.assertFalse(installable_asset_name("tool_1.2.3_amd64.rpm"))
+        self.assertFalse(installable_asset_name("tool-linux-amd64.tar.gz.sha256"))
+        self.assertFalse(installable_asset_name("tool-linux-amd64.sig"))
 
     def test_version_parsing_is_conservative(self):
         self.assertEqual(version_from_tag("v1.2.3"), "1.2.3")
@@ -85,10 +101,10 @@ class PackageUpdateTests(unittest.TestCase):
             digest = "a" * 64
             old_digest = "b" * 64
             assets = []
+            package_dir = root / "tool"
+            package_dir.mkdir(parents=True)
             for arch, asset_arch in (("arm64", "arm64"), ("amd64", "x86_64")):
-                package_dir = root / "pkg" / f"pkginfo_{arch}" / "tool"
-                package_dir.mkdir(parents=True)
-                (package_dir / "_tool@1.2.0").write_text(
+                (package_dir / f"_tool@1.2.0.macos-{arch}").write_text(
                     f'sha256: "{old_digest}"\n'
                     f'url: "https://github.com/example/tool/releases/download/v1.2.0/tool-1.2.0-macos-{asset_arch}.zip"\n',
                     encoding="utf-8",
@@ -113,8 +129,8 @@ class PackageUpdateTests(unittest.TestCase):
                 updates, skipped = discover_updates(root)
 
         self.assertEqual(
-            {(item["package"], item["version"], item["arch"]) for item in updates},
-            {("tool", "1.3.0", "arm64"), ("tool", "1.3.0", "amd64")},
+            {(item["package"], item["version"], item["arch"], item["os"]) for item in updates},
+            {("tool", "1.3.0", "arm64", "macos"), ("tool", "1.3.0", "amd64", "macos")},
         )
         self.assertEqual(skipped, [])
         fetch.assert_called_once()
@@ -125,10 +141,9 @@ class PackageUpdateTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
             digest = "a" * 64
-            (root / "pkg" / "pkginfo_amd64").mkdir(parents=True)
-            package_dir = root / "pkg" / "pkginfo_arm64" / "tool"
+            package_dir = root / "tool"
             package_dir.mkdir(parents=True)
-            (package_dir / "_tool@1.2.0").write_text(
+            (package_dir / "_tool@1.2.0.macos-arm64").write_text(
                 f'sha256: "{"b" * 64}"\n'
                 'url: "https://github.com/example/tool/releases/download/v1.2.0/tool-1.2.0-macos-arm64.zip"\n',
                 encoding="utf-8",
@@ -158,12 +173,11 @@ class PackageUpdateTests(unittest.TestCase):
     def test_one_failing_package_does_not_abort_the_run(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
-            (root / "pkg" / "pkginfo_amd64").mkdir(parents=True)
             digest = "b" * 64
             for name in ("broken", "fine"):
-                package_dir = root / "pkg" / "pkginfo_arm64" / name
+                package_dir = root / name
                 package_dir.mkdir(parents=True)
-                (package_dir / f"_{name}@1.2.0").write_text(
+                (package_dir / f"_{name}@1.2.0.macos-arm64").write_text(
                     f'sha256: "{digest}"\n'
                     f'url: "https://github.com/example/{name}/releases/download/v1.2.0/'
                     f'{name}-1.2.0-macos-arm64.zip"\n',
@@ -201,10 +215,9 @@ class PackageUpdateTests(unittest.TestCase):
     def test_a_total_api_outage_still_fails_loudly(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)
-            (root / "pkg" / "pkginfo_amd64").mkdir(parents=True)
-            package_dir = root / "pkg" / "pkginfo_arm64" / "tool"
+            package_dir = root / "tool"
             package_dir.mkdir(parents=True)
-            (package_dir / "_tool@1.2.0").write_text(
+            (package_dir / "_tool@1.2.0.macos-arm64").write_text(
                 f'sha256: "{"b" * 64}"\n'
                 'url: "https://github.com/example/tool/releases/download/v1.2.0/tool-1.2.0-macos-arm64.zip"\n',
                 encoding="utf-8",
@@ -221,9 +234,9 @@ class IndexReleaseNotesTests(unittest.TestCase):
     def test_metadata_records_are_not_versions(self):
         notes = release_notes(
             [
-                "pkg/pkginfo_arm64/tool/_tool@1.3.0",
-                "pkg/pkginfo_amd64/tool/_tool@1.3.0",
-                "pkg/pkginfo_arm64/tool/_tool@common",
+                "tool/_tool@1.3.0.macos-arm64",
+                "tool/_tool@1.3.0.linux-amd64",
+                "tool/_tool@common",
                 "README.md",
             ]
         )
@@ -231,13 +244,13 @@ class IndexReleaseNotesTests(unittest.TestCase):
         self.assertNotIn("common", notes)
 
     def test_notes_are_bilingual(self):
-        notes = release_notes(["pkg/pkginfo_arm64/jq/_jq@1.9.0"])
+        notes = release_notes(["jq/_jq@1.9.0.macos-arm64"])
         self.assertIn("Index Update", notes)
         self.assertIn("增加软件包的新版本", notes)
 
     def test_only_metadata_paths_are_an_error(self):
         with self.assertRaises(ValueError):
-            release_notes(["pkg/pkginfo_arm64/tool/_tool@common"])
+            release_notes(["tool/_tool@common"])
 
 
 class UpdateRecordValidationTests(unittest.TestCase):
@@ -258,20 +271,20 @@ class UpdateRecordValidationTests(unittest.TestCase):
 
     def test_metadata_records_are_not_version_records(self):
         path = self.write_record(
-            "pkg/pkginfo_arm64/tool/_tool@common", 'hom: "https://example.com"\n'
+            "tool/_tool@common", 'hom: "https://example.com"\n'
         )
         self.assertEqual(validate(path), [])
 
     def test_fixture_packages_are_not_validated(self):
         path = self.write_record(
-            "pkg/pkginfo_arm64/test_no_sha256/_test_no_sha256@1.0.0",
+            "test_no_sha256/_test_no_sha256@1.0.0.macos-arm64",
             'url: "https://raw.githubusercontent.com/MacWaveOrg/MacWave/main/test_no_sha256"\n',
         )
         self.assertEqual(validate(path), [])
 
     def test_conda_style_architecture_in_the_url_path_is_accepted(self):
         path = self.write_record(
-            "pkg/pkginfo_amd64/tree/_tree@2.2.1",
+            "tree/_tree@2.2.1.macos-amd64",
             f'sha256: "{"a" * 64}"\n'
             'file: "tree-2.2.1-h6e16a3a_0.conda"\n'
             'url: "https://conda.anaconda.org/conda-forge/osx-64/tree-2.2.1-h6e16a3a_0.conda"\n',
@@ -281,7 +294,7 @@ class UpdateRecordValidationTests(unittest.TestCase):
     def test_records_without_a_file_field_are_rejected(self):
         # 这类记录装不上，但索引里看着完全正常 —— 只能在这里拦。
         path = self.write_record(
-            "pkg/pkginfo_arm64/tool/_tool@1.3.0",
+            "tool/_tool@1.3.0.macos-arm64",
             f'sha256: "{"c" * 64}"\n'
             'url: "https://github.com/example/tool/releases/download/v1.3.0/tool-macos-arm64.zip"\n',
         )
@@ -291,7 +304,7 @@ class UpdateRecordValidationTests(unittest.TestCase):
 
     def test_contradictory_architecture_is_rejected(self):
         path = self.write_record(
-            "pkg/pkginfo_amd64/tool/_tool@1.3.0",
+            "tool/_tool@1.3.0.macos-amd64",
             f'sha256: "{"b" * 64}"\n'
             'file: "tool-macos-arm64.zip"\n'
             'url: "https://github.com/example/tool/releases/download/v1.3.0/tool-macos-arm64.zip"\n',

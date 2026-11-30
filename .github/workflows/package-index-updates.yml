@@ -40,7 +40,8 @@ jobs:
 
       - name: Validate generated records
         run: |
-          mapfile -t records < <(git ls-files --others --exclude-standard -- 'pkg/pkginfo_*/*/_*@*')
+          # 1.0 布局：<包>/_<包>@<版本>.<os>-<arch>，平台与架构都在文件名里。
+          mapfile -t records < <(git ls-files --others --exclude-standard -- '*/_*@*.macos-*' '*/_*@*.linux-*')
           if [ "${#records[@]}" -gt 0 ]; then
             python3 scripts/validate_update_records.py "${records[@]}"
           fi
@@ -88,7 +89,7 @@ jobs:
         run: |
           git fetch origin "$BASE_REF"
           git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" \
-            -- 'pkg/pkginfo_*/*/_*@*' > "$RUNNER_TEMP/changed-records.txt"
+            -- '*/_*@*.macos-*' '*/_*@*.linux-*' > "$RUNNER_TEMP/changed-records.txt"
           if [ ! -s "$RUNNER_TEMP/changed-records.txt" ]; then
             echo "No package version records changed."
             exit 0
@@ -129,12 +130,15 @@ jobs:
             | python3 scripts/build_index_release.py > "$RUNNER_TEMP/release-notes.md"
           cat "$RUNNER_TEMP/release-notes.md" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Publish Index Update release in MacWave
+      # Index Update 发布在**索引仓库自己**上：客户端读的是 sealane/HEAD 与
+      # latest.toml，不读 release；官网的版本闸门读的则是 Summerwave 的最新 release
+      # —— 把 Index Update 塞进那边会把版本号读成 index2026113001。
+      - name: Publish Index Update release in this repository
         env:
           GH_TOKEN: ${{ secrets.MACWAVE_RELEASE_TOKEN }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
-            echo "::error::Set the MACWAVE_RELEASE_TOKEN secret in MacWaveOrg/infosource."
+            echo "::error::Set the MACWAVE_RELEASE_TOKEN secret in SummerwaveOrg/SeaLane."
             exit 1
           fi
 
@@ -142,7 +146,7 @@ jobs:
           tag=""
           for suffix in $(seq -w 1 99); do
             candidate="index${date_part}${suffix}"
-            if ! gh api "repos/MacWaveOrg/MacWave/git/ref/tags/${candidate}" >/dev/null 2>&1; then
+            if ! gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${candidate}" >/dev/null 2>&1; then
               tag="$candidate"
               break
             fi
@@ -153,7 +157,7 @@ jobs:
           fi
 
           gh release create "$tag" \
-            --repo MacWaveOrg/MacWave \
+            --repo "$GITHUB_REPOSITORY" \
             --target main \
             --title "Index Update-${tag#index}" \
             --notes-file "$RUNNER_TEMP/release-notes.md" \

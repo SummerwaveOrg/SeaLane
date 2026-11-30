@@ -11,7 +11,11 @@ from pathlib import Path
 from check_package_updates import ARCH_PATTERNS, SHA256_RE
 
 
-RECORD_RE = re.compile(r"^pkg/pkginfo_(arm64|amd64)/([^/]+)/_([^@]+)@(.+)$")
+# 1.0 布局：<包>/_<包>@<版本>.<os>-<arch>。平台与架构在文件名里，不在目录里。
+RECORD_RE = re.compile(
+    r"^(?P<directory>[^/]+)/_(?P<record>[^@]+)@(?P<version>.+)\."
+    r"(?P<os>macos|linux)-(?P<arch>arm64|amd64)$"
+)
 METADATA_SUFFIX = "@common"
 # Fixture packages under test_* are deliberately malformed; the updater skips
 # them as well.
@@ -41,7 +45,10 @@ def validate(path: Path) -> list[str]:
     if match is None:
         return [f"{relative}: not a package version record"]
 
-    arch, directory_name, record_name, version = match.groups()
+    directory_name = match.group("directory")
+    record_name = match.group("record")
+    version = match.group("version")
+    arch = match.group("arch")
     if directory_name.startswith(TEST_PACKAGE_PREFIX):
         return []
     errors: list[str] = []
