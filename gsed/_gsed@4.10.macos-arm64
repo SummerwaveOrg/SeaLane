@@ -1,0 +1,7 @@
+sha256: "0c33255005b2b9a82d0c2eeedadf8d33d45ec105ba2e566648ee4851454f3a24"
+file: "gsed@4.10.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/sed-4.10-h0799a08_1.conda"
+deps: "gettext@0.21.0"
+min_os: "11.0"
+relocated: "loader_path"
+install: "tree"

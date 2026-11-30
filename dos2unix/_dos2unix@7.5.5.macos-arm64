@@ -1,0 +1,7 @@
+sha256: "e9915616d040d83ca355d0a5fd9e95868e7c164d01e31d3e7c857e2986fa5b5f"
+file: "dos2unix@7.5.5.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/dos2unix-7.5.5-h754dc12_1.conda"
+deps: "gettext@0.21.0"
+min_os: "11.0"
+relocated: "loader_path"
+install: "tree"

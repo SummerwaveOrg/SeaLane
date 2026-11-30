@@ -1,4 +1,4 @@
-sha256: "ea77d0730f96fc7e75aa3d33f71492fee6381ea1bc18cce1d5518e897ee653a3"
+sha256: "b1734f51dcf926794f3221d0b14c86686829c59b92ce3bfa5eab04a74aa16c3c"
 file: "gettext@0.21.0.macos-arm64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-arm64/gettext-0.21.0-h826f4ad_0.tar.bz2"
 deps: "libiconv@1.16"
