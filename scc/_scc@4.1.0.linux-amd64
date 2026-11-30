@@ -1,3 +1,4 @@
-sha256: "c7328436d3027f4357d3d7853f7dc3ac2bbcb4ca08f1adad91a27c593884079b"
-file: "scc_Linux_x86_64.tar.gz"
+sha256: "85dda7448192ac6f3eda0e1188c282a8a757706a0f17b7b88b18bbfeee2522f2"
+file: "scc@4.1.0.linux-amd64.tar.bz2"
 url: "https://github.com/boyter/scc/releases/download/v4.1.0/scc_Linux_x86_64.tar.gz"
+relocated: "loader_path"

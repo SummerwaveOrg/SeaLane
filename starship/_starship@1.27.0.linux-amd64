@@ -1,3 +1,4 @@
-sha256: "3b94758850901717eb36aa1b53f8492c1322506ec6d41273bc6151e79ed8e4a1"
-file: "starship-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "367fe5c34ca75388861e6fbb935b778a2bbd450aa4681ab3f4af164b59b6e551"
+file: "starship@1.27.0.linux-amd64.tar.bz2"
 url: "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

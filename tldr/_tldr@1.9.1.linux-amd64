@@ -1,3 +1,4 @@
-sha256: "5a9c3f0691b9cf375ee5c99de802885f3d50498cf686a539e2ddda028eb6b4f6"
-file: "tealdeer-linux-x86_64-musl"
+sha256: "8594b95b270aa643c2035dea5d1d9d3b749cac1d6f1abc59ec87c2b9bd7fc665"
+file: "tldr@1.9.1.linux-amd64.tar.bz2"
 url: "https://github.com/tealdeer-rs/tealdeer/releases/download/v1.9.1/tealdeer-linux-x86_64-musl"
+relocated: "loader_path"

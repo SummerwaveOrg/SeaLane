@@ -1,3 +1,4 @@
-sha256: "0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740"
-file: "ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
+sha256: "7f8e42b472081d5f7fb02c6f7fc53a5ae57372332c32f7e66dd0ad9492d6b1eb"
+file: "rg@16.0.0.linux-arm64.tar.bz2"
 url: "https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"
