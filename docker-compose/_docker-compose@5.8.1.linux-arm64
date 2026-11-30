@@ -1,0 +1,3 @@
+sha256: "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
+file: "docker-compose-linux-aarch64"
+url: "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-aarch64"

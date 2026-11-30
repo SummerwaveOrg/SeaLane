@@ -1,0 +1,3 @@
+sha256: "f8244d1e17f8da23ee6b3ae2cdc04a6a185a450f6b74e09bff12e498038fcbc9"
+file: "hyperfine-v2.0.0-aarch64-unknown-linux-gnu.tar.gz"
+url: "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-unknown-linux-gnu.tar.gz"
