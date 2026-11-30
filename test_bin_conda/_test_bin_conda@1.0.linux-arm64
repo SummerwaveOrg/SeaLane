@@ -1,0 +1,3 @@
+sha256: "a9fd5acb54a3737dd8ef8077ec45d19c372ae7856b4a23a630b2e047d930ba52"
+file: "test_bin_conda@1.0.linux-arm64.tar.bz2"
+url: "https://github.com/MacWaveOrg/pkgtest/releases/download/1.0/test_bin.conda"

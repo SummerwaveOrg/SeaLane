@@ -1,0 +1,3 @@
+sha256: "e9accc8cd74b27e07e423e4404ad83ce14528677233663bc116a95b335e3d7e2"
+file: "test_bin_xz@1.0.linux-arm64.tar.bz2"
+url: "https://github.com/MacWaveOrg/pkgtest/releases/download/1.0/test_bin.xz"
