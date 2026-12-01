@@ -1,0 +1,4 @@
+sha256: "400e98401296d744e66c822ae681bc444acc8cbcdf0f01dfe607679098694375"
+file: "bandwhich@0.23.1.macos-amd64.tar.bz2"
+url: "https://github.com/imsnif/bandwhich/releases/download/v0.23.1/bandwhich-v0.23.1-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"

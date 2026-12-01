@@ -1,0 +1,4 @@
+sha256: "1a4ce3911da90390c66fdc7450ce02246d984b9b0f50c6c79529d2b5d4ddac05"
+file: "gron@0.7.1.macos-arm64.tar.bz2"
+url: "https://github.com/tomnomnom/gron/releases/download/v0.7.1/gron-darwin-arm64-0.7.1.tgz"
+relocated: "loader_path"

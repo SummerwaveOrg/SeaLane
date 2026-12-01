@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "dua - view disk space usage and delete unwanted data, fast"
+hom: "https://github.com/Byron/dua-cli"
+lic: "MIT"
+aut: "Sebastian Thiel"
+bin_name: "dua"

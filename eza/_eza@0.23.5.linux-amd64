@@ -1,0 +1,4 @@
+sha256: "1c0ba34acfcd3d23ac78345c2bd9ce74778e844369e3637bbdd2e06992becbee"
+file: "eza@0.23.5.linux-amd64.tar.bz2"
+url: "https://github.com/eza-community/eza/releases/download/v0.23.5/eza_x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

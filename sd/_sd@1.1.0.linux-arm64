@@ -1,0 +1,4 @@
+sha256: "4e745761f1fe446f4f40a5d78498340eb4394c6257c1811ad44071899f1b5bb9"
+file: "sd@1.1.0.linux-arm64.tar.bz2"
+url: "https://github.com/chmln/sd/releases/download/v1.1.0/sd-v1.1.0-aarch64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

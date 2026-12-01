@@ -1,0 +1,4 @@
+sha256: "54ad90e1c481cac7746a1455818bc198f233365924e00d326651aa8664f3ab59"
+file: "gron@0.7.1.linux-amd64.tar.bz2"
+url: "https://github.com/tomnomnom/gron/releases/download/v0.7.1/gron-linux-amd64-0.7.1.tgz"
+relocated: "loader_path"

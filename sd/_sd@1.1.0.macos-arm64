@@ -1,0 +1,4 @@
+sha256: "c4f815c1d9f59e0b303ae690b77a76eaccc99b2ec216899d85c60bde1eb5a597"
+file: "sd@1.1.0.macos-arm64.tar.bz2"
+url: "https://github.com/chmln/sd/releases/download/v1.1.0/sd-v1.1.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

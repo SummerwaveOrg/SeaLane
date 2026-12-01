@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "ccache - a fast compiler cache"
+hom: "https://github.com/ccache/ccache"
+lic: "GPL-3.0-or-later"
+aut: "Andrew Tridgell, Joel Rosdahl and others"
+bin_name: "ccache"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "fastfetch - a feature-rich and performance oriented system information tool"
+hom: "https://github.com/fastfetch-cli/fastfetch"
+lic: "MIT"
+aut: "Linwei Wang"
+bin_name: "fastfetch"

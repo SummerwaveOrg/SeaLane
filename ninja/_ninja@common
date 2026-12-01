@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "ninja - a small build system with a focus on speed"
+hom: "https://github.com/ninja-build/ninja"
+lic: "Apache-2.0"
+aut: "Evan Martin"
+bin_name: "ninja"

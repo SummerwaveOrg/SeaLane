@@ -1,0 +1,4 @@
+sha256: "891d3d064ac3b0f824d275489048869bb87bafdb3801631c075c4882c1262c44"
+file: "fastfetch@2.72.0.linux-arm64.tar.bz2"
+url: "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "c483daba5a8c7022c0d3dffb2969550d7fa654cdba47d8f111ddf618cf3272f7"
+file: "ccache@4.14.4.linux-arm64.tar.bz2"
+url: "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-linux-aarch64-glibc.tar.gz"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "95fc9f8341722bd4857d4e12dd6db375602d6e5086d4f36feeee6eaced05b7aa"
+file: "ccache@4.14.4.macos-arm64.tar.bz2"
+url: "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4-darwin.tar.gz"
+relocated: "loader_path"

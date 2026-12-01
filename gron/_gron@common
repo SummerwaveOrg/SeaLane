@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "gron - make JSON greppable"
+hom: "https://github.com/tomnomnom/gron"
+lic: "MIT"
+aut: "Tom Hudson"
+bin_name: "gron"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "bandwhich - terminal bandwidth utilization tool"
+hom: "https://github.com/imsnif/bandwhich"
+lic: "MIT"
+aut: "Aram Drevekenin"
+bin_name: "bandwhich"

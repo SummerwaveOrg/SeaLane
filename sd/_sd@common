@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "sd - an intuitive find & replace CLI (sed alternative)"
+hom: "https://github.com/chmln/sd"
+lic: "MIT"
+aut: "Gregory Loucas"
+bin_name: "sd"

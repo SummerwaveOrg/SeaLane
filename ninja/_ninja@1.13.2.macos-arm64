@@ -1,0 +1,4 @@
+sha256: "bda56bedf6322a9c4131a0529ebb912705cc849689dcb375d0da5a84f665849c"
+file: "ninja@1.13.2.macos-arm64.tar.bz2"
+url: "https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-mac.zip"
+relocated: "loader_path"

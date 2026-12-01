@@ -1,0 +1,4 @@
+sha256: "fe50bc0aa8cd02f66636a32d5897a93ed65e9980f1595f71802835bc480c5e5f"
+file: "ninja@1.13.2.linux-amd64.tar.bz2"
+url: "https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-linux.zip"
+relocated: "loader_path"
