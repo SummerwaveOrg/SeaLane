@@ -1,3 +1,4 @@
-sha256: "046d37f6bcbaec31bbaa58e7e2b7beb7837d9c034910bb1b586ed70f74583634"
-file: "zellij-no-web-x86_64-unknown-linux-musl.sha256sum"
-url: "https://github.com/zellij-org/zellij/releases/download/v0.44.3/zellij-no-web-x86_64-unknown-linux-musl.sha256sum"
+sha256: "a9af95644a19102cae1d8592aa8e504f17f12bfa3f084d3c81ea22801f0d79a7"
+file: "zellij@0.44.3.linux-amd64.tar.bz2"
+url: "https://github.com/zellij-org/zellij/releases/download/v0.44.3/zellij-x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"
