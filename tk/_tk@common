@@ -1,6 +1,0 @@
-kind: "deps"
-des: "Tcl/Tk - a GUI toolkit (Tk part)"
-hom: "https://www.tcl.tk/"
-lic: "TCL"
-aut: "conda-forge"
-dep_name: "tk"
