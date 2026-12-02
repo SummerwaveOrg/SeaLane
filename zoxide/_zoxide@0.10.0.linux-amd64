@@ -1,3 +1,4 @@
-sha256: "2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae"
-file: "zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz"
+sha256: "38167420accef186c98b916c915551cc25a1f3ec89a994d482fcaa7e41ecf1b9"
+file: "zoxide@0.10.0.linux-amd64.tar.bz2"
 url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"
