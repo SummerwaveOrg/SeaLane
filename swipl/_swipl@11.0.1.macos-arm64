@@ -1,5 +1,5 @@
 sha256: "94e989d247e129c1a0e58c9efe320b4e7162cf40d1cdb8f9c932ac4edcb2ac50"
-file: "swi-prolog@11.0.1.macos-arm64.tar.bz2"
+file: "swipl@11.0.1.macos-arm64.tar.bz2"
 url: "https://www.swi-prolog.org/download/stable/src/swipl-11.0.1.tar.gz"
 deps: "gmp@6.3.0"
       "ncurses@6.6"
