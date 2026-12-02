@@ -1,3 +1,3 @@
-sha256: "980cb1bbc3656d6f923d44297a2c4ab75f20482b8930c70537fd7f1ef2378894"
-file: "gmp-6.3.0-hf5e55b1_3.conda"
+sha256: "c17c20bf58ec02acb61281d90b3ce1e4c45d39008902a60a84cd602b689c16f4"
+file: "gmp@6.3.0.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/gmp-6.3.0-hf5e55b1_3.conda"

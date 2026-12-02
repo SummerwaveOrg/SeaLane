@@ -1,3 +1,5 @@
-sha256: "9af85b288f54b9da1b18c4c9c52acad4d94fe8b6915f5aaaef2c731624a3a747"
-file: "perl-5.44.0-1_hd115831_perl5.conda"
+sha256: "80549714b508c84c311d8472645e4c78cfdf9774410faa706e2acaf92a165f17"
+file: "perl@5.44.0.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/perl-5.44.0-1_hd115831_perl5.conda"
+relocated: "loader_path"
+install: "tree"
