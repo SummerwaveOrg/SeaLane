@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Perl - a highly capable, feature-rich programming language"
+hom: "https://www.perl.org/"
+lic: "Artistic-1.0-Perl OR GPL-1.0-or-later"
+aut: "Perl community"
+bin_name: "perl"

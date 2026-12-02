@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "SWI-Prolog - a comprehensive Prolog implementation"
+hom: "https://www.swi-prolog.org/"
+lic: "BSD-2-Clause"
+aut: "SWI-Prolog developers"
+bin_name: "swipl"
