@@ -1,5 +1,5 @@
-sha256: "3704fc2b5557da0bed1b79e23c8dad1ffea284244c659da60a5b6673d71c453a"
-file: "python-3.14.9-h0ae1c2c_100_cp314.conda"
+sha256: "e084ae299817672e7a7a2fc7b067defa7c90b8df93df9434ecd2457a6c3fe0c3"
+file: "python3@3.14.9.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/python-3.14.9-h0ae1c2c_100_cp314.conda"
 deps: "bzip2@1.0.8"
       "libedit@3.1.20260512"
