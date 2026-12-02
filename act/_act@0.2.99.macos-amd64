@@ -1,3 +1,4 @@
-sha256: "67129cc527906cad2cbfe90fbae73d0fc9c077d481c8fea2da874c94e0500203"
-file: "act_Darwin_x86_64.tar.gz"
+sha256: "31640a72fa047a23847cd6a6f9b8af95fe0f4c514f3292899d9101c4e6a3b04d"
+file: "act@0.2.99.macos-amd64.tar.bz2"
 url: "https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_x86_64.tar.gz"
+relocated: "loader_path"

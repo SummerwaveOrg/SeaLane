@@ -1,3 +1,4 @@
-sha256: "c486d404ecbc4bb3d54052a0efaf9e652cf0d2c645e4523f7a2aefa112fe029c"
-file: "rclone-v1.76.0-linux-arm64.deb"
+sha256: "30dbf43ef865fd9610526989f45d893589c3694f631e7bfc78e6cc75eb49639c"
+file: "rclone@1.76.0.linux-arm64.tar.bz2"
 url: "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-arm64.deb"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "0f300e1576de8dabe0a9dedf0b87ae44f8accea5cf54d9a342a51061c1fb1bcd"
-file: "jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz"
+sha256: "b1ae963ab49aac3af8bf7ff5b0d9b0e12838c314f6246112356d6998d1c0298a"
+file: "jj@0.47.1.linux-arm64.tar.bz2"
 url: "https://github.com/jj-vcs/jj/releases/download/v0.47.1/jj-v0.47.1-aarch64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "643d123cc957b23f871cf9fca873e7bf22452640b8dc0fb87d2bd51722ddf5ed"
-file: "superfile-linux-v1.6.1-arm64.tar.gz"
+sha256: "30a77c6bd10a12ce3128159756788345d03a00bc362013e59b0fef954d96dac4"
+file: "spf@1.6.1.linux-arm64.tar.bz2"
 url: "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-linux-v1.6.1-arm64.tar.gz"
+relocated: "loader_path"

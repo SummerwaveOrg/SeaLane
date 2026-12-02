@@ -1,3 +1,4 @@
-sha256: "99cb634587eaae0473c1ea377db80c3a048c27f99fe0a7febb1a1e8cb7ee5009"
-file: "vhs_0.11.0_Linux_x86_64.tar.gz"
+sha256: "aa97f8fa0c4a99529e6d86b48d4de03ce868983af6a67b3342ba33196b88b03e"
+file: "vhs@0.11.0.linux-amd64.tar.bz2"
 url: "https://github.com/charmbracelet/vhs/releases/download/v0.11.0/vhs_0.11.0_Linux_x86_64.tar.gz"
+relocated: "loader_path"

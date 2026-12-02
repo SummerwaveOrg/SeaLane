@@ -1,3 +1,4 @@
-sha256: "e7544abd0d74a06fd63a158a45c0f935c54a3f8759bf4c615034b1eb66d3a950"
-file: "act_Linux_arm64.tar.gz"
+sha256: "ea1d8741112f446dcff4cff942164cea66a95b3fe2ebb8f4d5962c7068bb46e4"
+file: "act@0.2.99.linux-arm64.tar.bz2"
 url: "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_arm64.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "14fae2604eab589fd544224ef56b8b8a44266872c43b259bd36cfde81428acc8"
-file: "trivy_0.74.0_Linux-ARM64.deb"
+sha256: "5d8687f4faff4c9e9b9f05286d51ff90c2b3fdb29f2c5cede4dab7df473d3cb4"
+file: "trivy@0.74.0.linux-arm64.tar.bz2"
 url: "https://github.com/aquasecurity/trivy/releases/download/v0.74.0/trivy_0.74.0_Linux-ARM64.deb"
+relocated: "loader_path"

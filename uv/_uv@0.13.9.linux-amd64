@@ -1,3 +1,4 @@
-sha256: "a7fbaff2b9a271d85c1bdb540941090fd1ce011797b4abeb48e4dcd39c2471d5"
-file: "uv-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "26f1b61cf84be5ba9c31e4c44e5f55312ac34782a9ccba62718d2d2b6bb96869"
+file: "uv@0.13.9.linux-amd64.tar.bz2"
 url: "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

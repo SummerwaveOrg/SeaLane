@@ -1,3 +1,4 @@
-sha256: "59ddcb7f6a077b2b11b361fca4c62a1de20fd44054ec6c98188c9bb993db4fbb"
-file: "docker-compose-darwin-x86_64"
+sha256: "03302cddde7613975c5e02a686f572ec24521589fa1512f94beee74b15cb8046"
+file: "docker-compose@5.8.1.macos-amd64.tar.bz2"
 url: "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-x86_64"
+relocated: "loader_path"

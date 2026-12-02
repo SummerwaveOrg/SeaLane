@@ -1,3 +1,4 @@
-sha256: "185be29c6a22bd07c0791ec697900943c0cc27292e5a5640a07a543886f1bfc9"
-file: "stern_1.33.1_linux_amd64.tar.gz"
+sha256: "c6f86c665cf86b29ffee6557fd258c7f4afc863b082f7c5f6162fbd1d9db370c"
+file: "stern@1.33.1.linux-amd64.tar.bz2"
 url: "https://github.com/stern/stern/releases/download/v1.33.1/stern_1.33.1_linux_amd64.tar.gz"
+relocated: "loader_path"

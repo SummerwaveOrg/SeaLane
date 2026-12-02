@@ -1,3 +1,4 @@
-sha256: "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359"
-file: "docker-compose-linux-x86_64"
+sha256: "209a35d8a4442c51bf940b25b19a2a5aaedd58c2193c6e2b53636d4fa37e6031"
+file: "docker-compose@5.8.1.linux-amd64.tar.bz2"
 url: "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-x86_64"
+relocated: "loader_path"

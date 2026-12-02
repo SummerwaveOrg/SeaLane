@@ -1,3 +1,4 @@
-sha256: "624b53dd69e08574811c5fb4b6938401a55b7fd4a268d8217d3922e8d9139065"
-file: "taskwarrior-tui-x86_64-unknown-linux-gnu.sha256"
+sha256: "82a72eab4c2d2cfbf0afd603a02eafdedfaaa2f2fa3159622c9d1d18d4637bc4"
+file: "taskwarrior-tui@0.27.0.linux-amd64.tar.bz2"
 url: "https://github.com/kdheepak/taskwarrior-tui/releases/download/v0.27.0/taskwarrior-tui-x86_64-unknown-linux-gnu.sha256"
+relocated: "loader_path"

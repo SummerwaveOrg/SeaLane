@@ -1,3 +1,4 @@
-sha256: "f181ada16c637adb2ce7a58141f9182755ad382f2540042b215b9e6aa65c1977"
-file: "xcbeautify-3.2.1-x86_64-linux-static.tar.xz"
+sha256: "ff1efe95d1845c63875e0f5d042ae8aecf3c5026119c64910cdbd0358c7baa06"
+file: "xcbeautify@3.2.1.linux-amd64.tar.bz2"
 url: "https://github.com/cpisciotta/xcbeautify/releases/download/3.2.1/xcbeautify-3.2.1-x86_64-linux-static.tar.xz"
+relocated: "loader_path"

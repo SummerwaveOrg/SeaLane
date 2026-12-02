@@ -1,3 +1,4 @@
-sha256: "a5f64aaab53d51e311fa3829124c5b703f2d14cf187d8640b6be3b2b49376465"
-file: "restic_0.19.1_linux_arm64.bz2"
+sha256: "f99dbdb8de7775210ce32d48d3dcf2480076af93e6db1fd74009d31b8aa9f946"
+file: "restic@0.19.1.linux-arm64.tar.bz2"
 url: "https://github.com/restic/restic/releases/download/v0.19.1/restic_0.19.1_linux_arm64.bz2"
+relocated: "loader_path"

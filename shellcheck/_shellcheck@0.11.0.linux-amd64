@@ -1,3 +1,4 @@
-sha256: "b7af85e41cc99489dcc21d66c6d5f3685138f06d34651e6d34b42ec6d54fe6f6"
-file: "shellcheck-v0.11.0.linux.x86_64.tar.gz"
+sha256: "83b19b528fabf5ec99dc5c507fab7e24809b7656f17f64e22cabaef4834a4a7e"
+file: "shellcheck@0.11.0.linux-amd64.tar.bz2"
 url: "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.gz"
+relocated: "loader_path"

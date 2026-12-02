@@ -1,3 +1,4 @@
-sha256: "ab5ac6f61911fd833756f49f24ba9b793182b0cb88b60b0ee9b0c1535b76abaf"
-file: "XCLogParser-linux-amd64-v0.2.50.zip"
+sha256: "b39e1667ccb388a16b4b05683df0ae49c636693eb4aba01bf57419e950320c63"
+file: "xclogparser@0.2.50.linux-amd64.tar.bz2"
 url: "https://github.com/MobileNativeFoundation/XCLogParser/releases/download/v0.2.50/XCLogParser-linux-amd64-v0.2.50.zip"
+relocated: "loader_path"

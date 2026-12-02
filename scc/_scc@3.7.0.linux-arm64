@@ -1,3 +1,4 @@
-sha256: "dcb05c6e993bb2d8d2da4765ff018f2e752325dd205a41698929c55e4123575d"
-file: "scc_Linux_arm64.tar.gz"
+sha256: "db7098c823311fc68026fa88519d77b74288fd7d3fbd88cf3cd9bc3c97569851"
+file: "scc@3.7.0.linux-arm64.tar.bz2"
 url: "https://github.com/boyter/scc/releases/download/v3.7.0/scc_Linux_arm64.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "331d6247c0a0fd549f14cd599a928a529b8b22eded1bb1f61a518376c7621b45"
-file: "yazi-x86_64-unknown-linux-gnu.deb"
+sha256: "3af67ee38e6a53bb6ee7c91158be2d7682917d6a4e888d2ef2a1fd4a673c776f"
+file: "yazi@26.9.1.linux-amd64.tar.bz2"
 url: "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-gnu.deb"
+relocated: "loader_path"

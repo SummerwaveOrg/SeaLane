@@ -1,3 +1,4 @@
-sha256: "445d96fd08801fe636cab1158b4f017ee320ac3b7446328b4fe2f902117b19b9"
-file: "pandoc-3.12.1-linux-arm64.tar.gz"
+sha256: "a6458aff8db3453e226522a5acf4a2966103a3e9a867df60a4ba4c325a0e4506"
+file: "pandoc@3.12.1.linux-arm64.tar.bz2"
 url: "https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-arm64.tar.gz"
+relocated: "loader_path"

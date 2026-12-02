@@ -1,3 +1,4 @@
-sha256: "46b0f76baa60e822a03e25e147c89f7e44082887c495baa5f9cf8325b7f72504"
-file: "RobinSing-Linux-amd64"
+sha256: "83b006746901d0be2ee0908728b3f560a9c3abd55542d5e47aabb23187eb7712"
+file: "robinsing@0.1.0.linux-amd64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/RobinSing/releases/download/v0.1.0/RobinSing-Linux-amd64"
+relocated: "loader_path"

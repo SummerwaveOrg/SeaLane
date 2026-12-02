@@ -1,3 +1,4 @@
-sha256: "2ab6872fee8fb2d6d120503f964cc693cf5ce328afedbe3988729593870c570e"
-file: "superfile-linux-v1.6.1-amd64.tar.gz"
+sha256: "a2c8b3efaac75b51b0a639f389d09e67cb3c9c6b5162aefdcde05f49cbbc5d6c"
+file: "spf@1.6.1.linux-amd64.tar.bz2"
 url: "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-linux-v1.6.1-amd64.tar.gz"
+relocated: "loader_path"

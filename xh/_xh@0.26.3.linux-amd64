@@ -1,3 +1,4 @@
-sha256: "cbbf53bd76007d57d95e4bed8ba7fb3b7fcec22af4bdfc1ff119cd5de351e74f"
-file: "xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz"
+sha256: "9ebd2f425469df72674c0107570acd807731fdd7551c9958fd105b216f8c46f0"
+file: "xh@0.26.3.linux-amd64.tar.bz2"
 url: "https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

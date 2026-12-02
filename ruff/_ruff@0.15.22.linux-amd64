@@ -1,3 +1,4 @@
-sha256: "d535a4be6504146e757eff67b992f11a293a7a108be22e2a5898b32c32565996"
-file: "ruff-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "47154e231c6997eed32563a3d6790fdbe891cf55ba278b9ad818bc9126ad3e50"
+file: "ruff@0.15.22.linux-amd64.tar.bz2"
 url: "https://github.com/astral-sh/ruff/releases/download/0.15.22/ruff-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

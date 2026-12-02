@@ -1,3 +1,4 @@
-sha256: "0a464f34407bde2fdd24b85fd3001a43db9e54a687732b2f9c24c61b014ee4dc"
-file: "watchexec-2.8.0-aarch64-unknown-linux-gnu.deb"
+sha256: "08c1f68738d201b8811a163e61454a83369f3a50eace75837626a1787bcd9470"
+file: "watchexec@2.8.0.linux-arm64.tar.bz2"
 url: "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-unknown-linux-gnu.deb"
+relocated: "loader_path"

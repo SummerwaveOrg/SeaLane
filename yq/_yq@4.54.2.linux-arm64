@@ -1,3 +1,4 @@
-sha256: "bd44211dcd29a5f0eb701d4b7eb5ccd0cfff3bd3966cb4f7f9bd5b13701d997e"
-file: "yq_linux_arm64"
+sha256: "ac45c570c4b2cc80397f22ab58f14da7eaa2bae6f4bc5b49235cac1474e752e0"
+file: "yq@4.54.2.linux-arm64.tar.bz2"
 url: "https://github.com/mikefarah/yq/releases/download/v4.54.2/yq_linux_arm64"
+relocated: "loader_path"

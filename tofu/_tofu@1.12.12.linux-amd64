@@ -1,3 +1,4 @@
-sha256: "b2a2e0ebdebf410d07706e67fb1b6ffc27e049dd80600188d9acc9634035e3a7"
-file: "tofu_1.12.12_linux_amd64.tar.gz"
+sha256: "a327a5b7ffec83670fdcfdc7197d7f15f1918cef429a406cf93b5146bf3d4a7a"
+file: "tofu@1.12.12.linux-amd64.tar.bz2"
 url: "https://github.com/opentofu/opentofu/releases/download/v1.12.12/tofu_1.12.12_linux_amd64.tar.gz"
+relocated: "loader_path"

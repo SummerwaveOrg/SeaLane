@@ -1,3 +1,4 @@
-sha256: "209a3a742a8cf8a02d5836f99c8e0f00c8465afa0721c01af4cecf3ed0802248"
-file: "ty-aarch64-apple-darwin.tar.gz"
+sha256: "e8256fe0ee354f104cd731b880f98277537e31d594766c4e612fa2fecc243469"
+file: "ty@0.0.113.macos-arm64.tar.bz2"
 url: "https://github.com/astral-sh/ty/releases/download/0.0.113/ty-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

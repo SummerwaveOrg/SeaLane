@@ -1,3 +1,4 @@
-sha256: "09c9f7606ed9e31eecc1eec26a89992cf2931a8d2d1a5f0ae2bb1c11630ffb15"
-file: "rclone-v1.75.1-linux-amd64.deb"
+sha256: "14428a162f44ae8a4ed1a6c241039f1fc5135079f8b751238502a8f581232693"
+file: "rclone@1.75.1.linux-amd64.tar.bz2"
 url: "https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-linux-amd64.deb"
+relocated: "loader_path"

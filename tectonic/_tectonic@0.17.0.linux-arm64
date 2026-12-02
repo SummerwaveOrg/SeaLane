@@ -1,3 +1,4 @@
-sha256: "b10954a95404f3ab2328d2fa59a5ebab8e657f893fab096f98be8db7c0c979b8"
-file: "tectonic-0.17.0-aarch64-unknown-linux-musl.tar.gz"
+sha256: "a51543b9b916abe51a559b73dd122e3499214b5ffb509437a3313fc2e6d2f403"
+file: "tectonic@0.17.0.linux-arm64.tar.bz2"
 url: "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-aarch64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "cd26f92cb507f620e2d54fe6e126f4dc191f3eee90f2b53bccf07eac0645ec84"
-file: "websocat.x86_64-unknown-linux-musl"
+sha256: "b1506a8cac428a4deb6f236ed2c9f5c1dcaea012b0dfd11f8df260f53c224aa1"
+file: "websocat@1.14.2.linux-amd64.tar.bz2"
 url: "https://github.com/vi/websocat/releases/download/v1.14.2/websocat.x86_64-unknown-linux-musl"
+relocated: "loader_path"
