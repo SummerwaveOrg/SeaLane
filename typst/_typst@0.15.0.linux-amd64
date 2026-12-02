@@ -1,3 +1,4 @@
-sha256: "59b207df01be2dab9f13e80f73d04d7ff8273ffd46b3dd1b9eef5c60f3eeabea"
-file: "typst-x86_64-unknown-linux-musl.tar.xz"
+sha256: "72b90d69cde35ccbd701d7ed019f532b668512bddbb0f333e3028048584e7174"
+file: "typst@0.15.0.linux-amd64.tar.bz2"
 url: "https://github.com/typst/typst/releases/download/v0.15.0/typst-x86_64-unknown-linux-musl.tar.xz"
+relocated: "loader_path"
