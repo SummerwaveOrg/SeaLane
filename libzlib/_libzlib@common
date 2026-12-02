@@ -1,0 +1,6 @@
+kind: "deps"
+des: "zlib compression library (shared library package)"
+hom: "https://zlib.net/"
+lic: "Zlib"
+aut: "conda-forge"
+dep_name: "libzlib"

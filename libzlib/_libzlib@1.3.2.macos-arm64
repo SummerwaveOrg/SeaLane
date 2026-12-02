@@ -1,0 +1,4 @@
+sha256: "7ba36937eb1eb7cfe8757f0a59599cc643f24579e2aa58adc3df51db43cd362d"
+file: "libzlib@1.3.2.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/libzlib-1.3.2-h8088a28_3.conda"
+relocated: "loader_path"

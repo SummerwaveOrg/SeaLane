@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Expat - a stream-oriented XML parser library"
+hom: "https://libexpat.github.io/"
+lic: "MIT"
+aut: "conda-forge"
+dep_name: "libexpat"

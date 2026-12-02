@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Command line editor library (BSD readline)"
+hom: "https://thrysoee.dk/editline/"
+lic: "BSD-3-Clause"
+aut: "conda-forge"
+dep_name: "libedit"

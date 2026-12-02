@@ -1,0 +1,6 @@
+kind: "deps"
+des: "A portable foreign-function interface library"
+hom: "https://sourceware.org/libffi/"
+lic: "MIT"
+aut: "conda-forge"
+dep_name: "libffi"

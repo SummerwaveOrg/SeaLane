@@ -1,4 +1,4 @@
-sha256: "d6b2e72b9d6d3bf162b1b018d1e08e6c8ce886de0b24d0aa1dc2b87c3e23b1e3"
+sha256: "79a3e71653e0b16497148979629dccccf3fb40766ee71ea9db608051cc979b1a"
 file: "ncurses@6.6.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/ncurses-6.6-he64c551_1.conda"
 relocated: "loader_path"

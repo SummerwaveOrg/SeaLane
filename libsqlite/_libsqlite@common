@@ -1,0 +1,6 @@
+kind: "deps"
+des: "SQLite - a self-contained, serverless SQL database engine"
+hom: "https://www.sqlite.org/"
+lic: "blessing"
+aut: "conda-forge"
+dep_name: "libsqlite"

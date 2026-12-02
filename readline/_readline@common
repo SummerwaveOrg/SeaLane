@@ -1,0 +1,6 @@
+kind: "deps"
+des: "GNU Readline - command line editing library"
+hom: "https://tiswww.case.edu/php/chet/readline/rltop.html"
+lic: "GPL-3.0-or-later"
+aut: "conda-forge"
+dep_name: "readline"

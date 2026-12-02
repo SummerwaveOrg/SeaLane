@@ -1,0 +1,6 @@
+kind: "deps"
+des: "LZMA / xz compression library"
+hom: "https://tukaani.org/xz/"
+lic: "0BSD"
+aut: "conda-forge"
+dep_name: "liblzma"

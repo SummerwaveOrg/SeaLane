@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Python shared library (libpython)"
+hom: "https://www.python.org/"
+lic: "Python-2.0"
+aut: "Python Software Foundation"
+dep_name: "libpython"

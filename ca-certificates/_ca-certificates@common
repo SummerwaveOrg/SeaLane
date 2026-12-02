@@ -1,0 +1,6 @@
+kind: "deps"
+des: "CA certificates for OpenSSL"
+hom: "https://github.com/conda-forge/ca-certificates-feedstock"
+lic: "ISC"
+aut: "conda-forge"
+dep_name: "ca-certificates"

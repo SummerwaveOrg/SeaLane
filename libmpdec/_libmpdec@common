@@ -1,0 +1,6 @@
+kind: "deps"
+des: "A library for arbitrary precision decimal floating point arithmetic"
+hom: "https://www.bytereef.org/mpdecimal/"
+lic: "BSD-2-Clause"
+aut: "conda-forge"
+dep_name: "libmpdec"
