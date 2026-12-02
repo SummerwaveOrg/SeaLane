@@ -1,3 +1,4 @@
-sha256: "64368a142b262c400cf15e649bfeca1d07cf41f39521e5284036c42533a2dad5"
-file: "gmp-6.3.0-h65442b7_3.conda"
+sha256: "867ede415ba9fcf17eddd2ef4763552178910d9a0dec3eefa6265e9127cf35f9"
+file: "gmp@6.3.0.macos-amd64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-64/gmp-6.3.0-h65442b7_3.conda"
+relocated: "loader_path"
