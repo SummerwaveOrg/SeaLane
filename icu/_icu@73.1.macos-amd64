@@ -1,4 +1,4 @@
-sha256: "ba5c29a051a7d63602b1754b12a673462fa1b18e3573189cbe53ced895bc3e5b"
+sha256: "27582a1ab77140e588ea54c024a0a15de60da657f5a75716870d3c0c99b84b9b"
 file: "icu@73.1.macos-amd64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-64/icu-73.1-hcec6c5f_0.tar.bz2"
 deps: "libcxx@17.0.6"

@@ -1,4 +1,4 @@
-sha256: "5b46b093236bafc45efc768b31b8f8dea7201b9fcc191a76d6fc27b30f5c2935"
+sha256: "05ff3528c1a05e71236a3ed67e96ae9c80ddd5741471b133d4df36fc15a7fb68"
 file: "libiconv@1.16.macos-amd64.tar.bz2"
 url: "https://repo.continuum.io/pkgs/main/osx-64/libiconv-1.16-h6c40b1e_3.tar.bz2"
 relocated: "loader_path"
