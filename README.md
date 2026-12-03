@@ -145,9 +145,9 @@ git-lfs          by git-lfs
 gitleaks         by gitleaks
 gitui            by gitui-org
 glow             by charmbracelet
-gnupg            by The GnuPG Project
 golangci-lint    by golangci
 gpatch           by Free Software Foundation
+gpg              by The GnuPG Project
 gping            by orf
 grpcurl          by fullstorydev
 gtar             by Free Software Foundation
