@@ -1,0 +1,5 @@
+sha256: "49f29f6223362576d6c9ad6965b680361d16f7bdf3d45c6dce16ec7f5b60cbdb"
+file: "rustc@1.100.1.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/rust-1.100.1-hc01b052_0.conda"
+relocated: "loader_path"
+install: "tree"
