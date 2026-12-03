@@ -1,6 +1,6 @@
 kind: "pkg"
 bin_name: "trollrestore"
-des: "MacWave test package."
+des: "TrollStore installer for iOS 17.0"
 hom: "https://github.com/JJTech0130/TrollRestore"
 lic: "MIT"
 aut: "JJTech (@JJTech0130)"
