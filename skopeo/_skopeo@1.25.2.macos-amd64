@@ -4,3 +4,4 @@ url: "https://conda.anaconda.org/conda-forge/osx-64/skopeo-1.25.2-h3216ee2_0.con
 deps: "containers-common@0.64.2"
 relocated: "loader_path"
 install: "tree"
+min_os: "13.0"
