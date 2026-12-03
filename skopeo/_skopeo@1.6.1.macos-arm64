@@ -1,5 +1,0 @@
-sha256: ""
-file: "skopeo-1.6.1-h41f997b_0.tar.bz2"
-url: "https://conda.anaconda.org/conda-forge/osx-arm64/skopeo-1.6.1-h41f997b_0.tar.bz2"
-deps: "containers-common@0.64.2"
-relocated: "loader_path"
