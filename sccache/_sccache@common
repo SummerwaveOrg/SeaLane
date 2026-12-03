@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A ccache-like compiler wrapper that caches compilation results"
+hom: "https://github.com/mozilla/sccache"
+lic: "Apache-2.0"
+aut: "Mozilla"
+bin_name: "sccache"

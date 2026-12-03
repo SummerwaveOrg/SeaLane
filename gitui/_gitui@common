@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Blazing fast terminal-ui for git written in Rust"
+hom: "https://github.com/extrawurst/gitui"
+lic: "MIT"
+aut: "gitui-org"
+bin_name: "gitui"

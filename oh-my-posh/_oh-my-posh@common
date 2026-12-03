@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A prompt theme engine and renderer for any shell"
+hom: "https://ohmyposh.dev"
+lic: "MIT"
+aut: "Jan De Dobbeleer"
+bin_name: "oh-my-posh"

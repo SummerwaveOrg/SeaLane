@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "The Protocol Buffers compiler"
+hom: "https://protobuf.dev"
+lic: "BSD-3-Clause"
+aut: "Google LLC"
+bin_name: "protoc"

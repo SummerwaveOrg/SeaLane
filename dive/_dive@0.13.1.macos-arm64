@@ -1,0 +1,5 @@
+sha256: "ba3af790c343b32c0970c7df237a5290229f3230a3ddbcd7ec819edacfb1f3d2"
+file: "dive@0.13.1.macos-arm64.tar.bz2"
+url: "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_arm64.tar.gz"
+relocated: "loader_path"
+install: "tree"

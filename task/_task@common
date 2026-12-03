@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A fast, cross-platform build tool inspired by Make"
+hom: "https://taskfile.dev"
+lic: "MIT"
+aut: "go-task"
+bin_name: "task"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A modern runtime for JavaScript and TypeScript"
+hom: "https://deno.com"
+lic: "MIT"
+aut: "Deno Land Inc."
+bin_name: "deno"

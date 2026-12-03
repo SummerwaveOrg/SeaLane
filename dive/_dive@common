@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A tool for exploring each layer in a docker image"
+hom: "https://github.com/wagoodman/dive"
+lic: "MIT"
+aut: "wagoodman"
+bin_name: "dive"

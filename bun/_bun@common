@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Incredibly fast JavaScript runtime, bundler, test runner and package manager"
+hom: "https://bun.com"
+lic: "MIT"
+aut: "Oven"
+bin_name: "bun"

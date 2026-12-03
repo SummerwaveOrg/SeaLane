@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Miller - like awk, sed, cut, join and sort for name-indexed data such as CSV, TSV and JSON"
+hom: "https://miller.readthedocs.io"
+lic: "BSD-2-Clause"
+aut: "John Kerl"
+bin_name: "mlr"

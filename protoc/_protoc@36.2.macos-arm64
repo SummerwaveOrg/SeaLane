@@ -1,0 +1,5 @@
+sha256: "333729309fc89f8c601215f86ca8efca14a164b98ac70666f4ff6d1664df79f9"
+file: "protoc@36.2.macos-arm64.tar.bz2"
+url: "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-osx-aarch_64.zip"
+relocated: "loader_path"
+install: "tree"

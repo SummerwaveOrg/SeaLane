@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Run and test HTTP requests with plain text"
+hom: "https://hurl.dev"
+lic: "Apache-2.0"
+aut: "Orange-OpenSource"
+bin_name: "hurl"
