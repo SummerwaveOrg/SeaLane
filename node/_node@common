@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Node.js - a JavaScript runtime built on Chrome's V8 engine"
+hom: "https://nodejs.org/"
+lic: "MIT"
+aut: "OpenJS Foundation and Node.js contributors"
+bin_name: "node"
