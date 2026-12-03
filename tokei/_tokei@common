@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Count your code, quickly - lines of code by language"
+hom: "https://github.com/XAMPPRocky/tokei"
+lic: "MIT"
+aut: "Erin P. (XAMPPRocky)"
+bin_name: "tokei"

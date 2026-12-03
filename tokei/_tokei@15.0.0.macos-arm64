@@ -1,0 +1,5 @@
+sha256: "592d291232cab1aa4d0323ab84a010ea89069b341847d8f86d5a39dafeabde11"
+file: "tokei@15.0.0.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/tokei-15.0.0-hc2d82ec_0.conda"
+relocated: "loader_path"
+install: "tree"

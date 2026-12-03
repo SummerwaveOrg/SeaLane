@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A new way to see and navigate directory trees"
+hom: "https://dystroy.org/broot"
+lic: "MIT"
+aut: "Denys Seguret (Canop)"
+bin_name: "broot"
