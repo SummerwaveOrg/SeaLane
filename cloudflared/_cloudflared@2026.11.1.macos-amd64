@@ -1,4 +1,5 @@
 sha256: "f3d69a5d6c2f711d50906e9c061a4ed3ab082474481a63bfe5ca6fb0118e2bb3"
 file: "cloudflared@2026.11.1.macos-amd64.tar.bz2"
 url: "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-darwin-amd64.tgz"
+min_os: "15.0"
 relocated: "loader_path"
