@@ -1,3 +1,4 @@
 sha256: "6801941d1158fd45742e387a5211a6abe4cf1c376d769aa6ae4f59f9c83efba9"
 file: "yq@4.54.3.macos-amd64.tar.bz2"
 url: "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_amd64"
+min_os: "13.0"

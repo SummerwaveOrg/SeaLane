@@ -1,4 +1,5 @@
 sha256: "b5d6c39337e5d1d02d2e4d26e45a52ae9de28b1b8231a22332b676430a9ad1f1"
 file: "gh@2.106.0.macos-amd64.tar.bz2"
 url: "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_amd64.zip"
+min_os: "13.0"
 relocated: "loader_path"

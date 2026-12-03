@@ -1,3 +1,4 @@
 sha256: "b076a3d2d04ad334797fc6b4bf5ed6eb5542313cfa24f986051dbd1c8abe3ea6"
 file: "cosign@3.1.6.macos-amd64.tar.bz2"
 url: "https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-darwin-amd64"
+min_os: "15.0"

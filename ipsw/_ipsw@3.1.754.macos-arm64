@@ -1,4 +1,5 @@
 sha256: "86d01515d6b4b74a61fa478c866787ea2dc994b3cefbd42c4c497eb8a7f5b3fd"
 file: "ipsw@3.1.754.macos-arm64.tar.bz2"
 url: "https://github.com/blacktop/ipsw/releases/download/v3.1.754/ipsw_3.1.754_macOS_arm64.tar.gz"
+min_os: "26.0"
 relocated: "loader_path"

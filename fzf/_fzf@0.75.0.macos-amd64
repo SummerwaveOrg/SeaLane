@@ -1,4 +1,5 @@
 sha256: "4eb7c31d39b35c31292218df1cea062997e27bdb37ce74ea24e3c4248e7fc97b"
 file: "fzf@0.75.0.macos-amd64.tar.bz2"
 url: "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz"
+min_os: "13.0"
 relocated: "loader_path"

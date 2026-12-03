@@ -1,3 +1,4 @@
 sha256: "a551686c65af2e10a222dd92d6bbb6e968c7e1f648830b82561e1d9d143513eb"
 file: "xcbeautify@3.0.0.macos-amd64.tar.bz2"
 url: "https://github.com/cpisciotta/xcbeautify/releases/download/3.0.0/xcbeautify-3.0.0-x86_64-apple-macosx.zip"
+min_os: "14.0"
