@@ -1,3 +1,4 @@
-sha256: "052ec40df74f875d70faf1658380dba677c9b123b06ddb3b585b7c7f138a748b"
-file: "flyctl_0.5.23_Linux_arm64.tar.gz"
+sha256: "2f4a88ae71aa8b41f52022e84900957c2a95d01ff3ff75691e01df2abfc79b0f"
+file: "flyctl@0.5.23.linux-arm64.tar.bz2"
 url: "https://github.com/superfly/flyctl/releases/download/v0.5.23/flyctl_0.5.23_Linux_arm64.tar.gz"
+relocated: "loader_path"

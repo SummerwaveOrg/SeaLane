@@ -1,3 +1,4 @@
-sha256: "3038d8745ae35bba758351995967db76e7c5e8b88da80d0f86fb4f55211754eb"
-file: "lazygit_0.67.0_darwin_x86_64.tar.gz"
+sha256: "95433b678640c06eccaf491c8a9e0ca23c365251496f156487c5a8908c6624d4"
+file: "lazygit@0.67.0.macos-amd64.tar.bz2"
 url: "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz"
+relocated: "loader_path"

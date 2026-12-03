@@ -1,3 +1,4 @@
-sha256: "1e85787809b37cd1917f67029f47f47ee9c9940545beb1f60e08ee5feac3fade"
-file: "age-v1.4.0-darwin-amd64.tar.gz"
+sha256: "b1dc0336e1c19121d669d8920a3b67dbd2b0643f0f99b13b39f62e226a03ef63"
+file: "age@1.4.0.macos-amd64.tar.bz2"
 url: "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz"
+relocated: "loader_path"

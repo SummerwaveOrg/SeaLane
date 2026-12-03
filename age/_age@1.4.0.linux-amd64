@@ -1,3 +1,4 @@
-sha256: "63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
-file: "age-v1.4.0-linux-amd64.tar.gz"
+sha256: "eac80a193755db714b3663ad421c4db1f1eaab8df648cde5af35a96d13dd9c95"
+file: "age@1.4.0.linux-amd64.tar.bz2"
 url: "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz"
+relocated: "loader_path"
