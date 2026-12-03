@@ -1,6 +1,5 @@
-sha256: "4ab8dbced527bef7da48a065e7020b93d08db667d78bf9df9f0862216d96d3fc"
+sha256: "75eaf8b32d2d99244241c110ac7befd6c7e00f45d450a853c2ca62a185e3c1b0"
 file: "exiftool@13.64.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/exiftool-13.64-pl5321hce30654_0.conda"
-deps: "perl@5.32.1"
 relocated: "loader_path"
 install: "tree"
