@@ -1,0 +1,3 @@
+sha256: "24f6cfac99dc00c33fcd11e7901996aaa7f55cdaa69277ab9abbb710b545928d"
+file: "circleci-cli_1.21.0_darwin_amd64.tar.gz"
+url: "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_darwin_amd64.tar.gz"
