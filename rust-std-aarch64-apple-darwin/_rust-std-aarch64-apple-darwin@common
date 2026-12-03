@@ -1,0 +1,5 @@
+kind: "deps"
+des: "Rust standard library (aarch64-apple-darwin)"
+hom: "https://www.rust-lang.org/"
+lic: "Apache-2.0 OR MIT"
+aut: "The Rust Project Developers"

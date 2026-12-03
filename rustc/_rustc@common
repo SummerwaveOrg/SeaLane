@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Rust - a language empowering everyone to build reliable and efficient software"
+hom: "https://www.rust-lang.org/"
+lic: "Apache-2.0 OR MIT"
+aut: "The Rust Project Developers"
+bin_name: "rustc"

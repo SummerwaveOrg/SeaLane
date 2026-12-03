@@ -1,0 +1,6 @@
+sha256: "d97424d133e2210e8758132d891cf1723328c42e6d37ed2782ca69f7df8a7941"
+file: "rust-1.100.1-h3594120_0.conda"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/rust-1.100.1-h3594120_0.conda"
+deps: "rust-std-aarch64-apple-darwin@1.100.1"
+relocated: "loader_path"
+install: "tree"

@@ -1,0 +1,5 @@
+
+sha256: "7753d2f6df1819d86e2c611c21b2829bbe78146dcad521b93daf1ed86269eedf"
+file: "yt-dlp@2026.11.23.linux-amd64.tar.bz2"
+url: "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_linux"
+relocated: "loader_path"

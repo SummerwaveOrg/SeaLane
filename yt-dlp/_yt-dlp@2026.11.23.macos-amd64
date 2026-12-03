@@ -1,0 +1,5 @@
+
+sha256: "dffb2dacc2db172e1bcbb96d541fadc5074fd337ef4875c0405111eca9fb8e57"
+file: "yt-dlp@2026.11.23.macos-amd64.tar.bz2"
+url: "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos"
+relocated: "loader_path"
