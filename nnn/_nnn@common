@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A full-featured terminal file manager, tiny and nearly 0-config"
+hom: "https://github.com/jarun/nnn"
+lic: "BSD-2-Clause"
+aut: "Arun Prakash Jana"
+bin_name: "nnn"
