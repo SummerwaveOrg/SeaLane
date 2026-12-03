@@ -1,0 +1,4 @@
+sha256: "478e33fc538953c78e7a0618964ea1457aaf7649c6905832dfe4c20883adf792"
+file: "containers-common@0.64.2.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/containers-common-0.64.2-hce30654_0.conda"
+relocated: "loader_path"

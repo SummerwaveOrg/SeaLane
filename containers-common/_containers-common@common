@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Shared configuration and docs for the containers tools"
+hom: "https://github.com/containers/common"
+lic: "Apache-2.0"
+aut: "The containers project"
+dep_name: "containers-common"

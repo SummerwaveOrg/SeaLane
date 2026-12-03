@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "ExifTool - read, write and edit meta information in media files"
+hom: "https://exiftool.org/"
+lic: "Artistic-1.0-Perl"
+aut: "Phil Harvey"
+bin_name: "exiftool"

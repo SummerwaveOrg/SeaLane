@@ -1,0 +1,5 @@
+sha256: "de861358959b50485d7604e4e4344d9220d78e731d9fefd7755bc0b2e5234bae"
+file: "perl@5.32.1.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/perl-5.32.1-10_hb001647_perl5.conda"
+relocated: "loader_path"
+install: "tree"

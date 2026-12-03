@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Work with container images and registries without a daemon"
+hom: "https://github.com/containers/skopeo"
+lic: "Apache-2.0"
+aut: "The containers project"
+bin_name: "skopeo"
