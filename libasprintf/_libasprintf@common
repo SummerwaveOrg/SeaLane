@@ -1,0 +1,4 @@
+kind: "deps"
+des: "GNU libasprintf (formatted output to strings, C++ API)"
+hom: "https://www.gnu.org/software/gettext/"
+lic: "LGPL-2.1-or-later"

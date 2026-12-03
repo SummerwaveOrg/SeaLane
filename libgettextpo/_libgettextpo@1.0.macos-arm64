@@ -1,0 +1,4 @@
+sha256: "d0f577303672c19a850dfc22e37844e1f32ee6fa06e34f7ca39d80c6c579ac75"
+file: "libgettextpo@1.0.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/libgettextpo-1.0-hae62183_1.conda"
+deps: "libintl@1.0"

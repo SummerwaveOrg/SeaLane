@@ -1,0 +1,4 @@
+kind: "deps"
+des: "YAML 1.1 parser and emitter written in C"
+hom: "https://pyyaml.org/wiki/LibYAML"
+lic: "MIT"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Ruby - a dynamic, open source programming language with a focus on simplicity and productivity"
+hom: "https://www.ruby-lang.org/"
+lic: "BSD-2-Clause"
+aut: "Yukihiro Matsumoto and contributors"
+bin_name: "ruby"
