@@ -1,0 +1,6 @@
+kind: "deps"
+des: "CMS and X.509 library used by GnuPG"
+hom: "https://gnupg.org/related_software/libksba/"
+lic: "LGPL-3.0-or-later"
+aut: "The GnuPG Project"
+dep_name: "libksba"

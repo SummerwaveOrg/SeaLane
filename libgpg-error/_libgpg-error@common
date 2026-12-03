@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Error codes and messages shared by GnuPG components"
+hom: "https://gnupg.org/related_software/libgpg-error/"
+lic: "LGPL-2.1-or-later"
+aut: "The GnuPG Project"
+dep_name: "libgpg-error"

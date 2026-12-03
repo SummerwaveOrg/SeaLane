@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "GnuPG - the GNU Privacy Guard (gpg, gpgsm, gpgv, gpg-agent)"
+hom: "https://gnupg.org/"
+lic: "GPL-3.0-or-later"
+aut: "The GnuPG Project"
+bin_name: "gnupg"

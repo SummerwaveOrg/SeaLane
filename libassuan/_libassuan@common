@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Assuan IPC library used by GnuPG components"
+hom: "https://gnupg.org/related_software/libassuan/"
+lic: "LGPL-2.1-or-later"
+aut: "The GnuPG Project"
+dep_name: "libassuan"

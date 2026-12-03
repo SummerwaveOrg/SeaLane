@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Not Too Bad TLS library, used by GnuPG"
+hom: "https://gnupg.org/related_software/ntbtls/"
+lic: "GPL-3.0-or-later"
+aut: "The GnuPG Project"
+dep_name: "ntbtls"

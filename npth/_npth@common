@@ -1,0 +1,6 @@
+kind: "deps"
+des: "The New GNU Portable Threads library"
+hom: "https://gnupg.org/related_software/npth/"
+lic: "LGPL-2.1-or-later"
+aut: "The GnuPG Project"
+dep_name: "npth"

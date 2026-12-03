@@ -1,0 +1,6 @@
+sha256: "f95882249b5e53b9a4ccee03ef1e99e2fb724eea27ee4b0074fba435b1c7f50a"
+file: "libgcrypt@1.12.2.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/libgcrypt-1.12.2-hce30654_2.conda"
+relocated: "loader_path"
+deps: "libgcrypt-lib@1.12.2"
+deps: "libgcrypt-tools@1.12.2"

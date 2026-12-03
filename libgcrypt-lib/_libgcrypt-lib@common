@@ -1,0 +1,6 @@
+kind: "deps"
+des: "General purpose cryptographic library (runtime)"
+hom: "https://gnupg.org/related_software/libgcrypt/"
+lic: "LGPL-2.1-or-later"
+aut: "The GnuPG Project"
+dep_name: "libgcrypt-lib"
