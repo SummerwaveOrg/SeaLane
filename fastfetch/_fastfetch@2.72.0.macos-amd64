@@ -1,4 +1,5 @@
 sha256: "44c4ed7db107e35279d9ad50a127d296959adde123b0492d15d3f2bcb6d3b11a"
 file: "fastfetch@2.72.0.macos-amd64.tar.bz2"
 url: "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz"
+min_os: "26.0"
 relocated: "loader_path"

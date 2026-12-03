@@ -1,3 +1,4 @@
 sha256: "05284c5e60bd7d099508ffc9d88df72b07b6e547d51653b0206d211e9ec477bb"
 file: "trivy@0.76.2.macos-amd64.tar.bz2"
 url: "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_macOS-64bit.tar.gz"
+min_os: "13.0"

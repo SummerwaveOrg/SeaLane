@@ -1,3 +1,4 @@
 sha256: "bb48449180b5c0f33c5e730ed44ac853d034da92b1d96ab56a61f396d0a220e8"
 file: "git-lfs@3.8.1.macos-amd64.tar.bz2"
 url: "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwin-amd64-v3.8.1.zip"
+min_os: "13.0"
