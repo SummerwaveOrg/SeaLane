@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Zig - a general-purpose programming language and toolchain"
+hom: "https://ziglang.org/"
+lic: "MIT"
+aut: "Zig Software Foundation"
+bin_name: "zig"

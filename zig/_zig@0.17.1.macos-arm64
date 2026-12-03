@@ -1,0 +1,5 @@
+sha256: "59899becdd068de0ec6179a0698a8669f5d96009bd5b6e0341a03b843380aa48"
+file: "zig@0.17.1.macos-arm64.tar.bz2"
+url: "https://ziglang.org/download/0.17.1/zig-aarch64-macos-0.17.1.tar.xz"
+relocated: "loader_path"
+install: "tree"
