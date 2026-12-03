@@ -1,0 +1,5 @@
+sha256: "e34004a6242880942f6ee9eedbf5d4275ac6f53157d6f1eceb654229f47f0245"
+file: "node@26.14.0.macos-amd64.tar.bz2"
+url: "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz"
+install: "tree"
+relocated: "loader_path"

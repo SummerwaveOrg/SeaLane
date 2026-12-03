@@ -1,0 +1,4 @@
+sha256: "be52211cfd6c230c494617ad551e33b7d7128923b9594a016f175cf1075580d4"
+file: "tokei@15.0.0.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/tokei-15.0.0-he704061_0.conda"
+relocated: "loader_path"

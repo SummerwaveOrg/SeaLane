@@ -1,0 +1,4 @@
+sha256: "4267b3217acee3e676ce236f13a92149d09a04d41f13f8178561b0356fed164a"
+file: "deno@2.9.8.macos-amd64.tar.bz2"
+url: "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip"
+relocated: "loader_path"

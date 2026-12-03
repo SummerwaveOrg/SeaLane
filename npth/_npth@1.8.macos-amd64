@@ -1,0 +1,6 @@
+sha256: "87a9f6e4ab87400a3590aae32a57376674a730cccb06087d877dca23e5326922"
+file: "npth@1.8.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/npth-1.8-h240833e_0.conda"
+deps: "libcxx@23.1.7"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

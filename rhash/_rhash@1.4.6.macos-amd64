@@ -1,0 +1,4 @@
+sha256: "97ba41342c38d7d49a831a284210876c31daf76ba8cacb5793101ce666ef6e5b"
+file: "rhash@1.4.6.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/rhash-1.4.6-ha1e9b39_2.conda"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "205f910f6c2eb3303ba4ffab3f0974371d869a2b526c83b13e484f6db2951e5e"
+file: "duf@0.9.1.macos-amd64.tar.bz2"
+url: "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_darwin_x86_64.tar.gz"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "3638a8de23cc6c4d642c30524e2d6147bffb3cef22c14ae633c96f3ee841a541"
+file: "bun@1.4.5.macos-amd64.tar.bz2"
+url: "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64.zip"
+relocated: "loader_path"

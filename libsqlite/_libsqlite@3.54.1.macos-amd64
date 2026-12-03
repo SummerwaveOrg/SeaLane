@@ -1,0 +1,5 @@
+sha256: "62464144817a6f2ea026dcb7d127b7a14d5898cc91fd2318268122804396d71e"
+file: "libsqlite@3.54.1.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libsqlite-3.54.1-ha5db789_101.conda"
+deps: "libzlib@1.3.2"
+relocated: "loader_path"

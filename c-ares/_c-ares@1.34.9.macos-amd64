@@ -1,0 +1,4 @@
+sha256: "2e3c06b4e9b13bf84e26a2c1ea6790889e0c06c2712086a168fdd1792c9fb0db"
+file: "c-ares@1.34.9.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/c-ares-1.34.9-had63097_0.conda"
+relocated: "loader_path"

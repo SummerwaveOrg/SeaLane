@@ -1,0 +1,4 @@
+sha256: "4003401cc66295fd1bf095839799a4c0e422ffe3c2b2fd3f205cb6f85e1925e5"
+file: "kubectl@1.37.3.macos-amd64.tar.bz2"
+url: "https://dl.k8s.io/release/v1.37.3/bin/darwin/amd64/kubectl"
+relocated: "loader_path"

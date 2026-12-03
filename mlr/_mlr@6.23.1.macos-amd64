@@ -1,0 +1,4 @@
+sha256: "796540b05825c21c9dd3b4dabd16461e31d057a5d3f5746d8d7f5807db184872"
+file: "mlr@6.23.1.macos-amd64.tar.bz2"
+url: "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-amd64.tar.gz"
+relocated: "loader_path"

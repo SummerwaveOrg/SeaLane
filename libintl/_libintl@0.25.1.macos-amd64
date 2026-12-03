@@ -1,0 +1,5 @@
+sha256: "3aaf9f23f72ca23e1d3ccba60da37af956ef61ffda77801e46b4013f670cd7dc"
+file: "libintl@0.25.1.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libintl-0.25.1-h98e67c8_2.conda"
+deps: "libiconv@1.18"
+relocated: "loader_path"

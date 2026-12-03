@@ -1,0 +1,6 @@
+sha256: "c864d81bdd9ef2d4dfc3a4cfd283c489a2056007fd46172fe5a6f8563be5f03a"
+file: "libgpg-error@1.61.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libgpg-error-1.61-hc569e58_2.conda"
+deps: "libcxx@23.1.7"
+deps: "libintl@0.25.1"
+relocated: "loader_path"

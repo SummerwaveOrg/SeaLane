@@ -1,0 +1,6 @@
+sha256: "a033cfbf3d9d55e6f3020d9e7cffc1bf6adba1a3fa4c416ecc8990145c350105"
+file: "libksba@1.6.7.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libksba-1.6.7-hf036a51_0.conda"
+deps: "libcxx@23.1.7"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

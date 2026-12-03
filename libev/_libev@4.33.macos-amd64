@@ -1,0 +1,4 @@
+sha256: "491330c0a4bed5bc9e6374c34bd69ffa385b48a509c3c13abfe18f0cff7d9de8"
+file: "libev@4.33.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libev-4.33-ha3d0635_3.conda"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "f4c3da92a94faf1bd72d3a79410d7e17078d6836485c40780403aa23f564c5d1"
+file: "procs@0.14.12.macos-amd64.tar.bz2"
+url: "https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-mac.zip"
+relocated: "loader_path"

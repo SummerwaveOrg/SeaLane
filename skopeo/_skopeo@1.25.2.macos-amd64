@@ -1,0 +1,6 @@
+sha256: "a8a90c1d61e9adc36f5a9159ee6527d4781a85a0dd1ec822c8dd52671d4dc25e"
+file: "skopeo@1.25.2.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/skopeo-1.25.2-h3216ee2_0.conda"
+deps: "containers-common@0.64.2"
+relocated: "loader_path"
+install: "tree"

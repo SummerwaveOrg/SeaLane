@@ -1,0 +1,4 @@
+sha256: "87ed6884af9479d87fd8e34a5aab84c068b5cc448cc313a860bc76f76f13f151"
+file: "icu@75.1.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/icu-75.1-h120a0e1_0.conda"
+relocated: "loader_path"

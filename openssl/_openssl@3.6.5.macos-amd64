@@ -1,0 +1,5 @@
+sha256: "20847d46de1feec509262fadde55ae56c70aa2c2ebf7a61ee382b9cc972afaa3"
+file: "openssl@3.6.5.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/openssl-3.6.5-h332eb6d_0.conda"
+deps: "ca-certificates@2026.11.20"
+relocated: "loader_path"
