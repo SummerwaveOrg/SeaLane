@@ -1,0 +1,6 @@
+kind: "deps"
+des: "HTTP/2 C library"
+hom: "https://nghttp2.org/"
+lic: "MIT"
+aut: "nghttp2 project"
+dep_name: "libnghttp2"

@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Cross-platform asynchronous I/O library"
+hom: "https://libuv.org/"
+lic: "MIT"
+aut: "libuv project"
+dep_name: "libuv"

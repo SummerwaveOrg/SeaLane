@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Recursive hashing library and utility"
+hom: "https://rhash.sourceforge.net/"
+lic: "0BSD"
+aut: "Aleksey Kravchenko"
+dep_name: "rhash"

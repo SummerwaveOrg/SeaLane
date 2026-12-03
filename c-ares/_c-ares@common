@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Asynchronous DNS resolver library"
+hom: "https://c-ares.org/"
+lic: "MIT"
+aut: "c-ares project"
+dep_name: "c-ares"

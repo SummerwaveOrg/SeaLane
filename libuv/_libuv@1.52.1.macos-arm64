@@ -1,0 +1,4 @@
+sha256: "888ab2707088f9472e1e837c1f4e11869e32b5110761e5123bde0766b6664117"
+file: "libuv@1.52.1.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/libuv-1.52.1-h1a92334_1.conda"
+relocated: "loader_path"

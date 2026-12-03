@@ -1,0 +1,6 @@
+kind: "deps"
+des: "A full-featured and high-performance event loop library"
+hom: "http://software.schmorp.de/pkg/libev.html"
+lic: "BSD-2-Clause"
+aut: "Marc Lehmann"
+dep_name: "libev"

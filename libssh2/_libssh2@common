@@ -1,0 +1,6 @@
+kind: "deps"
+des: "SSH2 client-side library"
+hom: "https://libssh2.org/"
+lic: "BSD-3-Clause"
+aut: "libssh2 project"
+dep_name: "libssh2"

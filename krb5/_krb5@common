@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Kerberos network authentication service"
+hom: "https://web.mit.edu/kerberos/"
+lic: "MIT"
+aut: "MIT Kerberos Consortium"
+dep_name: "krb5"

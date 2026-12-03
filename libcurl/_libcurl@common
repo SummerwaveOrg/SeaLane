@@ -1,0 +1,6 @@
+kind: "deps"
+des: "The multiprotocol file transfer library"
+hom: "https://curl.se/libcurl/"
+lic: "curl"
+aut: "Daniel Stenberg"
+dep_name: "libcurl"

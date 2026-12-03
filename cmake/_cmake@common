@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Cross-platform build system generator (Makefile / Ninja / Xcode projects)"
+hom: "https://cmake.org/"
+lic: "BSD-3-Clause"
+aut: "Kitware, Inc."
+bin_name: "cmake"

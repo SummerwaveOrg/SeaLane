@@ -1,0 +1,4 @@
+sha256: "21c52e1bdb0f80a30781a1cbc959d30610c42c26afb45e572e96b996acb00416"
+file: "ca-certificates@2026.7.22.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.7.22-h4c7d964_0.conda"
+relocated: "loader_path"

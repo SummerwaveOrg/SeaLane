@@ -1,0 +1,6 @@
+sha256: "d19ff75d4091ab4c0255a8fe71ea0f4ed8ee26adccbac1eb737f1acfc65cdfbb"
+file: "libpsl@0.23.1.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h353f303_3.conda"
+deps: "libcxx@23.1.7"
+deps: "icu@75.1"
+relocated: "loader_path"

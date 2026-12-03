@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Public Suffix List library"
+hom: "https://rockdaboot.github.io/libpsl/"
+lic: "MIT"
+aut: "Tim Ruehsen"
+dep_name: "libpsl"
