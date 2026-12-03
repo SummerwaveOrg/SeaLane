@@ -1,4 +1,5 @@
-sha256: "15664fa3b0c2d50a098558fea401b887b98938e7527f438bc010923debe7ec02"
+sha256: "5fd97a793f573507fa28cdfdaaf8ada5a40b4bf847587c1690fae36348e23da9"
 file: "trollrestore@1.0.macos-amd64.tar.bz2"
 url: "https://github.com/JJTech0130/TrollRestore/releases/download/1.0/TrollRestore_macOS_amd64.zip"
 min_os: "10.13"
+relocated: "loader_path"
