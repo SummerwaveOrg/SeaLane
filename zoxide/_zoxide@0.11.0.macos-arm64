@@ -1,3 +1,4 @@
-sha256: "9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8"
-file: "zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+sha256: "2743a69171e55a94c09835431e90bf526ec0eb57836612ab566856dd06f908df"
+file: "zoxide@0.11.0.macos-arm64.tar.bz2"
 url: "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

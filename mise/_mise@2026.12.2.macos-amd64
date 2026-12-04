@@ -1,3 +1,5 @@
-sha256: "5fab96af0a9082b28b7c96ad01145e9322321797c403a21632482a996c5a5cdb"
-file: "mise-v2026.12.2-macos-x64.tar.gz"
+sha256: "adcd567bf1de73320d61d505c2d2d8d416eec2519208008e905fffe7e0310c74"
+file: "mise@2026.12.2.macos-amd64.tar.bz2"
 url: "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-macos-x64.tar.gz"
+relocated: "loader_path"
+install: "tree"

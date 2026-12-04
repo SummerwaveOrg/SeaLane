@@ -1,3 +1,4 @@
-sha256: "f2291879482c54767a216dcd048754a7bdaab9274e37a92d4116936317a9d737"
-file: "circleci-cli_1.21.0_darwin_arm64.tar.gz"
+sha256: "b6c284c8a385598941986fb1471e5e422564fd29286c12475e6fd41f8e378622"
+file: "circleci@1.21.0.macos-arm64.tar.bz2"
 url: "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.21.0/circleci-cli_1.21.0_darwin_arm64.tar.gz"
+relocated: "loader_path"

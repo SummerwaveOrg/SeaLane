@@ -1,3 +1,4 @@
-sha256: "c014f7e5f766d68c9ce6f2cd322f8c2b7e531dc7ad7f008b30ec76b6d606a307"
-file: "shellcheck-v0.12.0.darwin.aarch64.tar.gz"
+sha256: "441b7f7f4057a5484ca44290833ad72c24d429a9698675ccf24db5c4d272f8a3"
+file: "shellcheck@0.12.0.macos-arm64.tar.bz2"
 url: "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.gz"
+relocated: "loader_path"

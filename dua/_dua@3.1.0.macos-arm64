@@ -1,3 +1,4 @@
-sha256: "4ed6d775992af78c16220602dbc3d8cecf02e49dc14abc8f877221fecc27a9fe"
-file: "dua-v3.1.0-aarch64-apple-darwin.tar.gz"
+sha256: "2bad32d6ec77121733d666f8d7aecf39e3f0906ea5505ede724740feead99c40"
+file: "dua@3.1.0.macos-arm64.tar.bz2"
 url: "https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

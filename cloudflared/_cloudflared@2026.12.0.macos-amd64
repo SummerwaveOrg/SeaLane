@@ -1,3 +1,4 @@
-sha256: "09d1bf18ac1659e14d008e4111be2e312b0227173ace39f96219c8e1fa3bf5a7"
-file: "cloudflared-darwin-amd64.tgz"
+sha256: "59a7fc89c77718cc0ee6a8588eec42745e404ba71004511fb736264e49ba21df"
+file: "cloudflared@2026.12.0.macos-amd64.tar.bz2"
 url: "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-amd64.tgz"
+relocated: "loader_path"

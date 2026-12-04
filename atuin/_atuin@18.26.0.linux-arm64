@@ -1,3 +1,4 @@
-sha256: "f357ccfa8990c7049f937c9f4fdf0b644720980c25145aeea07354c3102e2461"
-file: "atuin-aarch64-unknown-linux-gnu.tar.gz"
+sha256: "0b2ec1880480114324632f2e46c63b3c752d72c82ffda82f3d75db5b6fd93e57"
+file: "atuin@18.26.0.linux-arm64.tar.bz2"
 url: "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "98cdc8dfb5c91e29b836028742048e43a2d48097b3c78ebe568d130d1edc67ac"
-file: "dua-v3.1.0-aarch64-unknown-linux-musl.tar.gz"
+sha256: "5b76e4597e1e3af38251d51bdb3499ce1459286a656e5bdb5d23e935377093d7"
+file: "dua@3.1.0.linux-arm64.tar.bz2"
 url: "https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-aarch64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"
