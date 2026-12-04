@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Simple Python version management"
+hom: "https://github.com/pyenv/pyenv"
+lic: "MIT"
+aut: "pyenv contributors"
+bin_name: "pyenv"

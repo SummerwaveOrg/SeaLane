@@ -1,0 +1,4 @@
+sha256: "ea1bfd93e8c1d2b3872ef011df0f0d9a3d03c3155a734ce43b426ac7b791ba7d"
+file: "pyenv@2.8.15.linux-arm64.tar.bz2"
+url: "https://github.com/pyenv/pyenv/archive/refs/tags/v2.8.15.tar.gz"
+install: "tree"
