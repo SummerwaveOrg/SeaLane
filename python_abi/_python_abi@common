@@ -1,0 +1,6 @@
+kind: "deps"
+des: "Metapackage encoding the CPython ABI the package was built for"
+hom: "https://github.com/conda-forge/python_abi-feedstock"
+lic: "BSD-3-Clause"
+aut: "conda-forge"
+dep_name: "python_abi"

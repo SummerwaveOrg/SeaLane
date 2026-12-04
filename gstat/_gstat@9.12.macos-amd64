@@ -1,0 +1,4 @@
+sha256: "782f80f97335f8b6f02525b0c0ceace82a1c6ff9c40591511e60426765c80fb0"
+file: "gstat@9.12.macos-amd64.tar.bz2"
+url: "https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz"
+relocated: "loader_path"

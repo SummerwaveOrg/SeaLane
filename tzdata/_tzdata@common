@@ -1,0 +1,6 @@
+kind: "deps"
+des: "The IANA timezone database"
+hom: "https://www.iana.org/time-zones"
+lic: "LicenseRef-Public-Domain"
+aut: "IANA"
+dep_name: "tzdata"

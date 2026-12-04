@@ -1,0 +1,4 @@
+sha256: "8a8f8ed2d260904d1febfdc1a5f199acdd26f680605d275790fb104f3a56876a"
+file: "libmpdec@4.0.0.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/libmpdec-4.0.0-ha1e9b39_2.conda"
+relocated: "loader_path"

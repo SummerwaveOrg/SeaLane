@@ -1,0 +1,5 @@
+sha256: "8f46366f5f74890436ad94d7cd22bd00b195e6a94017a0b5d5996a11ba74a2cc"
+file: "watch@4.0.7.macos-amd64.tar.bz2"
+url: "https://gitlab.com/procps-ng/procps/-/archive/v4.0.7/procps-v4.0.7.tar.gz"
+deps: "ncurses@6.6"
+relocated: "loader_path"
