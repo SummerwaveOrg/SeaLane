@@ -1,0 +1,5 @@
+sha256: "69861f685a78fb39f2cd72ecb0c50cd2047517f43e68e160931cc643905dbf1f"
+file: "raku@2026.11.macos-arm64.tar.bz2"
+url: "https://github.com/rakudo/star/releases/download/2026.11/rakudo-star-2026.11.tar.gz"
+relocated: "loader_path"
+install: "tree"
