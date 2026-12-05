@@ -1,6 +1,5 @@
 sha256: "4d0c932a1d30b6fe1f1b810af554a24f210ce5e31c5ee30cb772c01dd0acc156"
 file: "dos2unix@7.5.5.linux-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/linux-aarch64/dos2unix-7.5.5-hd24410f_1.conda"
-min_os: "11.0"
 relocated: "loader_path"
 install: "tree"
