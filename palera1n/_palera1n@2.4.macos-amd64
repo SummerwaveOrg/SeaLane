@@ -2,3 +2,4 @@ url: "https://github.com/palera1n/palera1n/releases/download/v2.4/palera1n-macos
 sha256: "eeb072df082cffca5c8166862705453c8a2054ce4c3ad6d97d25756919cb9f9a"
 file: "palera1n@2.4.macos-amd64.tar.bz2"
 min_os: "10.8"
+sudo: "true"
