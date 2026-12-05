@@ -1,0 +1,5 @@
+sha256: "f0e07548d9de81619979e30192b18a89042a0e661637ce5a2a11d1cb8cae2350"
+file: "m4@1.4.21.macos-amd64.tar.bz2"
+url: "https://ftp.gnu.org/gnu/m4/m4-1.4.21.tar.gz"
+relocated: "loader_path"
+install: "tree"

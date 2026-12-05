@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Raku - a highly capable, feature-rich programming language"
+hom: "https://raku.org/"
+lic: "Artistic-2.0"
+aut: "The Raku community"
+bin_name: "raku"
