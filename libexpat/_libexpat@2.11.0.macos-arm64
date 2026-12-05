@@ -1,4 +1,4 @@
-sha256: "1e2e09196dec0cbc7787218f3872943c55cdead071f1e34c41c272305fd1ba60"
+sha256: "a59293cbb873db4d748c913eba7dab3a36c4e6de86f641f5cf022a0c31fc46a7"
 file: "libexpat@2.11.0.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/libexpat-2.11.0-h367fcd6_0.conda"
 relocated: "loader_path"
