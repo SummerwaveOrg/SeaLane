@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "GNU Autoconf - generate configuration scripts"
+hom: "https://www.gnu.org/software/autoconf/"
+lic: "GPL-3.0-or-later"
+aut: "Free Software Foundation"
+bin_name: "autoconf"
