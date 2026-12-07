@@ -1,0 +1,3 @@
+sha256: "78410fd2079ecf64131714b997800c86916232697dd835f9d01f236d92781da8"
+file: "ty-aarch64-unknown-linux-gnu.tar.gz"
+url: "https://github.com/astral-sh/ty/releases/download/1.2.0/ty-aarch64-unknown-linux-gnu.tar.gz"
