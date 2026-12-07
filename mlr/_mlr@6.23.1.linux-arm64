@@ -1,0 +1,3 @@
+sha256: "c823b11f6aae03f986d3fc458f15945cd77c706c8e0a1c687b6ac376c05259d0"
+file: "miller-6.23.1-linux-arm64.tar.gz"
+url: "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.tar.gz"

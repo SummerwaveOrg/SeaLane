@@ -1,3 +1,5 @@
-sha256: "34d03077463566c45994d4e14cb5435086e4ba922744a891573c5a42134a2dcd"
-file: "flyctl_0.5.27_macOS_arm64.tar.gz"
+sha256: "8370aef2a95e32565b14f088c0d59f477ce01a168f998a5ae2c549a61b2758c9"
+file: "flyctl@0.5.27.macos-arm64.tar.bz2"
 url: "https://github.com/superfly/flyctl/releases/download/v0.5.27/flyctl_0.5.27_macOS_arm64.tar.gz"
+relocated: "loader_path"
+min_os: "13.0"

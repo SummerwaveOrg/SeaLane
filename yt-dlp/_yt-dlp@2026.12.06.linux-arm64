@@ -1,3 +1,4 @@
-sha256: "08f4e51c5b8ed97db1a9ee4b0a30d4865472223f8ebb8684dc343f726e2cac31"
-file: "yt-dlp_linux_aarch64"
+sha256: "21c702c22c0a265223a285adf07b87f56684b71d1980e089edcd96d5da6b4038"
+file: "yt-dlp@2026.12.06.linux-arm64.tar.bz2"
 url: "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux_aarch64"
+relocated: "loader_path"

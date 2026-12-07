@@ -1,3 +1,5 @@
-sha256: "0dfb23bb7707761c0757a0bf8532a5c12ac7dc6d81892b6723b4ec56332cc2b9"
-file: "miller-6.24.0-darwin-amd64.tar.gz"
+sha256: "9b55be29d868ab8e7e92c4a13a616c14da41849a4b83320e616d90287d354f3c"
+file: "mlr@6.24.0.macos-amd64.tar.bz2"
 url: "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-amd64.tar.gz"
+relocated: "loader_path"
+min_os: "12.0"

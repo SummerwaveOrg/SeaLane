@@ -1,3 +1,5 @@
-sha256: "216b41285a4e07ba8029ecc3e084f7c695186c274f4ae157d8787de25d93498e"
-file: "starship-aarch64-apple-darwin.tar.gz"
+sha256: "4d99967c7ff68cbd1bbfc3de02a0589d517863be2d2997ae39365bd9f4a4abd0"
+file: "starship@1.28.0.macos-arm64.tar.bz2"
 url: "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"
+min_os: "11.0"

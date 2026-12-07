@@ -1,3 +1,6 @@
-sha256: "629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1"
-file: "gh_2.106.1_macOS_arm64.zip"
+sha256: "9ee5a440424cbbddeb14d5dc49c2b7f8efd3f4c8d6f114fbc5884391ba0d78e2"
+file: "gh@2.106.1.macos-arm64.tar.bz2"
 url: "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip"
+relocated: "loader_path"
+install: "tree"
+min_os: "13.0"

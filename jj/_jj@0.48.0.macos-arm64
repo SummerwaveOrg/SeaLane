@@ -1,3 +1,5 @@
-sha256: "b07c08bb399066b4997322f368a2b55c0cac904e20027a2cd8ba0dbbcca65ede"
-file: "jj-v0.48.0-aarch64-apple-darwin.tar.gz"
+sha256: "6d3d6a405ac2db5741fabaf4af33d4010a8f41d7efab486089d18a3015a6bf67"
+file: "jj@0.48.0.macos-arm64.tar.bz2"
 url: "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"
+min_os: "11.0"

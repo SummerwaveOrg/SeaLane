@@ -1,0 +1,3 @@
+sha256: "7bedab90dd122661be78798e9f0edf37fccf0cccf2699d2c58ea1a3afdc04b6d"
+file: "ollama-linux-amd64.tar.zst"
+url: "https://github.com/ollama/ollama/releases/download/v0.40.11/ollama-linux-amd64.tar.zst"

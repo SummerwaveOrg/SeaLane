@@ -1,3 +1,5 @@
-sha256: "2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140"
-file: "k9s_Darwin_amd64.tar.gz"
+sha256: "d11a0c3e699aabd38e482cca4e82b72fb8e62c4db3187798bad9cd5abbf3bb10"
+file: "k9s@0.60.0.macos-amd64.tar.bz2"
 url: "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz"
+relocated: "loader_path"
+min_os: "13.0"

@@ -1,3 +1,5 @@
-sha256: "64d017986906adbec6cadbae46d3c43ede9ce9a330c5a79fc4f00aaa80abecb1"
-file: "sccache-v0.21.0-aarch64-apple-darwin.tar.gz"
+sha256: "ab080a8ee72ca72796b8cec01c18cf21da6b44b52236e65c40d48231bc613433"
+file: "sccache@0.21.0.macos-arm64.tar.bz2"
 url: "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"
+min_os: "11.0"

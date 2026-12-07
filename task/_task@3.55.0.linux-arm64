@@ -1,0 +1,3 @@
+sha256: "6dadcfe592c04b1ac4cbb3175cf4388a61e01359ce699164a2ddf441a50d36db"
+file: "task_linux_arm64.tar.gz"
+url: "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm64.tar.gz"

@@ -1,3 +1,4 @@
-sha256: "78410fd2079ecf64131714b997800c86916232697dd835f9d01f236d92781da8"
-file: "ty-aarch64-unknown-linux-gnu.tar.gz"
+sha256: "cd8bb652b58728bddacc87a1dca3e2bc765bc4e1cf0740e135a9ce13a7b93406"
+file: "ty@1.2.0.linux-arm64.tar.bz2"
 url: "https://github.com/astral-sh/ty/releases/download/1.2.0/ty-aarch64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

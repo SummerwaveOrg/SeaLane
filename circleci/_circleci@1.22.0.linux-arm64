@@ -1,3 +1,4 @@
-sha256: "8fde9157a3cf89d38ecab3aa997617e8ff65ff03f7a11d1c85cf40f50e251d08"
-file: "circleci-cli_1.22.0_linux_arm64.tar.gz"
+sha256: "31511bc857265cd4961ff0dfa0e323d81d6812253095238372f5b060faa636b8"
+file: "circleci@1.22.0.linux-arm64.tar.bz2"
 url: "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_arm64.tar.gz"
+relocated: "loader_path"
