@@ -1,3 +1,4 @@
-sha256: "c9f6c5a3ae84d9da0956b28c357a365827bda33f3383647fc0b67484c74a5ea9"
+sha256: "146264d2f09fa0a1a5d00aa764c344677b04d10fa239593db415f3955c402791"
 file: "sccache@0.20.1.linux-amd64.tar.bz2"
 url: "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

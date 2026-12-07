@@ -1,3 +1,4 @@
-sha256: "82ed42072d958476ee5da1619366bcc6bff06cc567eb1403e83be3b03a21dd03"
-file: "task_linux_amd64.tar.gz"
+sha256: "3d93b988a741ee811756c87a00a23a224dbc3daf99756decec8ae2087c699477"
+file: "task@3.55.0.linux-amd64.tar.bz2"
 url: "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_amd64.tar.gz"
+relocated: "loader_path"

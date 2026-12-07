@@ -1,3 +1,5 @@
-sha256: "121f6c7afe1d4d0e3ea6aab9432038599250134cbf4474cb1167d2c7decd4278"
-file: "protoc-36.2-linux-x86_64.zip"
+sha256: "b46f33c43208110138e251bce73e98cc58e1d528be25da5997ee82f555f67466"
+file: "protoc@36.2.linux-amd64.tar.bz2"
 url: "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip"
+relocated: "loader_path"
+install: "tree"
