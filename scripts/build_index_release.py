@@ -39,12 +39,16 @@ def release_notes(paths: list[str]) -> str:
         for name, versions in sorted(packages.items())
     ]
     package_list = " ".join(entries)
+    # 英文在前、中文在后：读的人多半先看英文，中文版本跟在后面当对照。
     return (
         "# Index Update 索引更新\n\n"
         f"Add new versions of packages: {package_list}\n\n"
+        "Because `wave install` automatically pulls the latest data, you do not need to "
+        "update anything by hand.\n\n"
+        "---\n\n"
+        "## 中文\n\n"
         f"增加软件包的新版本：{package_list}\n\n"
-        "由于`wave install`会自动拉取最新数据，你无需手动更新\n\n"
-        "Because of  `wave install` automatically pulls the latest data, you don't need to update manually.\n"
+        "由于 `wave install` 会自动拉取最新数据，你无需手动更新。\n"
     )
 
 

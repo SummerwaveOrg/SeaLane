@@ -243,10 +243,13 @@ class IndexReleaseNotesTests(unittest.TestCase):
         self.assertIn("`tool (1.3.0)`", notes)
         self.assertNotIn("common", notes)
 
-    def test_notes_are_bilingual(self):
+    def test_notes_are_bilingual_english_first(self):
         notes = release_notes(["jq/_jq@1.9.0.macos-arm64"])
         self.assertIn("Index Update", notes)
         self.assertIn("增加软件包的新版本", notes)
+        # 英文在前、中文在后：中文那一段必须排在整个英文部分之后。
+        self.assertLess(notes.index("Add new versions"), notes.index("增加软件包的新版本"))
+        self.assertLess(notes.index("you do not need to update"), notes.index("## 中文"))
 
     def test_only_metadata_paths_are_an_error(self):
         with self.assertRaises(ValueError):
