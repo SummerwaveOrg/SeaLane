@@ -1,4 +1,4 @@
-sha256: "1751476cc3962d418c7b39ba4fe85b28596e1802278f398103ea81cd9cb5eb2b"            
+sha256: "8eb4aefafe7da7e6063f841179b5da48fd068e753921193ca283da22b9346fe4"            
 file: "ldid@2.1.5-procursus6.macos-arm64.tar.bz2"
 url: "https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus6/ldid_macosx_arm64"
 min_os: "11.0"
