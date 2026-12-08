@@ -1,3 +1,4 @@
-sha256: "81964faf9d5cd0e9f399d5d0954fb6fe4d4d9f7d3cbec4507633df5a45b11713"
-file: "procs-v0.14.12-x86_64-linux.zip"
+sha256: "6996ab864df5c8bfddfeb79cb9cdce8e2139d9a4b81becc717ecc0b46ee620f4"
+file: "procs@0.14.12.linux-amd64.tar.bz2"
 url: "https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-linux.zip"
+relocated: "loader_path"
