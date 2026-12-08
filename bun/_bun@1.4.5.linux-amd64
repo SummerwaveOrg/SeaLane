@@ -1,3 +1,4 @@
-sha256: "94559b3b528995a49452f9f2404cec74f2efd7d06e0a000a8cd214b02c3666eb"
-file: "bun-linux-x64.zip"
+sha256: "9b1fe1cf77092f151c7aaba9205923dfcddff6203c907f025066ce87d1a781b4"
+file: "bun@1.4.5.linux-amd64.tar.bz2"
 url: "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip"
+relocated: "loader_path"

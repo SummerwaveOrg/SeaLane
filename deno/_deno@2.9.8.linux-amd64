@@ -1,3 +1,4 @@
-sha256: "e890975bc2549807bbcc0b584ffafda72cc7c93349dd99c80483dd784f6c4609"
-file: "deno-x86_64-unknown-linux-gnu.zip"
+sha256: "930d080891b1b4fed6683eac44862af69ca96ab35a3909951261b7e362566be3"
+file: "deno@2.9.8.linux-amd64.tar.bz2"
 url: "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip"
+relocated: "loader_path"

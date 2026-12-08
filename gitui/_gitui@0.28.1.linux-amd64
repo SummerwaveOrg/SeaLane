@@ -1,3 +1,4 @@
-sha256: "f6149b9ae203397158b0c89c13cfde718e7121d3d3cd2ebc597f93d6628d9b5b"
-file: "gitui-linux-x86_64.tar.gz"
+sha256: "b9fc1d5955aaf58d7932f2c9eacd6b920cb6ac26af48c976a633532634270f64"
+file: "gitui@0.28.1.linux-amd64.tar.bz2"
 url: "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-x86_64.tar.gz"
+relocated: "loader_path"

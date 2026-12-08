@@ -1,3 +1,4 @@
-sha256: "22ea0ad29f6610bf443aa351e600de97e47a9b380ef58316606a84bb8f595216"
-file: "duf_0.9.1_linux_arm64.tar.gz"
+sha256: "0de2b1b1b5eb9b870efc2ebe09c55daa19b9299de016572e99e03009ae707b17"
+file: "duf@0.9.1.linux-arm64.tar.bz2"
 url: "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_arm64.tar.gz"
+relocated: "loader_path"

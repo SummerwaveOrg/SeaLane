@@ -1,3 +1,4 @@
-sha256: "0ac86f417ef02d5dc07ac641c84ee979d3781a6482656fa957b3803737955223"
-file: "bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "f7cf4ac728abb8bf49c6211d1f7d9277b4af4d30df06564c3edcfce3bd6e67b0"
+file: "bat@0.27.0.linux-amd64.tar.bz2"
 url: "https://github.com/sharkdp/bat/releases/download/v0.27.0/bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

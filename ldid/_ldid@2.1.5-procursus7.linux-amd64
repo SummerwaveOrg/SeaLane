@@ -1,3 +1,4 @@
-sha256: "4b8862b2fefa2cd7fa8f88cb0310779619aeaa8c72d6aff22f019b470f2fa99a"
-file: "ldid_linux_x86_64"
+sha256: "08c249ca094bb40f580edf430e5da50dabbf0fbd35b7354b329d8359692e8c7f"
+file: "ldid@2.1.5-procursus7.linux-amd64.tar.bz2"
 url: "https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus7/ldid_linux_x86_64"
+relocated: "loader_path"

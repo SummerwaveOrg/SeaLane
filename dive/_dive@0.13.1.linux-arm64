@@ -1,3 +1,4 @@
-sha256: "2fcd2cf20f634ccdb41efac44048b204bfc867c115641f37a7420693ed480a18"
-file: "dive_0.13.1_linux_arm64.tar.gz"
+sha256: "b348ab884b10d67ca76343b92fd821fe1ff7747717936df38ab32302fb4801ca"
+file: "dive@0.13.1.linux-arm64.tar.bz2"
 url: "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_arm64.tar.gz"
+relocated: "loader_path"

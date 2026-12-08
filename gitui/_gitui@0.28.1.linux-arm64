@@ -1,3 +1,4 @@
-sha256: "2a640da05b73e9152a7bf92bfd7c23acd9d60438f4f2cabb62357014a5fd7c28"
-file: "gitui-linux-aarch64.tar.gz"
+sha256: "ebaa8d5f0a196edab56969e31946d2897a0dfc00d5e5b62aa268b99b6635da8e"
+file: "gitui@0.28.1.linux-arm64.tar.bz2"
 url: "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-aarch64.tar.gz"
+relocated: "loader_path"

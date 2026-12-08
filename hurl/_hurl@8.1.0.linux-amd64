@@ -1,3 +1,5 @@
-sha256: "b497e7ab328100c507f1f3323ebe7cc5990d831ae4f9473b74d40b02971da4ca"
-file: "hurl-8.1.0-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "2113b81a0da5450eb4815fc0a11649c60d565ea590705341150ad3433d33d91c"
+file: "hurl@8.1.0.linux-amd64.tar.bz2"
 url: "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"
+install: "tree"
