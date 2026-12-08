@@ -1,4 +1,4 @@
-sha256: "298c3711b6368a29975ccd4475ecef0919bff560af5c25e52bbc98e952590f31"
+sha256: "38da83cd35b7d7fa9af368dfbf2a7124acff8df42471b07bc9d12fdb4197c4ea"
 file: "readline@8.3.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/readline-8.3-h8b90a29_1.conda"
 relocated: "loader_path"

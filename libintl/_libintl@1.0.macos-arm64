@@ -1,4 +1,4 @@
-sha256: "7fa1671d43b15f1d5246157c4e5abb776a2368b67883b83702cbf519d2b39a69"
+sha256: "6afb33e8dfb39b0209e6bbe8892a7adb618a67531b57c0223f4f46ac2e179e18"
 file: "libintl@1.0.macos-arm64.tar.bz2"
 url: "https://conda.anaconda.org/conda-forge/osx-arm64/libintl-1.0-hae62183_1.conda"
 deps: "libiconv@1.18"
