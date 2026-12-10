@@ -1,3 +1,5 @@
-sha256: "03b1a6e64ee32d953d3f4739e6e5134eb8ad6595045a55c1961427e47f3b73c4"
-file: "syncthing-macos-arm64-v2.2.0.zip"
+sha256: "e7be7e44a10f8bf34c02ab0b0b8d0ec3063d2bf8f74802d67c9f6b853a8b6ee0"
+file: "syncthing@2.2.0.macos-arm64.tar.bz2"
 url: "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-arm64-v2.2.0.zip"
+relocated: "loader_path"
+min_os: "11.0"
