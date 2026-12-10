@@ -1,0 +1,3 @@
+sha256: "19aa0440f0c143d710f49f9eaed76c2c595c91022f56f8322ef4906bea30dee1"
+file: "ty-aarch64-apple-darwin.tar.gz"
+url: "https://github.com/astral-sh/ty/releases/download/1.3.0/ty-aarch64-apple-darwin.tar.gz"

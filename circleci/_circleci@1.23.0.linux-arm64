@@ -1,0 +1,3 @@
+sha256: "bf4cd727aab36dc0c244c4f7327a9d0f965290f19102596d78a9019cead6c1d5"
+file: "circleci-cli_1.23.0_linux_arm64.tar.gz"
+url: "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_arm64.tar.gz"

@@ -1,0 +1,3 @@
+sha256: "3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918"
+file: "sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz"
+url: "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz"
