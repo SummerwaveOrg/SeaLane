@@ -1,0 +1,6 @@
+sha256: "521bfa613733dc149b87939f1f631e8438f5e5e8e66feeccb17b14a0a217ff1e"
+file: "hamc@0.1.1.macos-amd64.tar.bz2"
+url: "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.1.1/Hammurabi-macOS-amd64.tar.gz"
+relocated: "loader_path"
+install: "tree"
+min_os: "12.0"

@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Reference renderer for Hammurabi, a typesetting-grade plain-text document format"
+hom: "https://github.com/Sha0huaZhang/Hammurabi"
+lic: "Apache-2.0"
+aut: "Sha0huaZhang"
+bin_name: "hamc"
