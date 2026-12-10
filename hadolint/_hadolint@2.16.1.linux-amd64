@@ -1,0 +1,3 @@
+sha256: "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244"
+file: "hadolint-linux-x86_64"
+url: "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64"

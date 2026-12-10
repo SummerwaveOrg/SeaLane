@@ -1,0 +1,3 @@
+sha256: "8f3104e0d219eab74e020263cc3b7a19f5b8868bbf4778ccce2eaaa86bfe5bcf"
+file: "golangci-lint-2.16.0-darwin-arm64.tar.gz"
+url: "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-darwin-arm64.tar.gz"

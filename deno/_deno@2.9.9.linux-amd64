@@ -1,0 +1,3 @@
+sha256: "96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909"
+file: "deno-x86_64-unknown-linux-gnu.zip"
+url: "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip"
