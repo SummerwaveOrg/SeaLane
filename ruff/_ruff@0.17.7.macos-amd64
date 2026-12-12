@@ -1,3 +1,4 @@
-sha256: "bc02f80afc48d0ff3d07c1eab066901f5119283eda815a315ac0c6cfbfb604a3"
-file: "ruff-x86_64-apple-darwin.tar.gz"
+sha256: "189dd0434c088c9cf1d4b6d9515b423e23537300d8d4dd80de0493d1a46081ea"
+file: "ruff@0.17.7.macos-amd64.tar.bz2"
 url: "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"
