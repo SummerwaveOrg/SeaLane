@@ -1,0 +1,5 @@
+sha256: "94b6f9aab968099ba1f4969fc67b2f8f295049b91995cc14ee9888b53b1c2081"
+file: "python3@3.15.3.linux-amd64.tar.bz2"
+url: "https://github.com/indygreg/python-build-standalone/releases/download/20261208/cpython-3.15.3+20261208-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+relocated: "loader_path"
+install: "tree"
