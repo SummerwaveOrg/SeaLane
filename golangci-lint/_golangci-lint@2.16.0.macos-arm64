@@ -1,3 +1,4 @@
-sha256: "8f3104e0d219eab74e020263cc3b7a19f5b8868bbf4778ccce2eaaa86bfe5bcf"
-file: "golangci-lint-2.16.0-darwin-arm64.tar.gz"
+sha256: "74bd0fd0326506a8dd6485e0ea84d5a0f59dc7bf1054af70f9634f98f5ee3c26"
+file: "golangci-lint@2.16.0.macos-arm64.tar.bz2"
 url: "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-darwin-arm64.tar.gz"
+relocated: "loader_path"

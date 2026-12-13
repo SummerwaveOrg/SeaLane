@@ -1,3 +1,4 @@
-sha256: "939c4014ba174d7cc8af9080d6f140746454775605fab551badf2877fc09e98a"
-file: "chezmoi-linux-amd64"
+sha256: "26795be05671400975e5b271db8c1619d908db33d8ac47acc61fe52be9a34f37"
+file: "chezmoi@2.75.0.linux-amd64.tar.bz2"
 url: "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-linux-amd64"
+relocated: "loader_path"

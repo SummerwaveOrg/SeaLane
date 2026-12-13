@@ -1,3 +1,4 @@
-sha256: "a18794438c8ab013783aeaab29fe88469829afbb87ac8ce83afd4bd53cfa37f1"
-file: "chezmoi_2.75.0_darwin_amd64.tar.gz"
+sha256: "fba2908949d0852ba515f874f0ca0c7f12b9527667e376fcb3c08a96b2150f73"
+file: "chezmoi@2.75.0.macos-amd64.tar.bz2"
 url: "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_amd64.tar.gz"
+relocated: "loader_path"

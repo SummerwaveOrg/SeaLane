@@ -1,3 +1,4 @@
-sha256: "a92fe0bfefe1d4aa5082c54ad051f1e9c8b5b21f0a9cfa475867ee1cd5882672"
-file: "hadolint-macos-x86_64"
+sha256: "9ff66e5547a2515dffc0cdc15fad5ebf186e6b1dd4ff5d719b4bd41d25c59fa2"
+file: "hadolint@2.16.1.macos-amd64.tar.bz2"
 url: "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64"
+relocated: "loader_path"

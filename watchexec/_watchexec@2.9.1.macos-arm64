@@ -1,3 +1,4 @@
-sha256: "9aeb8297f52d7abb2f65fcd202fe7ea69de59fd1fe9f66352ba38d5dc93e5eb5"
-file: "watchexec-2.9.1-aarch64-apple-darwin.tar.xz"
+sha256: "7890ccdcc475134c88815e63c9e5eacbe48bc3c57525eaa19549bfacbe16d3c9"
+file: "watchexec@2.9.1.macos-arm64.tar.bz2"
 url: "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz"
+relocated: "loader_path"

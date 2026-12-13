@@ -1,3 +1,4 @@
-sha256: "2077af0043ad9e65e9037a86d137779c6b48ee4e199810c7d58ddcf2068cb0d9"
-file: "miller-6.24.0-linux-amd64.tar.gz"
+sha256: "f000483b3ef06ae5d4ec2b68352d94eda7c660506943223d7b2e0c698d2288d9"
+file: "mlr@6.24.0.linux-amd64.tar.bz2"
 url: "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.tar.gz"
+relocated: "loader_path"

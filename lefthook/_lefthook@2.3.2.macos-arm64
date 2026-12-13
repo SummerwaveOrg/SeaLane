@@ -1,3 +1,4 @@
-sha256: "bb45e1f599b36e84d113de71661fc46842748f858f7185a180f93b22058e9ddf"
-file: "lefthook_2.3.2_MacOS_arm64.gz"
+sha256: "7f82150acbe7f03650ecdd2daee5b1c9b513709177ab7d72c13454b214dc9f9e"
+file: "lefthook@2.3.2.macos-arm64.tar.bz2"
 url: "https://github.com/evilmartians/lefthook/releases/download/v2.3.2/lefthook_2.3.2_MacOS_arm64.gz"
+relocated: "loader_path"
