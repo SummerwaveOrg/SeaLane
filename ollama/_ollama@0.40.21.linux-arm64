@@ -1,3 +1,5 @@
-sha256: "3c1ea88ea926ff2996ded5d2062a4fca3cccde198b2b3997603b10d121a8be67"
-file: "ollama-linux-arm64.tar.zst"
+sha256: "412f4f8261cc158786e53800b7d4ec05b2f08edd46de9dd8e2dd0714656e2273"
+file: "ollama@0.40.21.linux-arm64.tar.bz2"
 url: "https://github.com/ollama/ollama/releases/download/v0.40.21/ollama-linux-arm64.tar.zst"
+relocated: "loader_path"
+install: "tree"
