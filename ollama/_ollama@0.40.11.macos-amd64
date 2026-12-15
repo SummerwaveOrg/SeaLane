@@ -1,4 +1,6 @@
-sha256: "8d20720f60c6ec7a68a648d17bd890dd1e0f15deb6af678443c13917a8085d25"
+sha256: "4d45f7f7058baa2c05c96c54d94f9bc4ba67c78eb34950715f041a542d9bcbde"
 file: "ollama@0.40.11.macos-amd64.tar.bz2"
 url: "https://github.com/ollama/ollama/releases/download/v0.40.11/ollama-darwin.tgz"
 min_os: "26.2"
+relocated: "loader_path"
+install: "tree"
