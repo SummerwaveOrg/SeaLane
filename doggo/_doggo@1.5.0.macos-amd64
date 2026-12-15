@@ -1,3 +1,4 @@
-sha256: "d21544599a3ca39baa0cee063f586d4a2d8fc73c43667786a0c93fc43d97fd37"
-file: "doggo-darwin-x86_64.tar.gz"
+sha256: "2b16a7987f0a5705763f0b12014e1b3bc1656fdb2cc78f32a14b7189d01e977d"
+file: "doggo@1.5.0.macos-amd64.tar.bz2"
 url: "https://github.com/mr-karan/doggo/releases/download/v1.5.0/doggo-darwin-x86_64.tar.gz"
+relocated: "loader_path"

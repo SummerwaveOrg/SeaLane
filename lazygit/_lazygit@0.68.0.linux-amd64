@@ -1,3 +1,4 @@
-sha256: "a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
-file: "lazygit_0.68.0_linux_x86_64.tar.gz"
+sha256: "1539d251d87d5457d5c1c91923caa9e08ef8a84ae5eba6d407e4ef7e2a1de29f"
+file: "lazygit@0.68.0.linux-amd64.tar.bz2"
 url: "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+relocated: "loader_path"

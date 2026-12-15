@@ -1,3 +1,4 @@
-sha256: "fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e"
-file: "lazygit_0.68.0_darwin_arm64.tar.gz"
+sha256: "b764efcac5d4ed091976c5fff25007d2d4c42d1c27105bb9ad08eb817ff5f5b5"
+file: "lazygit@0.68.0.macos-arm64.tar.bz2"
 url: "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
+relocated: "loader_path"
