@@ -1,0 +1,3 @@
+sha256: "88e234a2709e33b622b186d6a3cba0628721545a5b2ea9c7aa88a1156f27c57a"
+file: "cloudflared-fips-linux-amd64"
+url: "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-fips-linux-amd64"
