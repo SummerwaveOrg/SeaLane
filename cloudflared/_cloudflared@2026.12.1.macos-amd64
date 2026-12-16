@@ -1,0 +1,3 @@
+sha256: "647e4c9fdad530636928e855c40a8d612c54d3901e3082382589a459204d30b4"
+file: "cloudflared-darwin-amd64.tgz"
+url: "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-darwin-amd64.tgz"

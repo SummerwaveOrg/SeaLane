@@ -1,0 +1,3 @@
+sha256: "eb37547e938896bcaa35fb0d7e52b41cb5f62cf4e41f5ea5cc676216e8ef25ff"
+file: "uv-x86_64-apple-darwin.tar.gz"
+url: "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-apple-darwin.tar.gz"
