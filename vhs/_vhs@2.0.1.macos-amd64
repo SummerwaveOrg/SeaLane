@@ -1,3 +1,5 @@
-sha256: "f83030b8caec560ba00635207e807b189b716eba6a2835374d557a93ec97dab1"
-file: "vhs_2.0.1_Darwin_x86_64.tar.gz"
+sha256: "1bc65a10507d94ecc1806dde144374caf371c496ef355e46278a6f950bc7eda1"
+file: "vhs@2.0.1.macos-amd64.tar.bz2"
 url: "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz"
+relocated: "loader_path"
+min_os: "13.0"

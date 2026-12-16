@@ -1,3 +1,4 @@
-sha256: "f77a3575c3b0d8245d301beb1e153fd9ed88c32cb7c5d7c716abe46ec97c3cd5"
-file: "ipswd_3.1.763_linux_arm64.tar.gz"
+sha256: "2aaff5d0076a6fd0765ad8477736e4c12654ee5c2e113e20a4be1bed26a41a22"
+file: "ipsw@3.1.763.linux-arm64.tar.bz2"
 url: "https://github.com/blacktop/ipsw/releases/download/v3.1.763/ipswd_3.1.763_linux_arm64.tar.gz"
+relocated: "loader_path"
