@@ -1,0 +1,3 @@
+sha256: "6705a3fdf9d789910aeb02bcd0b5aa865c62e7a524c5ef997599f263d98ec94c"
+file: "uv-aarch64-apple-darwin.tar.gz"
+url: "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-apple-darwin.tar.gz"
