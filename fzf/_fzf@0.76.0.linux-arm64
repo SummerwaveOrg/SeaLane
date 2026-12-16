@@ -1,3 +1,4 @@
-sha256: "1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
-file: "fzf-0.76.0-linux_arm64.tar.gz"
+sha256: "028cad77a92044a57a69b1b49107c0556e06e1ba1f61fc73eb17b92d4c75d691"
+file: "fzf@0.76.0.linux-arm64.tar.bz2"
 url: "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
-file: "fzf-0.76.0-linux_amd64.tar.gz"
+sha256: "0a5c62a0878773a0650d639891e13042170875df15a62bba1348eb302de67912"
+file: "fzf@0.76.0.linux-amd64.tar.bz2"
 url: "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
+relocated: "loader_path"
