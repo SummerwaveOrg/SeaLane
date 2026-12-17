@@ -1,0 +1,3 @@
+sha256: "b631fe3891235e5359c0564b789b958862b36cb16ef476954caac7e57c150522"
+file: "cosign-darwin-arm64"
+url: "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-darwin-arm64"

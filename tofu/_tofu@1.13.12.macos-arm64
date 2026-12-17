@@ -1,0 +1,3 @@
+sha256: "12f61c1179823f2026f62c98c47bbb1a877e6a0b31a895adb864ede393dab655"
+file: "tofu_1.13.12_darwin_arm64.tar.gz"
+url: "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz"
