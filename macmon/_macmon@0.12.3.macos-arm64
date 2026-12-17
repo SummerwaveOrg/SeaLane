@@ -1,3 +1,4 @@
-sha256: "257eb11b388e0c94a62c70951c38cb083b81290deec6ebc3ea4aa103bd1ea94c"
-file: "macmon-v0.12.3-aarch64-apple-darwin.tar.gz"
+sha256: "98456b165d0bbaad9045bceea1e6d6ded48f3179390199701365602d3d17ad33"
+file: "macmon@0.12.3.macos-arm64.tar.bz2"
 url: "https://github.com/vladkens/macmon/releases/download/v0.12.3/macmon-v0.12.3-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "b577984c074b37547753266775915340caf31b43893d26f62093bec172b89ae9"
-file: "cloudflared-linux-arm64"
+sha256: "83ffa9ecbadce46bc55fa3ebbc54de59dcf5053132068b4d98158d46848641be"
+file: "cloudflared@2026.12.1.linux-arm64.tar.bz2"
 url: "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64"
+relocated: "loader_path"
