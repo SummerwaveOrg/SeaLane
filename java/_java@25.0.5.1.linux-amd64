@@ -1,0 +1,5 @@
+sha256: "649f9a429f6f626cd9d7bbc067c4185b35963f97ed37b5ddc6d8ae2725aa2741"
+file: "java@25.0.5.1.linux-amd64.tar.bz2"
+url: "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"

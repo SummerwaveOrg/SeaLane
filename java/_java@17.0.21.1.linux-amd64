@@ -1,0 +1,5 @@
+sha256: "b77b8731005f5a79f706940924ad0a6322ea68dbd6f842f368ca4b91bb6fdd1b"
+file: "java@17.0.21.1.linux-amd64.tar.bz2"
+url: "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"

@@ -1,0 +1,5 @@
+sha256: "3c3a4367cf74453bfba6a6d1ad71560a0fd0ffd7b3f0a8fe22c4aac1a88870c1"
+file: "java@21.0.13.1.macos-arm64.tar.bz2"
+url: "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"

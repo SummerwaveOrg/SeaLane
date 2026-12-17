@@ -1,0 +1,5 @@
+sha256: "3efea42d72a0c6b69b83c4e327b7f0faf25b4f69bbc511f4488403e15d703ccb"
+file: "java@25.0.5.1.macos-amd64.tar.bz2"
+url: "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_mac_hotspot_25.0.5.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"

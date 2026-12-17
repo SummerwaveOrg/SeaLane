@@ -1,0 +1,5 @@
+sha256: "2cee367e9eb4e9a94db70c89884aaf0f02c439f70abedaa0051d11b6bf0c717c"
+file: "java@21.0.13.1.linux-arm64.tar.bz2"
+url: "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"

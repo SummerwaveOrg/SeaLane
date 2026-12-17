@@ -1,0 +1,5 @@
+sha256: "e6977903ce8f626f126898ea93aba92eeb915e3008d6a22e69d0254742655b97"
+file: "java@17.0.21.1.macos-amd64.tar.bz2"
+url: "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_mac_hotspot_17.0.21.1_2.tar.gz"
+relocated: "loader_path"
+install: "tree"
