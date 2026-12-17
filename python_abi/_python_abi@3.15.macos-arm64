@@ -1,0 +1,4 @@
+sha256: "89270111fb9f4d6f095f4e48d594ec1307a5fc98f7512d55edc7644181bf75e9"
+file: "python_abi@3.15.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315t.conda"
+relocated: "loader_path"

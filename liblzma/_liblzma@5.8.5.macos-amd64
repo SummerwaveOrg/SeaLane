@@ -1,0 +1,4 @@
+sha256: "e80129be8dde35d72cb6efd382c92adaf2ee99924b2d7e58b22e819de86a4b3b"
+file: "liblzma@5.8.5.macos-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-64/liblzma-5.8.5-ha1762fc_0.conda"
+relocated: "loader_path"

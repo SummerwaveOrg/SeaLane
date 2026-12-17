@@ -1,0 +1,4 @@
+sha256: "9cb0c2a9942a571dc77db4de2a7f743d933465e12b9d53d9e7fe5cdf12b9899c"
+file: "tzdata@2026e.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda"
+relocated: "loader_path"

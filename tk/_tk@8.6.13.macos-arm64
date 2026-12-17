@@ -1,0 +1,5 @@
+sha256: "d86edc857deefbdc7a2dd51bc75c5159e3cd77bfbf2b37521005466d0446bbee"
+file: "tk@8.6.13.macos-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda"
+deps: "libzlib@1.3.2"
+relocated: "loader_path"
