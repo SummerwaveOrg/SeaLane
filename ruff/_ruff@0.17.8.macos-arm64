@@ -1,0 +1,3 @@
+sha256: "4a03725c823daa642e533db3a50b8d76b11149626ec39b0bcc1ad4b356704f5b"
+file: "ruff-aarch64-apple-darwin.tar.gz"
+url: "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz"

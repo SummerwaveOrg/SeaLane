@@ -1,0 +1,3 @@
+sha256: "c84ae4e7cf6e53144927a255cc74f160d737d916332d2e78eec681ec33b90977"
+file: "cosign-linux-arm64"
+url: "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-arm64"

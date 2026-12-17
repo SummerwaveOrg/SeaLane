@@ -1,0 +1,3 @@
+sha256: "331d7d3e4a1c2f2faf54336f796c5b77f31befd57fab370b9eeec02b29c46e19"
+file: "ruff-aarch64-unknown-linux-gnu.tar.gz"
+url: "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz"
