@@ -1,0 +1,3 @@
+sha256: "10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf"
+file: "hadolint-linux-arm64"
+url: "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64"

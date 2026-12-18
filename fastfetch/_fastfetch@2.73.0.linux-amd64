@@ -1,0 +1,3 @@
+sha256: "23c232b0099bc34268eb9eb8bf14d4ac5087aef362ed1f6ad76d3cb7c40c1f7b"
+file: "fastfetch-linux-amd64.tar.gz"
+url: "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.tar.gz"
