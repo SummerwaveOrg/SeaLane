@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Install and run Python applications in isolated environments"
+hom: "https://github.com/pypa/pipx"
+lic: "MIT"
+aut: "pipx contributors"
+bin_name: "pipx"

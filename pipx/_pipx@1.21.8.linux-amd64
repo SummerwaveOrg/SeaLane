@@ -1,0 +1,5 @@
+sha256: "44d8111aa752637cbccc9a0073eb306ffc5efd573d6b88725cca4cb7f58114e3"
+file: "pipx@1.21.8.linux-amd64.tar.bz2"
+url: "https://github.com/pypa/pipx/releases/download/1.21.8/pipx.pyz"
+deps: "python3@3.15.3"
+install: "tree"
