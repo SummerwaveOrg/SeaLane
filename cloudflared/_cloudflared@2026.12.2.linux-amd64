@@ -1,3 +1,4 @@
-sha256: "f5b980bc386d70acbedbb11ea27059706c00481fb06e36ca5ab312692f065f7c"
-file: "cloudflared-fips-linux-amd64"
+sha256: "cb6d36fdff0565a2482099be3944ccf666703a5482754fecdda0b8ee2fe3825d"
+file: "cloudflared@2026.12.2.linux-amd64.tar.bz2"
 url: "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-fips-linux-amd64"
+relocated: "loader_path"

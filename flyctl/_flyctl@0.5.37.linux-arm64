@@ -1,3 +1,4 @@
-sha256: "b83a12aff4c8140e9ee91e5c5cd905276613c8f225e60f16c203985aa24d0662"
-file: "flyctl_0.5.37_Linux_arm64.tar.gz"
+sha256: "acd53b64fd709f7e0284a7424a5e388cdb202c7ff8d9cd38b29dc1a6e809662a"
+file: "flyctl@0.5.37.linux-arm64.tar.bz2"
 url: "https://github.com/superfly/flyctl/releases/download/v0.5.37/flyctl_0.5.37_Linux_arm64.tar.gz"
+relocated: "loader_path"

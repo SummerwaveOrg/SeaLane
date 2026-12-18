@@ -1,3 +1,4 @@
-sha256: "99ee3d12dc6fb5d3c13b6ffbef4f7f877dc98d3479e702afb82c5bf75c9ff736"
-file: "delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz"
+sha256: "f765240e0020b02d49ff967347eeae70818664fba0dd6aa467c494f45902f7fb"
+file: "delta@0.24.0.linux-arm64.tar.bz2"
 url: "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

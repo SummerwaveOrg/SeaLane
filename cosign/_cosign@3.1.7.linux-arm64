@@ -1,3 +1,4 @@
-sha256: "c84ae4e7cf6e53144927a255cc74f160d737d916332d2e78eec681ec33b90977"
-file: "cosign-linux-arm64"
+sha256: "b87e0dd16202c7be2410fcc5973c8042c982096ff11a3d8eb7e89dca5ba01eef"
+file: "cosign@3.1.7.linux-arm64.tar.bz2"
 url: "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-arm64"
+relocated: "loader_path"

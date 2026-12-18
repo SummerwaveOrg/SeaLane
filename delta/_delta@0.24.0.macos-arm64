@@ -1,3 +1,4 @@
-sha256: "c4ac5063c095bcd7981a217464db6a4204ebbf64a3363fb8f2d7b295e4e659ad"
-file: "delta-0.24.0-aarch64-apple-darwin.tar.gz"
+sha256: "e54cf0af9ee047e3f83c32ca5af552477722fa34dfcbcaa451a64a588196d7ac"
+file: "delta@0.24.0.macos-arm64.tar.bz2"
 url: "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

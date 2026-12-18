@@ -1,3 +1,5 @@
-sha256: "b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac"
-file: "pandoc-3.15-linux-amd64.tar.gz"
+sha256: "c59a33f5bca2a53a8b0955cd337e2cadd22a7cb862698f575073c5ea8100739f"
+file: "pandoc@3.15.linux-amd64.tar.bz2"
 url: "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz"
+relocated: "loader_path"
+install: "tree"

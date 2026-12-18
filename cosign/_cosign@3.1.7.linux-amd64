@@ -1,3 +1,4 @@
-sha256: "51c91de4d1a42872db0067b48518175e8cb08f6c1d53c21bdc8cb1c552f53afe"
-file: "cosign-linux-amd64"
+sha256: "9eb9d9864bd39ed9e327a7d9b88381bf8c3a12c47fa7063d7e0f730e29007144"
+file: "cosign@3.1.7.linux-amd64.tar.bz2"
 url: "https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-amd64"
+relocated: "loader_path"

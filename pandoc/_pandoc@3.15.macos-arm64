@@ -1,3 +1,5 @@
-sha256: "71b87dae3a842e217588afcc2a263562eed7e97c262b15793721d7a687f17903"
-file: "pandoc-3.15-arm64-macOS.zip"
+sha256: "227d7855c8496fdbf384b159b235c62367f8c85a081fe38f694c1257f8673edd"
+file: "pandoc@3.15.macos-arm64.tar.bz2"
 url: "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip"
+relocated: "loader_path"
+install: "tree"

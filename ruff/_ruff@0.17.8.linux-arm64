@@ -1,3 +1,4 @@
-sha256: "331d7d3e4a1c2f2faf54336f796c5b77f31befd57fab370b9eeec02b29c46e19"
-file: "ruff-aarch64-unknown-linux-gnu.tar.gz"
+sha256: "51ec943d2d769f6672b9694b9d834416ee6987277477950f4d27ab76a34124d7"
+file: "ruff@0.17.8.linux-arm64.tar.bz2"
 url: "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"
