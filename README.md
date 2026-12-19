@@ -146,6 +146,7 @@ git-lfs          by git-lfs
 gitleaks         by gitleaks
 gitui            by gitui-org
 glow             by charmbracelet
+gmakeinfo        by Free Software Foundation
 golangci-lint    by golangci
 gpatch           by Free Software Foundation
 gpg              by The GnuPG Project
@@ -224,6 +225,7 @@ tokei            by Erin P. (XAMPPRocky)
 tree             by Steve Baker, Thomas Moore, et al.
 trivy            by aquasecurity
 trollrestore     by JJTech (@JJTech0130)
+tsc              by Microsoft Corp.
 ty               by Astral
 typst            by typst
 uv               by astral-sh

@@ -1,0 +1,6 @@
+sha256: "2c4e6dd6d2cd08d4bf00b0f9172dbbc684bb40885e27c130ab46f46d71962d95"
+file: "gmakeinfo@7.3.macos-arm64.tar.bz2"
+url: "https://mirrors.aliyun.com/gnu/texinfo/texinfo-7.3.tar.xz"
+deps: "ncurses@6.6"
+relocated: "loader_path"
+install: "tree"

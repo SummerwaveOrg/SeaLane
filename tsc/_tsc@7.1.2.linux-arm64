@@ -1,0 +1,5 @@
+sha256: "8dcd4d3bdb965c9dd15f6d023a928be276bb76839121b3e041c89833fc787cd3"
+file: "tsc@7.1.2.linux-arm64.tar.bz2"
+url: "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-linux-arm64.tgz"
+relocated: "loader_path"
+install: "tree"

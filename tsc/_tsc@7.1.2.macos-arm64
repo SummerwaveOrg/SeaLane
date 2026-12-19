@@ -1,0 +1,5 @@
+sha256: "68583d40279682ed1163f9e11c103276077c72153da3dcc478c88bc3c8a8e360"
+file: "tsc@7.1.2.macos-arm64.tar.bz2"
+url: "https://github.com/microsoft/TypeScript/releases/download/v7.1.2/typescript-darwin-arm64.tgz"
+relocated: "loader_path"
+install: "tree"

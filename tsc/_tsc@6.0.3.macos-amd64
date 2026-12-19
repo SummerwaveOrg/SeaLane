@@ -1,0 +1,5 @@
+sha256: "e40e8a1749122e45f37e0567072d16600b1e327b849c4b4548912ab6a0266d9e"
+file: "tsc@6.0.3.macos-amd64.tar.bz2"
+url: "https://github.com/microsoft/TypeScript/releases/download/v6.0.3/typescript-6.0.3.tgz"
+deps: "node@26.14.0"
+install: "tree"

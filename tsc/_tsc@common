@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "TypeScript is a language for application scale JavaScript development"
+hom: "https://www.typescriptlang.org/"
+lic: "Apache-2.0"
+aut: "Microsoft Corp."
+bin_name: "tsc"

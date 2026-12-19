@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "GNU Texinfo - the GNU documentation system"
+hom: "https://www.gnu.org/software/texinfo/"
+lic: "GPL-3.0-or-later"
+aut: "Free Software Foundation"
+bin_name: "gmakeinfo"
