@@ -1,3 +1,4 @@
-sha256: "07fdb9ee2c47f75a690aa112499a47795d16f4d4c6003e1fb039d129a7f75f45"
-file: "uv-x86_64-apple-darwin.tar.gz"
+sha256: "66d589027a3629010d8eac8e6aa42899d8cd20a01e57e44a295767a86865d4a7"
+file: "uv@0.14.0.macos-amd64.tar.bz2"
 url: "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"

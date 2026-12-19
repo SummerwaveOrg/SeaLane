@@ -1,3 +1,4 @@
-sha256: "a2d476b8091d655b8d4b5097935a01849938d16864548ac2cfd4191ebe240752"
-file: "delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "cb02387b2921ff926c35e92da3fa669ad62a706bd6359b2d26046efad2b5c452"
+file: "delta@0.25.0.linux-amd64.tar.bz2"
 url: "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3"
-file: "hadolint-linux-x86_64"
+sha256: "a01f259deb7d6e10115b6161575e6f34d71b8816ba19a5542bd60026ff91a374"
+file: "hadolint@2.17.0.linux-amd64.tar.bz2"
 url: "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64"
+relocated: "loader_path"
