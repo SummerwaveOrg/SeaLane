@@ -20,8 +20,9 @@ The client lives in `SummerwaveOrg/Summerwave`. This repository carries
 # 🌊 Layout
 
 ```
-{name}/_{name}@common                        bin_name / des / hom / lic / aut
+{name}/_{name}@common                        bin_name / des / hom / lic / aut / [aliases]
 {name}/_{name}@{version}.{os}-{arch}         url / sha256 / file / [install] / deps
+ALIASES.toml                                 [aliases] table (generated)
 ```
 
 Everything sits in **one flat namespace at the repository root** — no `pkg/`
@@ -29,6 +30,15 @@ versus `deps/` split, and no per-architecture directory. A dependency and a
 package are the same kind of thing (both install into `Shore/{name}/{version}/`),
 so they share one directory per name; what makes something a dependency is only
 that another record lists it under `deps`.
+
+`aliases` is optional and lives in `_<name>@common` (`aliases: "openjdk"`, or one
+quoted line per alias like `deps`). An alias is only for input resolution — for
+example `wave install openjdk` resolves to the canonical package `java`; the
+install directory (`Shore/java/<version>/`) and the command link (`bin/java`)
+stay canonical, and no `bin/openjdk` is created. The root `ALIASES.toml` (name
+in caps so it stands out) is the alias mapping generated from those fields —
+`alias = "package"` under `[aliases]` — so clients without a `catalog.json`
+snapshot can still resolve aliases.
 
 `{os}-{arch}` is the platform tag baked into the record name: `macos-arm64` or
 `macos-amd64` (Intel). One directory therefore holds every platform we ship.
