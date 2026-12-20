@@ -1,0 +1,3 @@
+sha256: "0f87f3faa0b6de4316e75e599543d9011476299702015191ad085870466125ca"
+file: "just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
+url: "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
