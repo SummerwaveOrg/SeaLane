@@ -1,0 +1,5 @@
+sha256: "ca64fcba0d43472aeef8935ead6b874a1246a334cb2a717c5a5ebc4059ca1b69"
+file: "pcre2@10.50.macos-amd64.tar.bz2"
+url: "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.gz"
+relocated: "loader_path"
+install: "tree"

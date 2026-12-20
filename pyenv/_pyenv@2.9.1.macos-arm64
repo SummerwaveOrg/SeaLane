@@ -1,0 +1,4 @@
+sha256: "854341b640426f01183f6cb2042813d4f0fb67cc81fa9fe6957970e895c3b732"
+file: "pyenv@2.9.1.macos-arm64.tar.bz2"
+url: "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.1.tar.gz"
+install: "tree"

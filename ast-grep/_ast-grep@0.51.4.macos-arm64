@@ -1,0 +1,5 @@
+sha256: "4abcdd16ed451b9b63fd8f8e2f7246cb41ab3ee70db4d5ab8d2f4633dcad5264"
+file: "ast-grep@0.51.4.macos-arm64.tar.bz2"
+url: "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-apple-darwin.zip"
+install: "tree"
+min_os: "11.0"

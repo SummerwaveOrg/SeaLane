@@ -1,0 +1,5 @@
+sha256: "dbfaf0cb0217d095ef6df3d208f55faca78b814732bcf423edff0d7288b21049"
+file: "dtc@1.8.1.macos-arm64.tar.bz2"
+url: "https://www.kernel.org/pub/software/utils/dtc/dtc-1.8.1.tar.xz"
+install: "tree"
+min_os: "11.0"

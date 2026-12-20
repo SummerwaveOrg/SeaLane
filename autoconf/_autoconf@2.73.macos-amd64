@@ -1,0 +1,6 @@
+sha256: "579ef1f29e2a95081fc8d44a0bb7048f4d047e7552824b3b69ddd557be559efa"
+file: "autoconf@2.73.macos-amd64.tar.bz2"
+url: "https://ftp.gnu.org/gnu/autoconf/autoconf-2.73.tar.gz"
+deps: "m4@1.4.21"
+relocated: "loader_path"
+install: "tree"
