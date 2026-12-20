@@ -1,4 +1,5 @@
-sha256: "7d4350ba2233c50381068307707233bb390ce5de86d695f35a4b3865fefdd1a5"
-file: "gurl-darwin-amd64"
+sha256: "15f2d62df15b8c585f013c3dc68a99eaca0fc3a7993df9ca5138c1ec5833789e"
+file: "gurl@0.1.0.macos-amd64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/gurl/releases/download/v0.1.0/gurl-darwin-amd64"
 min_os: "13.0"
+relocated: "loader_path"

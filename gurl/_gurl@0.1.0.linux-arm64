@@ -1,3 +1,4 @@
-sha256: "1737aaad4c863a51203fa5942dcae17a88467db9dfdd9874e99ccf1e9c59065d"
-file: "gurl-linux-arm64"
+sha256: "a9f7bf28547519493b43ba6072adcf84b6cd2867e8272ce648009311e6d4f0e6"
+file: "gurl@0.1.0.linux-arm64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/gurl/releases/download/v0.1.0/gurl-linux-arm64"
+relocated: "loader_path"
