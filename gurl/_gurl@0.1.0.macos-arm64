@@ -1,0 +1,4 @@
+sha256: "3c9be8705137b4f279e8b3f80a46a3a925583410937d1254cd47dfeef20eeb3b"
+file: "gurl-darwin-arm64"
+url: "https://github.com/Sha0huaZhang/gurl/releases/download/v0.1.0/gurl-darwin-arm64"
+min_os: "13.0"

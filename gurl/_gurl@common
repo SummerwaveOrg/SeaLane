@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "A small tool for downloading files from GitHub via raw.githubusercontent.com or codeload.github.com"
+hom: "https://github.com/Sha0huaZhang/gurl"
+lic: "Apache-2.0"
+aut: "Sha0huaZhang"
+bin_name: "gurl"
