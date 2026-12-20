@@ -1,3 +1,4 @@
-sha256: "d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e"
-file: "starship-x86_64-apple-darwin.tar.gz"
+sha256: "0c03df45cb9609bc9e8e95881d5ac7aff683cbe05380dd2657bf130cfd67d544"
+file: "starship@1.28.1.macos-amd64.tar.bz2"
 url: "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"
