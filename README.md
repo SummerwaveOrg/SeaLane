@@ -163,6 +163,7 @@ gpg              by The GnuPG Project
 gping            by orf
 grpcurl          by fullstorydev
 gtar             by Free Software Foundation
+gurl             by Sha0huaZhang
 gwget            by GNU Project
 hadolint         by Hadolint
 hamc             by Sha0huaZhang
