@@ -1,0 +1,5 @@
+sha256: "d6fb4f37b80523038abb17f65b669e5278b6c95e7c070291344942c750e57f43"
+file: "pipx@1.22.0.macos-amd64.tar.bz2"
+url: "https://github.com/pypa/pipx/releases/download/1.22.0/pipx.pyz"
+deps: "python3@3.15.3"
+install: "tree"

@@ -1,0 +1,4 @@
+sha256: "2f412aa578ffe4fed0b3fa3e59e7b2cfcb0fb888b3303232d4793229b3d93380"
+file: "zlib@1.4.macos-arm64.tar.bz2"
+url: "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+relocated: "loader_path"

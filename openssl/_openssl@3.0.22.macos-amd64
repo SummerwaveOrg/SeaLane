@@ -1,0 +1,4 @@
+sha256: "4a5bf765913beb4061c10acf172073393bdb3696a661d9eca4ef8257be3a8f32"
+file: "openssl@3.0.22.macos-amd64.tar.bz2"
+url: "https://github.com/openssl/openssl/releases/download/openssl-3.0.22/openssl-3.0.22.tar.gz"
+relocated: "loader_path"

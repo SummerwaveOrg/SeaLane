@@ -1,0 +1,5 @@
+sha256: "0e8fe2d1c839110e2e70a3490f9494e099afba5a12734d41eacc4fa0f767c479"
+file: "xcodegen@2.49.1.macos-arm64.tar.bz2"
+url: "https://github.com/yonaskolb/XcodeGen/archive/refs/tags/2.49.1.tar.gz"
+install: "tree"
+min_os: "14.0"
