@@ -1,3 +1,4 @@
-sha256: "034fccb104605372b052e20e84da369ba17ff9d6c5f6206ecf9e13fff992324f"
-file: "gurl-darwin-arm64"
+sha256: "4e7e9da615472129a32042337f1b1b413c022b4d8058674999970f9ea0c93261"
+file: "gurl@0.2.0.macos-arm64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/gurl/releases/download/v0.2.0/gurl-darwin-arm64"
+relocated: "loader_path"

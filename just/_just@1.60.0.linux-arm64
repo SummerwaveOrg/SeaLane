@@ -1,3 +1,4 @@
-sha256: "0f87f3faa0b6de4316e75e599543d9011476299702015191ad085870466125ca"
-file: "just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
+sha256: "cf61c8653ab59684cd94ebf3ce8182d043a75a81be2ccbe983cfba84b51ff22a"
+file: "just@1.60.0.linux-arm64.tar.bz2"
 url: "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"

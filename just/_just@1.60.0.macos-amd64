@@ -1,3 +1,4 @@
-sha256: "b6eb1eac785f2cde6257b5414848e45402151b491ca1fa18db622c7c8554eb77"
-file: "just-1.60.0-x86_64-apple-darwin.tar.gz"
+sha256: "f52450eb6dcd71f83d042ff0a1bfc2ea411f7bd03b5f2f983323add21beb8024"
+file: "just@1.60.0.macos-amd64.tar.bz2"
 url: "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"
