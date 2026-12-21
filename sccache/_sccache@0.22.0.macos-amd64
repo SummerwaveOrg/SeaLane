@@ -1,0 +1,3 @@
+sha256: "7120b3b0e8e61736a561d72049f2590baa6c19fddabea7b6f99325a008e48a98"
+file: "sccache-v0.22.0-x86_64-apple-darwin.tar.gz"
+url: "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-apple-darwin.tar.gz"
