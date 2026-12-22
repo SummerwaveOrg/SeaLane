@@ -1,3 +1,4 @@
-sha256: "6ef30f543fca1d7fa8b243b7117b8dcf38d8d5c412181287eddef4e967420cb9"
-file: "miller-6.25.0-linux-arm64.tar.gz"
+sha256: "60f93886efb3aae49cd5acb6b04cf1840c4f30306ee592f4f9daa1856a8656cc"
+file: "mlr@6.25.0.linux-arm64.tar.bz2"
 url: "https://github.com/johnkerl/miller/releases/download/v6.25.0/miller-6.25.0-linux-arm64.tar.gz"
+relocated: "loader_path"
