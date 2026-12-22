@@ -1,0 +1,3 @@
+sha256: "379df860e3b0961bb78d25762a6ef2b670a461cf40df4da9684221b4d9625a8e"
+file: "tofu_1.13.13_linux_arm64.tar.gz"
+url: "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.tar.gz"

@@ -1,0 +1,3 @@
+sha256: "23cf3f22b41bed39eb3b417f75420125241a6813f82d2e13c582b3d7da54f26c"
+file: "deno-x86_64-apple-darwin.zip"
+url: "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip"
