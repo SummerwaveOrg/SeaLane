@@ -1,3 +1,4 @@
-sha256: "f99d916ad65ce46fba883b4cf92f2d0cd88ecd5fde5b3bba922a18cf0345824a"
-file: "posh-darwin-arm64"
+sha256: "c6ee22e0dfb3af3172541dee9e534499b37807f0a2d6ac91850ac273e5e0b414"
+file: "oh-my-posh@33.4.3.macos-arm64.tar.bz2"
 url: "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.3/posh-darwin-arm64"
+relocated: "loader_path"

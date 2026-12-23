@@ -1,3 +1,4 @@
-sha256: "f2db57b87822fa49bdea04a72356c546bd01a805125bef460d3436ec7842c4ff"
-file: "posh-linux-amd64"
+sha256: "9a13330efe9d9e3d5631a4389cd82e72e87212fab37f64dd7939ae1a2e7b4a4f"
+file: "oh-my-posh@33.4.3.linux-amd64.tar.bz2"
 url: "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.3/posh-linux-amd64"
+relocated: "loader_path"

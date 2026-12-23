@@ -1,3 +1,4 @@
-sha256: "def4234d4ab100f2399afcb0492d85c5038193e59453c24cee67ea622102065e"
-file: "gurl-linux-amd64"
+sha256: "4ed75829d2ed44ce1a77011ae91a06d5cd442a0b3ffb7cc66bc2705fd018b49b"
+file: "gurl@0.2.1.linux-amd64.tar.bz2"
 url: "https://github.com/Sha0huaZhang/gurl/releases/download/v0.2.1/gurl-linux-amd64"
+relocated: "loader_path"
