@@ -1,0 +1,5 @@
+sha256: "8ea01b4e2132947a68a5e22056ebec748e1a2a78ae4098c72fce2fdafffbabe3"
+file: "c-ares@1.34.9.linux-arm64.tar.bz2"
+url: "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz"
+relocated: "loader_path"
+install: "tree"

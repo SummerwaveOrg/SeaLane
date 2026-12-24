@@ -1,0 +1,5 @@
+sha256: "6478161cae6221ba7ded1db6b2b63e266fab7e400189d3b737d2e664f75f6a37"
+file: "zlib@1.4.linux-arm64.tar.bz2"
+url: "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+relocated: "loader_path"
+install: "tree"

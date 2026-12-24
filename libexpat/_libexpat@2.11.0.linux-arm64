@@ -1,0 +1,5 @@
+sha256: "7aa2ed94107edf0a5295f510ddb28086b93c99405bad44588865598c8222e672"
+file: "libexpat@2.11.0.linux-arm64.tar.bz2"
+url: "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.gz"
+relocated: "loader_path"
+install: "tree"

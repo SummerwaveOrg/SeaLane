@@ -1,0 +1,5 @@
+sha256: "61054c1952294289488f1acd3ad2f0f2191bd3792591fefcf4ddf09716a9dccf"
+file: "openssl@3.6.5.linux-amd64.tar.bz2"
+url: "https://github.com/openssl/openssl/releases/download/openssl-3.6.5/openssl-3.6.5.tar.gz"
+relocated: "loader_path"
+install: "tree"

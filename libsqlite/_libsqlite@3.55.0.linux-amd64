@@ -1,0 +1,5 @@
+sha256: "eb32b95a5ed4e8306f5bed1e462a5c54e82f5b95516a4f0c9543a11d7c54849b"
+file: "libsqlite@3.55.0.linux-amd64.tar.bz2"
+url: "https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz"
+relocated: "loader_path"
+install: "tree"

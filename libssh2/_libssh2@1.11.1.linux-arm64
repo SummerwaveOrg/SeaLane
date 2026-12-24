@@ -1,0 +1,7 @@
+sha256: "498b2190be5a13b7329f375367f29900d9d070dd526d15821965a0dba430622c"
+file: "libssh2@1.11.1.linux-arm64.tar.bz2"
+url: "https://github.com/libssh2/libssh2/releases/download/libssh2-1.11.1/libssh2-1.11.1.tar.gz"
+deps: "openssl@3.6.5"
+      "zlib@1.4"
+relocated: "loader_path"
+install: "tree"
