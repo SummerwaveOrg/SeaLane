@@ -1,3 +1,4 @@
-sha256: "357196e98bc621f51596350b60e2883672e758eb1295103aa9a090a41ed1b779"
-file: "zellij-x86_64-apple-darwin.tar.gz"
+sha256: "72fdf2009f881a96cd718f28d46f16606507411dff017eee50b74a5362a5714d"
+file: "zellij@0.46.2.macos-amd64.tar.bz2"
 url: "https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"

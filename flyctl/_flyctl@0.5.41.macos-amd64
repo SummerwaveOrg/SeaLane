@@ -1,3 +1,5 @@
-sha256: "e5f8e7c42dba58b1b2cd6894c3c28c43f085ba9df42cfbc10efc570bd121ccf9"
-file: "flyctl_0.5.41_macOS_x86_64.tar.gz"
+sha256: "059c2657e9860d4ae4474089381adc90f6607d47253fb5fa37983d9f7cd6ce36"
+file: "flyctl@0.5.41.macos-amd64.tar.bz2"
 url: "https://github.com/superfly/flyctl/releases/download/v0.5.41/flyctl_0.5.41_macOS_x86_64.tar.gz"
+relocated: "loader_path"
+min_os: "13.0"
