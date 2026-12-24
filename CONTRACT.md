@@ -41,6 +41,17 @@ min_os: "12.0"
 
 ## common 字段格式
 
+| 字段 | 含义 | 取值 |
+| --- | --- | --- |
+| `kind` | 记录类型 | `"pkg"`（软件包）或 `"deps"`（依赖） |
+| `des` | description，一句话描述 | 自由文本 |
+| `hom` | homepage，上游项目主页 | `https://` 地址 |
+| `lic` | license，许可证 | SPDX 标识优先（如 `"MIT"`、`"GPL-2.0-or-later"`） |
+| `aut` | author，上游作者 / 维护者 | 自由文本（会原样出现在软件包清单里） |
+| `bin_name` | 用户在终端敲的命令名，仅 `kind: "pkg"` 有 | 必须等于目录名 `pkg_name` |
+| `dep_name` | 依赖名，仅 `kind: "deps"` 有 | 必须等于目录名 `pkg_name` |
+| `aliases` | 别名，可选，仅 `kind: "pkg"` 有意义 | 只用于输入解析（`wave install <别名>`），不改变安装目录和命令链接 |
+
 软件包的 common：
 
 ```index
