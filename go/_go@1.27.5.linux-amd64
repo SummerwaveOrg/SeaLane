@@ -1,0 +1,5 @@
+sha256: "31a5365d9c96187818c4ac1ae68ba6c52b11ba1e7312a45ad725b2ee4a8856a3"
+file: "go@1.27.5.linux-amd64.tar.bz2"
+url: "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz"
+install: "tree"
+relocated: "loader_path"

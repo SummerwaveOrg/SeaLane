@@ -1,0 +1,7 @@
+kind: "pkg"
+des: "The Go programming language"
+hom: "https://go.dev/"
+lic: "BSD-3-Clause"
+aut: "The Go Authors"
+bin_name: "go"
+aliases: "golang"

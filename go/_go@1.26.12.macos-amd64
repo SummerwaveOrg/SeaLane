@@ -1,0 +1,5 @@
+sha256: "0943757027407fd549b85503386809bb9d3a516d740f1f7c016d7f52fa2d6667"
+file: "go@1.26.12.macos-amd64.tar.bz2"
+url: "https://dl.google.com/go/go1.26.12.darwin-amd64.tar.gz"
+install: "tree"
+relocated: "loader_path"
