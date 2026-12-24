@@ -1,26 +1,27 @@
 # 🌊 契约
 
-## 索引文件路径  
+## 索引文件路径
 
-所有软件包索引路径（包括文件格式）均为（common除外）：  
+所有软件包索引路径（包括文件格式）均为（common 除外）：
 
 ```index
 $SEALANE_ROOT/<pkg_name>/_<pkg_name>@<version>.<platform>-<arch>
 ```
 
-common路径为：  
+common 路径为：
 
 ```index
 $SEALANE_ROOT/<pkg_name>/_<pkg_name>@common
 ```
 
-## 字段格式  
+## 字段格式
 
-软件包索引（common除外）：  
+软件包索引（common 除外）：
+
 ```index
 sha256: "1a2b3c..."
 file: "foo@1.0.0.macos-arm64.tar.bz2"
-url: "example.com"
+url: "https://example.com/foo-1.0.0.tar.gz"
 deps: "bar@1.0"
       "jar@2.0"
       "nar@3.0"
@@ -28,19 +29,19 @@ relocated: "loader_path"
 min_os: "12.0"
 ```
 
-契约有：  
+版本记录契约有：
 
-> 1.不要写注释
-> 2.相同字段的内容跨行，只需声明一次，直至更换字段，如上面的 `deps`
-> 3.相同字段跨行时，后面的行开头引号都与这个字段出现的第一行对齐，如上面的 `deps`
-> 4.习惯上冒号 `:` 和后面的引号 `"` 之间要有一个空格
-> 5.只有 macOS 才需要 `min_os` 字段（至少现在是这样）
-> 6. `url` 字段并不是客户端安装用的，而是用于审计、制作 Bottle （Ports除外） 等用途。客户端下载的是 <Bottle>.tar.bz2
->7. 格式要为 `.tar.bz2` ，各镜像站不能修改其格式，否则 SHA256 全乱
+> 1. 不要写注释
+> 2. 相同字段的内容跨行，只需声明一次，直至更换字段，如上面的 `deps`
+> 3. 相同字段跨行时，后面的行开头引号都与这个字段出现的第一行对齐，如上面的 `deps`
+> 4. 习惯上冒号 `:` 和后面的引号 `"` 之间要有一个空格
+> 5. 只有 macOS 才需要 `min_os` 字段（至少现在是这样）
+> 6. `url` 字段并不是客户端安装用的，而是用于审计、制作 Bottle（Ports 除外）等用途；客户端下载的是 Bottle 里的 `.tar.bz2`
+> 7. `file` 的格式要统一为 `.tar.bz2`，各镜像站不能改它的格式，否则 sha256 全乱
 
-## common 字段格式  
+## common 字段格式
 
-软件包的 common：  
+软件包的 common：
 
 ```index
 kind: "pkg"
@@ -53,7 +54,7 @@ aliases: "foo-alt"
          "foo2"
 ```
 
-依赖的 common：  
+依赖的 common：
 
 ```index
 kind: "deps"
@@ -64,7 +65,7 @@ aut: "bar authors"
 dep_name: "libbar"
 ```
 
-common 契约有：  
+common 契约有：
 
 > 1. `kind` 只有两个值：`"pkg"`（软件包）或 `"deps"`（依赖）
 > 2. `kind`、`des`、`hom`、`lic`、`aut` 必填，`aliases` 可选
@@ -76,5 +77,3 @@ common 契约有：
 > 8. 冒号 `:` 后一个空格、值用双引号包裹、不写注释（同上）
 
 版本记录另有可选字段（不在上面的例子里）：`install: "tree"`（整树包，缺省是单文件）与 `sudo: "true"`（需要 root 的命令）；不需要时不写。
-
-
