@@ -1,3 +1,4 @@
-sha256: "14a7dbbc66390341a5107c442d01e2c79b384d9730eaa5e480c7fbb75133fecb"
-file: "sccache-v0.23.0-x86_64-unknown-linux-musl.tar.gz"
+sha256: "9f67806273f180b8de4b35610b6e4c788bd7dc01c1393c0060176712af791802"
+file: "sccache@0.23.0.linux-amd64.tar.bz2"
 url: "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-x86_64-unknown-linux-musl.tar.gz"
+relocated: "loader_path"
