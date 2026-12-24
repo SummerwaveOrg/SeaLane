@@ -281,7 +281,7 @@ class UpdateRecordValidationTests(unittest.TestCase):
     def test_fixture_packages_are_not_validated(self):
         path = self.write_record(
             "test_no_sha256/_test_no_sha256@1.0.0.macos-arm64",
-            'url: "https://raw.githubusercontent.com/MacWaveOrg/MacWave/main/test_no_sha256"\n',
+            'url: "https://raw.githubusercontent.com/SummerwaveOrg/Summerwave/main/test_no_sha256"\n',
         )
         self.assertEqual(validate(path), [])
 

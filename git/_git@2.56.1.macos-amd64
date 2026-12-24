@@ -1,6 +1,6 @@
 sha256: "e37b8ab05ae31e455c7cbdf1ffec4291cb680107259f1016ace4f4b72f34346c"
 file: "git@2.56.1.macos-amd64.tar.bz2"
-url: "https://github.com/MacWaveOrg/Ports/releases/download/git/git-2.56.1-amd64.tar.xz"
+url: "https://github.com/SummerwaveOrg/Ports/releases/download/git/git-2.56.1-amd64.tar.xz"
 deps: "pcre2@10.50"
 relocated: "loader_path"
 install: "tree"

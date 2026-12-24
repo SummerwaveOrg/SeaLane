@@ -11,7 +11,7 @@
 #
 # 注意 minos 是「构建时的最低声明」，不等于「真实 API 需求」：jq@1.8.2 声明
 # 14.0，在 macOS 12.7.6 上实测照常运行。所以这个字段在客户端只用于提示，
-# 不用于拦截（见 MacWave 的 pkg/pkginstaller.py:check_min_os）。
+# 不用于拦截（见 Summerwave 的 pkg/pkginstaller.py:check_min_os）。
 #
 # 用法：
 #   python3 scripts/backfill_min_os.py --dry-run     # 只看会改哪些
@@ -130,7 +130,7 @@ def write_field(record_path, min_os, dry_run):
 def main():
     ap = argparse.ArgumentParser(description="把产物的 minos 回填到索引的 min_os 字段")
     ap.add_argument("--base-dir", default=str(Path.home() / ".local" / "macwave"),
-                    help="MacWave 安装根目录（默认 ~/.local/macwave）")
+                    help="Summerwave 安装根目录（默认 ~/.local/macwave）")
     ap.add_argument("--index-dir", default=None,
                     help="索引目录（默认按 --arch 推成 pkg/pkginfo_<arch>）")
     ap.add_argument("--arch", default=None, choices=["arm64", "amd64"],

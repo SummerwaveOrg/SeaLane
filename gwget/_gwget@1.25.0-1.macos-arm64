@@ -1,6 +1,6 @@
 sha256: "55924b749b81d92e1f86ee7a1e4df10a46d412abf4d05e97c4bab0600bc48475"
 file: "gwget@1.25.0-1.macos-arm64.tar.bz2"
-url: "https://github.com/MacWaveOrg/Ports/releases/download/gwget/gwget-1.25.0-1-arm64.tar.bz2"
+url: "https://github.com/SummerwaveOrg/Ports/releases/download/gwget/gwget-1.25.0-1-arm64.tar.bz2"
 deps: "gettext@0.21.0"
       "libiconv@1.16"
       "libidn2@2.3.8"

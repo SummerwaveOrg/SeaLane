@@ -19,7 +19,7 @@ Run workflow**. It never writes to `main` directly:
 4. CI validates changes in the pull request. A maintainer reviews and merges
    the PR.
 5. The merge event creates a bilingual `Index Update` release in
-   `MacWaveOrg/MacWave`. The release title and tag include the Shanghai date
+   `SummerwaveOrg/Summerwave`. The release title and tag include the Shanghai date
    and a per-day sequence number (for example,
    `Index Update-2026101301` / `index2026101301`). It is explicitly created
    with `latest=false`.
@@ -89,15 +89,15 @@ generation, and record validation.
 ## Required repository secrets
 
 Create one personal access token (classic) with the **`repo`** scope and store
-it as two Actions secrets in `MacWaveOrg/infosource`, both set to the same
+it as two Actions secrets in `SummerwaveOrg/SeaLane`, both set to the same
 value:
 
 | Secret | Used for |
 | --- | --- |
 | `AUTOMATION_TOKEN` | pushing the automation branch and opening or updating the review PR |
-| `MACWAVE_RELEASE_TOKEN` | creating the Index Update release in `MacWaveOrg/MacWave` |
+| `MACWAVE_RELEASE_TOKEN` | creating the Index Update release in `SummerwaveOrg/Summerwave` |
 
-Both secrets belong to `MacWaveOrg/infosource`, because that is where this
+Both secrets belong to `SummerwaveOrg/SeaLane`, because that is where this
 workflow runs and where GitHub resolves `secrets.*`. The release secret is
 named after the repository it publishes to, not the one that stores it.
 
@@ -115,9 +115,9 @@ it under the account that should own the automation PRs. Keep the token in
 repository secrets only; never commit it.
 
 If the secret is missing or lacks access, the workflow fails explicitly. The
-merge-triggered release uses the token to create the release in `MacWaveOrg/MacWave`.
+merge-triggered release uses the token to create the release in `SummerwaveOrg/Summerwave`.
 Index Update releases are explicitly marked `latest=false`, so they do not
-replace the MacWave application release as GitHub's latest release.
+replace the Summerwave application release as GitHub's latest release.
 
 ## Manual review checklist
 

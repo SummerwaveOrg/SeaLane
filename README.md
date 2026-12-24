@@ -1,14 +1,14 @@
-# 🌊 MacWave Data
+# 🌊 Summerwave Data
 
-The package index that MacWave reads at runtime: where every package and
+The package index that Summerwave reads at runtime: where every package and
 dependency comes from, its `sha256`, and what it depends on.
 
 > **Note**: this data used to live on the `infosource` branch of
-> `MacWaveOrg/MacWave`. Since 3.0 it lives here, on `main`.
+> `SummerwaveOrg/Summerwave`. Since 3.0 it lives here, on `main`.
 
 # 🌊 Official Website
 
-[macwave.org](https://macwave.org)
+[summerwave.org](https://summerwave.org)
 
 # 🌊 What is this repository?
 
@@ -64,7 +64,7 @@ The `Package index updates` GitHub Actions workflow checks daily for newer
 stable releases and can also be started manually from the Actions tab. For a
 safe match, it opens or updates a review pull request instead of publishing
 records directly. The PR is assigned to the repository maintainer; merging it
-creates a bilingual `Index Update` release in `MacWaveOrg/MacWave`.
+creates a bilingual `Index Update` release in `SummerwaveOrg/Summerwave`.
 
 The updater currently handles packages whose recorded download URL points to
 a public GitHub Release, whose version is plain numeric, and whose current
@@ -88,12 +88,12 @@ create it under the account that should own the automation PRs. The workflow
 fails explicitly if a secret is missing; it does not silently skip publishing.
 Automated Index Update releases are always created with `latest=false`.
 
-# 🌊 Install MacWave
+# 🌊 Install Summerwave
 
 In the terminal, run:
 
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/MacWaveOrg/MacWave/HEAD/lib/install.sh)" && source ~/.zshrc
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/SummerwaveOrg/Summerwave/HEAD/lib/install.sh)" && source ~/.zshrc
 ```
 
 (If you are using bash instead of zsh, run `source ~/.bashrc`)
@@ -103,7 +103,7 @@ In the terminal, run:
 # 🌊 Supported Packages
 (Listed in alphabetical order)
 
-This list is mirrored in `MacWaveOrg/MacWave`'s two READMEs and on [macwave.org](https://macwave.org). See `MacWaveOrg/MacWave/docs/ADD-PACKAGE-CHECKLIST.md` before adding a package.
+This list is mirrored in `SummerwaveOrg/Summerwave`'s two READMEs and on [summerwave.org](https://summerwave.org). See `SummerwaveOrg/Summerwave/docs/ADD-PACKAGE-CHECKLIST.md` before adding a package.
 
 ```
 

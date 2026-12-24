@@ -1,6 +1,6 @@
 sha256: "2484bc8bd6ff567b7075dcccdfff447f5f2e98750ee49ac577a7cb75aadcd477"
 file: "aria2c@1.37.0.macos-amd64.tar.bz2"
-url: "https://github.com/MacWaveOrg/Ports/releases/download/aria2c/aria2c-x86_64"
+url: "https://github.com/SummerwaveOrg/Ports/releases/download/aria2c/aria2c-x86_64"
 deps: "libssh2@1.11.1"
 deps: "libexpat@2.11.0"
 deps: "c-ares@1.34.9"

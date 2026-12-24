@@ -269,7 +269,7 @@ def download(pkg, repo, work_dir):
 
 def main():
     ap = argparse.ArgumentParser(description="从 Bottle 产物回填索引的 min_os")
-    ap.add_argument("--repo", default="MacWaveOrg/Bottle", help="产物所在的 GitHub 仓库")
+    ap.add_argument("--repo", default="SummerwaveOrg/Bottle", help="产物所在的 GitHub 仓库")
     ap.add_argument("--index-root", default=str(REPO_ROOT / "pkg"), help="索引根目录（含 pkginfo_*）")
     ap.add_argument("--only", action="append", default=None, help="只处理这些包（可重复）")
     ap.add_argument("--arch", choices=["arm64", "amd64"], default=None)
