@@ -1,0 +1,4 @@
+sha256: "9b97cbc0f0b3ae75cb8192896b12efaa7aa43c4e34455a5dd92b249a2026a45a"
+file: "yaml@0.2.7.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/yaml-0.2.7-h29ee22c_0.conda"
+relocated: "loader_path"

@@ -1,0 +1,5 @@
+sha256: "58ee1b04d37e8aeb1f3ed45f22f25e2f2044b7e6a30cda5eddd70d88355d8a99"
+file: "readline@8.3.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/readline-8.3-hc79d7d1_2.conda"
+deps: "ncurses@6.6"
+relocated: "loader_path"

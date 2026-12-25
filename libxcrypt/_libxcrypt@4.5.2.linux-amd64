@@ -1,0 +1,4 @@
+sha256: "bc8696ed99539fca24e5113e538b87bfe39868171d015538cac512d2d3f27ece"
+file: "libxcrypt@4.5.2.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libxcrypt-4.5.2-hebe6cf0_0.conda"
+relocated: "loader_path"

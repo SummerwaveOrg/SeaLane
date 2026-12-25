@@ -1,0 +1,4 @@
+sha256: "925610f82823951baeb9b7b246325e7e3a026e2450fc7b5293978baf9a8fb202"
+file: "libffi@3.7.0.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda"
+relocated: "loader_path"

@@ -1,0 +1,4 @@
+sha256: "4c75853b6d95658202ebf5d472c52f77673d6bba37ab7f1819b0003b125e247e"
+file: "libzlib@1.3.2.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-hc0fcb76_4.conda"
+relocated: "loader_path"

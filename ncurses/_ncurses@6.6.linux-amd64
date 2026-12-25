@@ -1,0 +1,4 @@
+sha256: "b5e72e89c1bd9e32f71227be0bb410664c4618377012e8e2d7eda4221cd819eb"
+file: "ncurses@6.6.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda"
+relocated: "loader_path"
