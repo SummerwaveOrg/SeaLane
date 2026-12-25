@@ -1,0 +1,7 @@
+sha256: "68f3c64da429695868a8fab625ffb17e66a949d6f6f61946a40571e318975c36"
+file: "fish@4.9.3.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/fish-4.9.3-h453271b_1.conda"
+deps: "pcre2@10.49"
+      "ncurses@6.6"
+relocated: "loader_path"
+install: "tree"

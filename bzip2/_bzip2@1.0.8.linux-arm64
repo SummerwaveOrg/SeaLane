@@ -1,0 +1,4 @@
+sha256: "402571cadeefe3fce7af5fd769b96a47472cab1b3871254fdc306bb299661a6d"
+file: "bzip2@1.0.8.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda"
+relocated: "loader_path"

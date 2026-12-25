@@ -1,0 +1,5 @@
+sha256: "b59052b3c35308ec2d69449d140aefadfe5651dd51eee7689af123e8da5c73c3"
+file: "icu@75.1.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/icu-75.1-hf9b3779_0.conda"
+relocated: "loader_path"
+install: "tree"

@@ -1,0 +1,4 @@
+sha256: "723573b837bef06cccdcd75a47d094041b6feccfbe5a5cee9a15d81d80c3e05d"
+file: "keyutils@1.6.3.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/keyutils-1.6.3-h29ee22c_2.conda"
+relocated: "loader_path"

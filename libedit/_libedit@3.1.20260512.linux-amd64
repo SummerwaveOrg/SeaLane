@@ -1,0 +1,5 @@
+sha256: "c8e65b034d956b939b49a8c47a1ed1f1b352469b28e76df50e0545b2c4e20f1a"
+file: "libedit@3.1.20260512.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda"
+deps: "ncurses@6.6"
+relocated: "loader_path"

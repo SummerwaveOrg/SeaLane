@@ -1,0 +1,6 @@
+sha256: "66ac67743f9a8923c08100275403e0c367be1f45e831a6fee4578d9dc87371f4"
+file: "skopeo@1.25.2.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/skopeo-1.25.2-hfc2019e_0.conda"
+deps: "containers-common@0.64.2"
+relocated: "loader_path"
+install: "tree"
