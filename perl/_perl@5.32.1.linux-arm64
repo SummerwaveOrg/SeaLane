@@ -1,0 +1,5 @@
+sha256: "2d0247b8e70f03f25936e356560981eb4e19af9bcbc416291a5e6727c0678bed"
+file: "perl@5.32.1.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/perl-5.32.1-10_h5bc82ec_perl5.conda"
+deps: "libxcrypt@4.5.2"
+relocated: "loader_path"

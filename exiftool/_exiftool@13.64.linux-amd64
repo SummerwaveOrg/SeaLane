@@ -1,0 +1,6 @@
+sha256: "7c78490b051fe89632e1843005339f46a4c35e8150739143367beeaef3e61bdf"
+file: "exiftool@13.64.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/exiftool-13.64-pl5321ha770c72_0.conda"
+deps: "perl@5.32.1"
+relocated: "loader_path"
+install: "tree"
