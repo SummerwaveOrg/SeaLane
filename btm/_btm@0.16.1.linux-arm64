@@ -1,0 +1,3 @@
+sha256: "0db49818f061daaf60883c22a3af9005d1a7cf7297130f0c6c3d326d1c274f7b"
+file: "bottom_aarch64-unknown-linux-gnu.tar.gz"
+url: "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-gnu.tar.gz"
