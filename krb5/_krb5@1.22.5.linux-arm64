@@ -1,0 +1,7 @@
+sha256: "70b22569e29d3dfc871b87c350dfd55854c2bdcab0bb5b0f57aa7901d86a60a4"
+file: "krb5@1.22.5.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/krb5-1.22.5-hd88719e_1.conda"
+deps: "keyutils@1.6.3"
+      "openssl@4.1.1"
+      "libedit@3.1.20260512"
+relocated: "loader_path"

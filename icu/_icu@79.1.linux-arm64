@@ -1,0 +1,4 @@
+sha256: "fe040820030f93ccdffd13c08428bb3202af9e80771bbe7ed49fa0c23e0f84ed"
+file: "icu@79.1.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/icu-79.1-py314ha575a6e_0.conda"
+relocated: "loader_path"

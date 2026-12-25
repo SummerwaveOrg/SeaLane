@@ -1,0 +1,8 @@
+sha256: "c61bdee3d437ed58ca2e84468355cfcd6737245079152cbcdd3c904728461afe"
+file: "libnghttp2@1.71.0.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-he03f0d0_1.conda"
+deps: "libev@4.33"
+      "openssl@4.1.1"
+      "libzlib@1.3.2"
+      "c-ares@1.34.9"
+relocated: "loader_path"

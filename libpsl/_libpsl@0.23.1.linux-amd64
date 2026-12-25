@@ -1,0 +1,5 @@
+sha256: "be7fc2b9ea63816f2b5778c40bf73e75c8488983cbbd5451e987b99b37b5a569"
+file: "libpsl@0.23.1.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_4.conda"
+deps: "icu@79.1"
+relocated: "loader_path"

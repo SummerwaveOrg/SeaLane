@@ -1,0 +1,4 @@
+sha256: "70699ec622070555405604c595977b281958803990c62177bcc9ea7e063f5a0a"
+file: "rhash@1.4.6.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda"
+relocated: "loader_path"

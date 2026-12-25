@@ -1,0 +1,5 @@
+sha256: "70ec5df5825bf36544d874bdf33ccb396f1e880b7f105e4a0e917f2c3a5375d9"
+file: "openssl@4.1.1.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/openssl-4.1.1-h781a0a9_0.conda"
+deps: "ca-certificates@2026.11.20"
+relocated: "loader_path"
