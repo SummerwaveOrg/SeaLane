@@ -1,0 +1,4 @@
+sha256: "bf82f6dd2541984335262e6b2c0e4eff38206004f8770a61edeae5736e521b00"
+file: "syncthing@2.2.0.linux-amd64.tar.bz2"
+url: "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
+relocated: "loader_path"

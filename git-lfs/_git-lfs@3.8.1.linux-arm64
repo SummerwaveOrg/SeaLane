@@ -1,0 +1,4 @@
+sha256: "99a4b2682411781317352856b77ff89f37c0108ba1ffc45f40b3690de3ebe330"
+file: "git-lfs@3.8.1.linux-arm64.tar.bz2"
+url: "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-linux-arm64-v3.8.1.tar.gz"
+relocated: "loader_path"

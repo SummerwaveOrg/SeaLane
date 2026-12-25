@@ -1,0 +1,5 @@
+sha256: "d8407d26f929fe8e397410e3ce023c012d137eaff1240e7760475fd0c3181974"
+file: "hx@25.07.1.linux-arm64.tar.bz2"
+url: "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-aarch64-linux.tar.xz"
+relocated: "loader_path"
+install: "tree"

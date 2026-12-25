@@ -1,0 +1,4 @@
+sha256: "95597be35c9c4215965c31f1dd6a794ec5e9c34e1c31b91d91a08c7538a95a5d"
+file: "sops@3.13.3.linux-amd64.tar.bz2"
+url: "https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64"
+relocated: "loader_path"

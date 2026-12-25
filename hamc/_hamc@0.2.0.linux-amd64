@@ -1,0 +1,5 @@
+sha256: "a98ff8731e70c84e575222a10277b4d44234b28d7105ac327c0dd38a187d1b42"
+file: "hamc@0.2.0.linux-amd64.tar.bz2"
+url: "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.2.0/Hammurabi-Linux-amd64"
+relocated: "loader_path"
+install: "tree"

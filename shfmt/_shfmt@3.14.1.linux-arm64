@@ -1,0 +1,4 @@
+sha256: "8c61e059dc96a0be7686b9a794765cdb29c10767c84dffd771b227830780bb6a"
+file: "shfmt@3.14.1.linux-arm64.tar.bz2"
+url: "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64"
+relocated: "loader_path"

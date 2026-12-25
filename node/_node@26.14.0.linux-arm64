@@ -1,0 +1,5 @@
+sha256: "943a1bd4dfb1bbeeb567cdd7050edd2edd23fc134be84af416f5e14889b2580e"
+file: "node@26.14.0.linux-arm64.tar.bz2"
+url: "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz"
+relocated: "loader_path"
+install: "tree"

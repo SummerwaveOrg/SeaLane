@@ -1,0 +1,4 @@
+sha256: "d93bbc3d765e5e5c43d5e7708f45abe59462756a284144711f63cf8fea03e2db"
+file: "helm@4.3.2.linux-arm64.tar.bz2"
+url: "https://get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz"
+relocated: "loader_path"

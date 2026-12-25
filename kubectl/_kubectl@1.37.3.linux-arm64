@@ -1,0 +1,4 @@
+sha256: "e8c7f954ea53240ff1945396f53359dd623eb3a46a9801521db8978c3c9635b7"
+file: "kubectl@1.37.3.linux-arm64.tar.bz2"
+url: "https://dl.k8s.io/release/v1.37.3/bin/linux/arm64/kubectl"
+relocated: "loader_path"

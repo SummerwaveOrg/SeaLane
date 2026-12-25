@@ -1,0 +1,5 @@
+sha256: "53f7b81cb20a463b5d81b9cbc73407a94e003c9f960203d1d83a9659239968a0"
+file: "mise@2026.12.2.linux-arm64.tar.bz2"
+url: "https://github.com/jdx/mise/releases/download/v2026.12.2/mise-v2026.12.2-linux-arm64.tar.xz"
+relocated: "loader_path"
+install: "tree"

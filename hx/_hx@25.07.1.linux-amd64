@@ -1,0 +1,5 @@
+sha256: "a4b82dfea263b382644736ae7fa832551950bbd0cdf7a818a20c5ddaf4587b70"
+file: "hx@25.07.1.linux-amd64.tar.bz2"
+url: "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-linux.tar.xz"
+relocated: "loader_path"
+install: "tree"

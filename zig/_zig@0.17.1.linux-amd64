@@ -1,0 +1,5 @@
+sha256: "c05e952496721ad68620b537a3c33653d78731f9c9bd2372cc05d0df45388eb2"
+file: "zig@0.17.1.linux-amd64.tar.bz2"
+url: "https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz"
+relocated: "loader_path"
+install: "tree"

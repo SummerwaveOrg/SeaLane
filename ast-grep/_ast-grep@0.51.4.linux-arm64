@@ -1,0 +1,5 @@
+sha256: "4a289de8f57489cdc273e16d0ca1ffd2c863bffa7cd6a57c17f21316d626d6a7"
+file: "ast-grep@0.51.4.linux-arm64.tar.bz2"
+url: "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-unknown-linux-gnu.zip"
+relocated: "loader_path"
+install: "tree"

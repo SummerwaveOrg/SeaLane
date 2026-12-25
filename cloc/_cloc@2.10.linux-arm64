@@ -1,0 +1,4 @@
+sha256: "92bb2dcbe161198d93778123f2b22fc1ee51e2377dd5fbc10eb547bb8294be52"
+file: "cloc@2.10.linux-arm64.tar.bz2"
+url: "https://github.com/AlDanial/cloc/releases/download/v2.10/cloc-2.10.pl"
+relocated: "loader_path"
