@@ -1,0 +1,5 @@
+sha256: "2e5cad52dc9ff6bf97a01da19de4dddd65b5f498885b3c925021ded20135b1c3"
+file: "libgcrypt-lib@1.12.2.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libgcrypt-lib-1.12.2-h7cc23a3_2.conda"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

@@ -1,0 +1,5 @@
+sha256: "89346c309e4e8bbb549dabc4826d562ade9432c5053cb09361032b05c48e39cb"
+file: "libassuan@3.0.2.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/libassuan-3.0.2-h5ad3122_0.conda"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

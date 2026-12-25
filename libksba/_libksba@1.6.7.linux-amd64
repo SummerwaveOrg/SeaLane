@@ -1,0 +1,5 @@
+sha256: "68f4329d00b44a89c8fda0cebc9560b9e9497fe9334a96930183127247f97a50"
+file: "libksba@1.6.7.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libksba-1.6.7-hac33072_0.conda"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

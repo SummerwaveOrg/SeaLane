@@ -1,0 +1,8 @@
+sha256: "1f483cb492449ef1568b4df056c394974ce2bcf938e98a14161d1aaba87c2d7f"
+file: "ntbtls@0.3.2.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/ntbtls-0.3.2-hfc55251_0.conda"
+deps: "libgcrypt-lib@1.12.2"
+      "libgpg-error@1.61"
+      "libksba@1.6.7"
+      "libzlib@1.3.2"
+relocated: "loader_path"

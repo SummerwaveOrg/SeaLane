@@ -1,0 +1,4 @@
+sha256: "7fbe14bf9a5f741dbd1d803d08775dde60fd5941caecc2f5831156a289d6a604"
+file: "libgpg-error@1.61.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/libgpg-error-1.61-hfb11796_3.conda"
+relocated: "loader_path"

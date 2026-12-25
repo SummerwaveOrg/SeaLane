@@ -1,0 +1,5 @@
+sha256: "20cfff642d48c46a472419b195c16aca9321ad57dc09143e1f511eaedcaf552b"
+file: "npth@1.8.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/npth-1.8-h5ad3122_0.conda"
+deps: "libgpg-error@1.61"
+relocated: "loader_path"

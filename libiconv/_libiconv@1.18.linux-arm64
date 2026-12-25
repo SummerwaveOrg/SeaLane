@@ -1,0 +1,4 @@
+sha256: "2fd53fd169d02708db6c3b92f9f19c50ad72d8d4d87986704a4141183ca3dbfb"
+file: "libiconv@1.18.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/libiconv-1.18-h1ea5142_3.conda"
+relocated: "loader_path"
