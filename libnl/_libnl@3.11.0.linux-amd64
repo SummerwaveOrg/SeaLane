@@ -1,0 +1,4 @@
+sha256: "1f9137079f7bf0982e0e1b9d1eac8f9a0cd2308d91e5135d1c738b732751f625"
+file: "libnl@3.11.0.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/libnl-3.11.0-hb03c661_1.conda"
+relocated: "loader_path"

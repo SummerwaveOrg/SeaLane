@@ -1,0 +1,5 @@
+sha256: "a554edbcc41151962d9b835b013d6ef2e4d654091f84bd768b9cc8b01bc17679"
+file: "broot@1.62.0.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/broot-1.62.0-h328a733_0.conda"
+relocated: "loader_path"
+install: "tree"

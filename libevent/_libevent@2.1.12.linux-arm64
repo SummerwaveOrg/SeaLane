@@ -1,0 +1,5 @@
+sha256: "bee5c7eb3bd47d1075036705a16a0a6318ffb1955f88dec124e39373759a74a9"
+file: "libevent@2.1.12.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/libevent-2.1.12-h5c01fa6_2.conda"
+deps: "openssl@3.6.5"
+relocated: "loader_path"

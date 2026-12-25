@@ -1,0 +1,5 @@
+sha256: "96a3d16dfb6393c5b0d551ccac9d818234ca145029a08c72ceab35252f38001c"
+file: "btop@1.4.7.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/btop-1.4.7-hdc560ac_1.conda"
+relocated: "loader_path"
+install: "tree"

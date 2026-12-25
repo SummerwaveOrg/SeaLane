@@ -1,0 +1,7 @@
+sha256: "e145dfff60d47351db7f6997719e1421d237830b43552b40e783844350a86054"
+file: "ncdu@2.9.2.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/ncdu-2.9.2-hb0d175b_1.conda"
+deps: "zstd@1.6.0"
+      "ncurses@6.6"
+relocated: "loader_path"
+install: "tree"

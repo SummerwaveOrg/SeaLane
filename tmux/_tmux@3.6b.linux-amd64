@@ -1,0 +1,7 @@
+sha256: "d7fb101760945ed9580aedd966e4f5d60cbbe70958a137fd973509a0202f5644"
+file: "tmux@3.6b.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/tmux-3.6b-hb764a82_0.conda"
+deps: "libevent@2.1.12"
+      "ncurses@6.6"
+relocated: "loader_path"
+install: "tree"

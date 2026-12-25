@@ -1,4 +1,4 @@
-sha256: "07ea998ae9b373f0bd18c55e4607f1536a20b259b37b4db5c5cd551cca444a2a"
+sha256: "0737b5a5c2515189fab520af1764df8fb1a2b029a67367474179046586cceb9d"
 file: "openssl@3.6.5.linux-arm64.tar.bz2"
 url: "https://github.com/openssl/openssl/releases/download/openssl-3.6.5/openssl-3.6.5.tar.gz"
 relocated: "loader_path"

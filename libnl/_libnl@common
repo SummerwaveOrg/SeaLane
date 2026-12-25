@@ -1,0 +1,6 @@
+kind: "deps"
+des: "libnl (conda-forge build)"
+hom: "https://conda-forge.org"
+lic: "LGPL-2.1-or-later"
+aut: "conda-forge"
+dep_name: "libnl"

@@ -1,0 +1,7 @@
+sha256: "cffb628067a8bfbf688c1d3d722cc275ee17603b7d5d65496d225dce8d72da5b"
+file: "htop@3.5.3.linux-arm64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-aarch64/htop-3.5.3-hc79d7d1_1.conda"
+deps: "ncurses@6.6"
+      "libnl@3.11.0"
+relocated: "loader_path"
+install: "tree"

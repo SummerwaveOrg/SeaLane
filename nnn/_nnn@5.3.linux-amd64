@@ -1,0 +1,7 @@
+sha256: "e3fdf320d0a138aa6534808de44bdcab14552d06f9b86cf388ef2cf970aad007"
+file: "nnn@5.3.linux-amd64.tar.bz2"
+url: "https://conda.anaconda.org/conda-forge/linux-64/nnn-5.3-h412a8ac_0.conda"
+deps: "readline@8.3"
+      "ncurses@6.6"
+relocated: "loader_path"
+install: "tree"
