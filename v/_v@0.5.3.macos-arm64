@@ -1,0 +1,6 @@
+sha256: "c234863a196c4725c3853240895f559142d72d74d8a1380a607585d8b9f59f75"
+file: "v@0.5.3.macos-arm64.tar.bz2"
+url: "https://github.com/vlang/v/releases/download/0.5.3/v_macos_arm64.zip"
+relocated: "loader_path"
+install: "tree"
+min_os: "15.0"

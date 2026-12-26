@@ -155,6 +155,7 @@ git              by Git community
 git-lfs          by git-lfs
 gitleaks         by gitleaks
 gitui            by gitui-org
+gleam            by Louis Pilfold and Gleam contributors
 glow             by charmbracelet
 gmakeinfo        by Free Software Foundation
 go               by The Go Authors
@@ -208,6 +209,7 @@ palera1n         by palera1n Team
 pandoc           by John MacFarlane
 pipx             by pipx contributors
 protoc           by Google LLC
+pwsh             by Microsoft Corporation
 pyenv            by pyenv contributors
 raku             by The Raku community
 rclone           by rclone
@@ -215,6 +217,7 @@ restic           by restic
 rg               by Andrew Gallant
 robinsing        by Sha0huaZhang
 ruff             by astral-sh
+scala            by VirtusLab
 scc              by Ben Boyter
 sccache          by Mozilla
 shellcheck       by koalaman
@@ -241,6 +244,7 @@ tsc              by Microsoft Corp.
 ty               by Astral
 typst            by typst
 uv               by astral-sh
+v                by The V Authors
 vhs              by charmbracelet
 watchexec        by Watchexec contributors
 websocat         by vi

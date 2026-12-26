@@ -1,0 +1,7 @@
+kind: "pkg"
+des: "PowerShell - cross-platform task automation solution and shell"
+hom: "https://microsoft.com/PowerShell"
+lic: "MIT"
+aut: "Microsoft Corporation"
+bin_name: "pwsh"
+aliases: "powershell"

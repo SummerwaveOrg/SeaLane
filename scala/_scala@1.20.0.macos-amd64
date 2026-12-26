@@ -1,0 +1,5 @@
+sha256: "de0463f64e4e8dbb32470f75b5a1bd07f751d0a04dbc87806c0244e422b50889"
+file: "scala@1.20.0.macos-amd64.tar.bz2"
+url: "https://github.com/VirtusLab/scala-cli/releases/download/v1.20.0/scala-cli-x86_64-apple-darwin.gz"
+relocated: "loader_path"
+min_os: "15.0"

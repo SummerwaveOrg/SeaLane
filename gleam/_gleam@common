@@ -1,0 +1,6 @@
+kind: "pkg"
+des: "Gleam - a friendly language for building type-safe systems that scale"
+hom: "https://gleam.run/"
+lic: "Apache-2.0"
+aut: "Louis Pilfold and Gleam contributors"
+bin_name: "gleam"
