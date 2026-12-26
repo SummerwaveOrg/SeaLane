@@ -1,6 +1,6 @@
-bin_name: "duf"
+kind: "pkg"
 des: "Disk Usage/Free Utility"
 hom: "https://github.com/muesli/duf"
 lic: "MIT"
 aut: "muesli"
-kind: "pkg"
+bin_name: "duf"

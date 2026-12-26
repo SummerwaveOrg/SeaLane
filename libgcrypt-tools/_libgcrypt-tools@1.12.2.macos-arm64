@@ -4,4 +4,4 @@ url: "https://conda.anaconda.org/conda-forge/osx-arm64/libgcrypt-tools-1.12.2-hb
 relocated: "loader_path"
 install: "tree"
 deps: "libgcrypt-lib@1.12.2"
-deps: "libgpg-error@1.61"
+      "libgpg-error@1.61"

@@ -1,6 +1,6 @@
-bin_name: "kubectl"
+kind: "pkg"
 des: "Kubernetes command-line tool"
 hom: "https://kubernetes.io/docs/reference/kubectl/"
 lic: "Apache-2.0"
 aut: "kubernetes"
-kind: "pkg"
+bin_name: "kubectl"

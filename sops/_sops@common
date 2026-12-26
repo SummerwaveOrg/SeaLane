@@ -1,6 +1,6 @@
-bin_name: "sops"
+kind: "pkg"
 des: "Secrets management tool for encrypted files"
 hom: "https://getsops.io"
 lic: "MPL-2.0"
 aut: "getsops"
-kind: "pkg"
+bin_name: "sops"

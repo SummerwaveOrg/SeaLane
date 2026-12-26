@@ -1,6 +1,6 @@
-bin_name: "procs"
+kind: "pkg"
 des: "A modern replacement for ps"
 hom: "https://github.com/dalance/procs"
 lic: "MIT"
 aut: "dalance"
-kind: "pkg"
+bin_name: "procs"
