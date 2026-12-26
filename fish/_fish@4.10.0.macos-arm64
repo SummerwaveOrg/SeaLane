@@ -1,0 +1,6 @@
+sha256: "b324d2f94bdcb5d7a12a0aae91be3c987e498e0bac0fd3bef4573abf69b88d9b"
+file: "fish@4.10.0.macos-arm64.tar.bz2"
+url: "https://github.com/SummerwaveOrg/Ports/releases/download/fish/fish-4.10.0-arm64.tar.xz"
+relocated: "loader_path"
+install: "tree"
+min_os: "11.0"

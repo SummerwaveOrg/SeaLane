@@ -1,0 +1,7 @@
+sha256: "8fa68fc9d71435daff3adb11d53ab1560748f6e087a53611d0bff28d943d1ad7"
+file: "git@2.98.0.macos-arm64.tar.bz2"
+url: "https://github.com/SummerwaveOrg/Ports/releases/download/git/git-2.98.0-arm64.tar.xz"
+deps: "pcre2@10.50"
+relocated: "loader_path"
+install: "tree"
+min_os: "15.0"
