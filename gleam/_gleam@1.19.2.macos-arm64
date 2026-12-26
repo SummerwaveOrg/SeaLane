@@ -1,0 +1,5 @@
+sha256: "881f891a94cd54113b34a209d356096d3fca70e8ec373792b60b222e65e16cbf"
+file: "gleam@1.19.2.macos-arm64.tar.bz2"
+url: "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"
+min_os: "11.0"

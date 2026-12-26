@@ -1,0 +1,7 @@
+kind: "pkg"
+des: "Scala CLI - a command-line tool to interact with the Scala language"
+hom: "https://scala-cli.virtuslab.org/"
+lic: "Apache-2.0"
+aut: "VirtusLab"
+bin_name: "scala"
+aliases: "scala-cli"

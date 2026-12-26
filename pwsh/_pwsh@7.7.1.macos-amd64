@@ -1,0 +1,6 @@
+sha256: "3ee7e7a07c511516239de0c4d2c7c881a7717d33fd52bb34f4e749feda301d81"
+file: "pwsh@7.7.1.macos-amd64.tar.bz2"
+url: "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-osx-x64.tar.gz"
+relocated: "loader_path"
+install: "tree"
+min_os: "15.0"

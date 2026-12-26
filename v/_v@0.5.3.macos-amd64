@@ -1,0 +1,6 @@
+sha256: "5994d16dff112fbd08bf3821edc1f03dd001c1f572efc9d287f8ca06279c9cc8"
+file: "v@0.5.3.macos-amd64.tar.bz2"
+url: "https://github.com/vlang/v/releases/download/0.5.3/v_macos_x86_64.zip"
+relocated: "loader_path"
+install: "tree"
+min_os: "15.0"
