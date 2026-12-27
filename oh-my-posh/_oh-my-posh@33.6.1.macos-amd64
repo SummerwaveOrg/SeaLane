@@ -1,3 +1,5 @@
-sha256: "021c39e726018e409238d81394ad20e8667f4334107b7751064f35b2becb7897"
-file: "posh-darwin-amd64"
+sha256: "501d0a144053bcdc5029a4fbab2a69c5dac9187870b49adccc3817c8da7e0db1"
+file: "oh-my-posh@33.6.1.macos-amd64.tar.bz2"
 url: "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.6.1/posh-darwin-amd64"
+relocated: "loader_path"
+min_os: "13.0"

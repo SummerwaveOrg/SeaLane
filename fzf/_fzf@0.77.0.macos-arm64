@@ -1,3 +1,4 @@
-sha256: "f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483"
-file: "fzf-0.77.0-darwin_arm64.tar.gz"
+sha256: "bad9bb447901fc638db12c99edee8936758c5f06ab36209a70473ebe821fd119"
+file: "fzf@0.77.0.macos-arm64.tar.bz2"
 url: "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_arm64.tar.gz"
+relocated: "loader_path"
