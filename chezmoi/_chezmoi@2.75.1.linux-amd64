@@ -1,0 +1,3 @@
+sha256: "42140bcbdb64e11a6e5e85e0a63714f9841f1c8c7bdae8e43a777402e20c6679"
+file: "chezmoi-linux-amd64"
+url: "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-linux-amd64"
