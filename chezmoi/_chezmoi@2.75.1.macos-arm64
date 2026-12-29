@@ -1,0 +1,3 @@
+sha256: "11f3ba2fadba9165a75e864e6410d503df5416a1a499fd18223e7c6d19613b0e"
+file: "chezmoi_2.75.1_darwin_arm64.tar.gz"
+url: "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz"
