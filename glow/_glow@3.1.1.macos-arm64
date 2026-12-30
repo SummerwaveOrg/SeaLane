@@ -1,3 +1,4 @@
-sha256: "d6c77529f9622dc914e8408592e6ef316fe0baaa657be2faa0caa60529a7ffe9"
-file: "glow_3.1.1_Darwin_arm64.tar.gz"
+sha256: "57f1e690c188ce6e2f4205be86897746784e816bd698913b4e7f738cd90c3aba"
+file: "glow@3.1.1.macos-arm64.tar.bz2"
 url: "https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Darwin_arm64.tar.gz"
+relocated: "loader_path"

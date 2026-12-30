@@ -1,3 +1,4 @@
-sha256: "d3d0bccc7de6790e5e8d0257e30b383e3c5601e785ef69b7174cae88cb78b0b2"
-file: "glow_3.1.1_Linux_arm64.tar.gz"
+sha256: "00ef19972a4f522f50c3904f3b52115bdc2c16e50455c0f3c88ff741f6bff8ea"
+file: "glow@3.1.1.linux-arm64.tar.bz2"
 url: "https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm64.tar.gz"
+relocated: "loader_path"

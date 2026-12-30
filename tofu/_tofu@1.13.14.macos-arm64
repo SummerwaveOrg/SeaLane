@@ -1,3 +1,4 @@
-sha256: "69c4cf501e9baf654238978d96f5fef4d08c9be5e012d22a7c259f3928114047"
-file: "tofu_1.13.14_darwin_arm64.tar.gz"
+sha256: "388c11307ad6a512f94e0f202879ce523eac3c31037be849ec57671ffa73c480"
+file: "tofu@1.13.14.macos-arm64.tar.bz2"
 url: "https://github.com/opentofu/opentofu/releases/download/v1.13.14/tofu_1.13.14_darwin_arm64.tar.gz"
+relocated: "loader_path"

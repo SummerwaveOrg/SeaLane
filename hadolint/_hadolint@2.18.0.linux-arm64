@@ -1,3 +1,4 @@
-sha256: "61f3c19cecbc4f68966210e2af62add08648b7d321ef60e92f3710b8834cce3f"
-file: "hadolint-linux-arm64"
+sha256: "4abc4a203717c7d66fe3b477adb47a90321eea8b738c3d0591f7ad06bb43673e"
+file: "hadolint@2.18.0.linux-arm64.tar.bz2"
 url: "https://github.com/hadolint/hadolint/releases/download/v2.18.0/hadolint-linux-arm64"
+relocated: "loader_path"
