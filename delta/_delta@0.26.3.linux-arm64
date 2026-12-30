@@ -1,0 +1,3 @@
+sha256: "55cb094e98d559d1449475dd9309d92e5f24abc1762dcf6e7cc8ea718ec96da1"
+file: "delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
+url: "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
