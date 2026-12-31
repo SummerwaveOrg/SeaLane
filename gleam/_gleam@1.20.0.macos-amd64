@@ -1,3 +1,4 @@
-sha256: "96ce9e98bb42b0c71b70baa2e380804ccd9fbf1bb7411c36445ffcbb589a4cd9"
-file: "gleam-v1.20.0-x86_64-apple-darwin.tar.gz"
+sha256: "1cd748ef37bac552131f703303065e4a80520602fe7958cf3d83fbb026774f77"
+file: "gleam@1.20.0.macos-amd64.tar.bz2"
 url: "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-x86_64-apple-darwin.tar.gz"
+relocated: "loader_path"

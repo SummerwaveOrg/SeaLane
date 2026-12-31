@@ -1,3 +1,4 @@
-sha256: "978f2066758643a38b0ec66c8db7c1e6726d9a3b354dbfb1d070d86c6b6f1e46"
-file: "skim-aarch64-unknown-linux-gnu.tar.xz"
+sha256: "a38d4c16ba0709908ad171b563dadc1acb2b5ee732cf1208b5ba8aed7805ea0a"
+file: "sk@6.0.1.linux-arm64.tar.bz2"
 url: "https://github.com/skim-rs/skim/releases/download/v6.0.1/skim-aarch64-unknown-linux-gnu.tar.xz"
+relocated: "loader_path"

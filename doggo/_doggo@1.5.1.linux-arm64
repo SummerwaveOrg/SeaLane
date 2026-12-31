@@ -1,3 +1,4 @@
-sha256: "c435d54b558cebbb354461d5efc05eb7696273e1edfe78dd1d44969a2ada9f11"
-file: "doggo-linux-aarch64.tar.gz"
+sha256: "128fb823ed52e7696874a6d5c145b1b725864bd7b555aebb10a853aeae4bd333"
+file: "doggo@1.5.1.linux-arm64.tar.bz2"
 url: "https://github.com/mr-karan/doggo/releases/download/v1.5.1/doggo-linux-aarch64.tar.gz"
+relocated: "loader_path"

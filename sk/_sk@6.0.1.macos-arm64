@@ -1,3 +1,4 @@
-sha256: "2e3beecd6601a575feeb0891620215bd11b1f299f3e2673fe7071ccee4dc8237"
-file: "skim-aarch64-apple-darwin.tar.xz"
+sha256: "7fcdaff3dcfc08538c6b3a25e5c1ae0a981b545159d44912a610ac6d17f39e7d"
+file: "sk@6.0.1.macos-arm64.tar.bz2"
 url: "https://github.com/skim-rs/skim/releases/download/v6.0.1/skim-aarch64-apple-darwin.tar.xz"
+relocated: "loader_path"
