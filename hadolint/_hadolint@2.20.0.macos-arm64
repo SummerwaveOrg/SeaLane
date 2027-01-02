@@ -1,0 +1,3 @@
+sha256: "161c7c6509f0e8bced9666ad24ce5974a82a70c2a3ccebe4f391d0a6daffa1ed"
+file: "hadolint-macos-arm64"
+url: "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-macos-arm64"
