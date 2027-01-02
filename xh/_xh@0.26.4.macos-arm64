@@ -1,3 +1,4 @@
-sha256: "1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68"
-file: "xh-v0.26.4-aarch64-apple-darwin.tar.gz"
+sha256: "7306848bb95149633d2525c1df05f0892349905143409e24685cc769c0481537"
+file: "xh@0.26.4.macos-arm64.tar.bz2"
 url: "https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-apple-darwin.tar.gz"
+relocated: "loader_path"

@@ -1,3 +1,4 @@
-sha256: "c0f54de43252cb2cf974bb5d22bf834dc6df40baa76a3e0fba2a2f14f73e9e5d"
-file: "atuin-server-x86_64-unknown-linux-gnu.tar.gz"
+sha256: "170a4caf0eaa852ae3a4f815940be6feebeaf8e2e20bed74eaaa15fc8ca68b77"
+file: "atuin@18.30.1.linux-amd64.tar.bz2"
 url: "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-server-x86_64-unknown-linux-gnu.tar.gz"
+relocated: "loader_path"
